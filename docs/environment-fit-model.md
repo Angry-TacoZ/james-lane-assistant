@@ -222,7 +222,7 @@ James is likely to fit best on teams that:
 He may struggle on teams where:
 - all meaning is socially encoded
 - disagreement is treated as disloyalty
-- ambiguity is constant and unmanaged
+- operating procedures conflict and nobody can say which takes precedence
 - weak systems are defended out of habit
 - communication norms are so indirect that accurate reasoning becomes socially costly
 
@@ -252,7 +252,7 @@ He is less naturally matched to roles dominated by:
 ## Stress Pattern Under Mismatch
 
 When the environment is a poor fit, James is more likely to:
-- become cognitively jammed by ambiguity
+- pause to clarify conflicting operating procedures
 - disengage from shallow or incoherent process
 - grow frustrated with weak reasoning
 - reduce discretionary effort if initiative is punished
@@ -304,7 +304,7 @@ When using this file:
 
 ## Safe Summary
 
-James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to vague, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.
+James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to procedurally unclear, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.
 
 ## Interpretation Boundary
 

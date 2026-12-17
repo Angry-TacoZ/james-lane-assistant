@@ -246,6 +246,8 @@ const MODE_GROUP_BOOSTS = {
 };
 
 const PROJECT_ENTITIES = [
+  { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionPattern: /\bverified cruise control\b/ },
+  { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionPattern: /\bmaterial synergy engine\b/ },
   {
     id: "blue-ambient-shopping-agent",
     excludedQuestionPattern: /\bcapital blue cross\b/,
@@ -627,7 +629,7 @@ function getIntent(question, preferredIntent = null) {
     return "environment";
   }
 
-  if (/\b(tradeoff|tradeoffs|friction|weakness|weaknesses|limitation|limitations|mismatch risk)\b/.test(normalized)) {
+  if (/\b(tradeoff|tradeoffs|friction|weakness|weaknesses|limitation|limitations|mismatch risk|ambiguity|ambiguous problems|operating procedures)\b/.test(normalized)) {
     return "tradeoffs";
   }
 
@@ -836,6 +838,10 @@ function scoreSection(section, queryContext, intent, modeId = null) {
 
   if (intent === "environment" && /workplace politics|organizational politics|internal politics|politics/.test(normalizedQuestion) && /low fit environment traits|conditions that increase friction|poor fit conditions/.test(normalizedTitle)) {
     score += 6;
+  }
+
+  if (/\b(ambiguity|ambiguous problems|operating procedures)\b/.test(normalizedQuestion) && normalizedTitle.includes("ambiguity in operating procedures")) {
+    score += 25;
   }
 
   if (intent === "tradeoffs" && /recurring friction points|recurring tradeoffs|safe summary|misleading simplifications to avoid/.test(normalizedTitle)) {

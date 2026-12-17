@@ -15,7 +15,7 @@ This is not a personal memoir and not a branding document.
 
 ## Identity Summary
 
-James Lane's public-facing professional title is Agentic Engineer. His current resume headline is "AI Engineer, AI Products, Workflow Automation & Applied LLM Systems." His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building.
+James Lane's public-facing professional title is Agentic Engineer. His current resume headline is "AI Engineer | Applied LLM Systems, AI Products & Workflow Automation." His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building.
 
 He is not best represented by title history alone.
 
@@ -78,7 +78,7 @@ James tends to approach work as a combination of:
 - deliberate use of AI in product and workflow design
 
 He is generally most useful when the problem involves one or more of the following:
-- ambiguity that needs to be clarified
+- open-ended problems where the first step is figuring out what to ask
 - systems that do not behave as expected
 - process friction
 - weak handoffs between rules and practice

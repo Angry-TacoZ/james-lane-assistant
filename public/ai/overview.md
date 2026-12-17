@@ -14,7 +14,7 @@ James AI is the Agentic Engineer portfolio for James Earl Lane. It presents work
 
 ## Candidate Summary
 
-James Lane is an Agentic Engineer whose current resume headline is "AI Engineer, AI Products, Workflow Automation & Applied LLM Systems." He builds retrieval-backed assistants, bounded automation, and hybrid workflows that keep a human in charge of the final decision.
+James Lane is an Agentic Engineer whose current resume headline is "AI Engineer | Applied LLM Systems, AI Products & Workflow Automation." He builds retrieval-backed assistants, bounded automation, and hybrid workflows that keep a human in charge of the final decision.
 
 His background spans healthcare claims operations and enterprise IT support. The public portfolio shows how he makes requirements, evidence, tradeoffs, and human review visible in working software. His current resume lists AI Product Engineer (Independent), 2025-Present.
 

@@ -76,9 +76,9 @@ export const profileModes = [
       },
       {
         eyebrow: "Mismatch Risk",
-        title: "Weak fit in vague or politics-heavy environments",
+        title: "Open-ended problems, clear procedures",
         body:
-          "Mismatch risk rises in environments that are vague, phone-heavy, heavily managed through internal workplace politics, or resistant to initiative and process improvement.",
+          "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He prefers to know who makes the call and which rules apply.",
         ref: "environment-fit-model / Low-Fit Environment Traits"
       }
     ]
