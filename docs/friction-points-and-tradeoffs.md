@@ -32,11 +32,11 @@ This file exists to make that visible.
 
 ## Recurring Friction Points
 
-### 1. Ambiguity can create processing drag
+### 1. Ambiguity in operating procedures
 
-James does not respond well to underspecified goals, vague wording, or instructions that support multiple plausible interpretations without clear selection criteria.
+James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.
 
-When this happens, he may:
+When required procedures conflict, he may:
 
 - pause before acting
 - seek precision
@@ -207,7 +207,7 @@ A good employer should read this file as follows:
 
 James is not frictionless, but his friction points are often the mirror image of his strengths.
 
-The same traits that can create mismatch in vague, workplace-politics-heavy, or low-substance environments can produce unusually strong performance in roles that require:
+The same traits that can create mismatch in procedurally unclear, workplace-politics-heavy, or low-substance environments can produce unusually strong performance in roles that require:
 
 - careful reasoning
 - process improvement
@@ -229,7 +229,7 @@ When using this file:
 
 ## Safe Summary
 
-James has real tradeoffs. He is slowed by ambiguity more than by complexity, prefers substance over smoothing, and can be misread as intense when pursuing precision. He is a poor fit for vague, phone-heavy, workplace-politics-heavy environments and a stronger fit for roles that reward clarity, reasoning, autonomy, and process improvement.
+James has real tradeoffs. He enjoys open-ended problems, prefers clear operating procedures and substance over smoothing, and can be misread as intense when pursuing precision. He is a poor fit where procedures conflict or in phone-heavy, workplace-politics-heavy environments and a stronger fit for roles that reward clarity, reasoning, autonomy, and process improvement.
 
 ## Interpretation Boundary
 

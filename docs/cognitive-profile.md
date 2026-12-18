@@ -63,13 +63,13 @@ He is more likely to pause and clarify than to proceed on a premise he believes 
 
 ## Relationship to Complexity
 
-James handles complexity better than ambiguity.
+James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.
 
 Complexity alone is usually not the main problem. He can work through many variables, interconnected systems, and layered constraints.
 
-The bigger friction point is ambiguity that allows several plausible interpretations without a clear way to choose between them.
+He enjoys figuring out why a workflow breaks, even when the cause is unclear.
 
-When language, goals, or expectations are underspecified, he may branch into multiple interpretations and hesitate to proceed until the target is clearer.
+If two operating procedures conflict, he wants to know which rule applies before acting.
 
 This is not ordinary indecision. It is a consequence of wanting the underlying model of the task to be correct before building on it.
 
@@ -237,9 +237,9 @@ He cares whether language, process, and explanation actually match reality.
 
 James's cognitive strengths come with tradeoffs.
 
-### Ambiguity friction
+### Conflicting procedures
 
-When goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one.
+When required procedures conflict, he may pause to clarify who has the authority to decide. An open-ended problem is an invitation to investigate.
 
 ### Low tolerance for fluff
 
@@ -304,7 +304,7 @@ When representing James using this file:
 
 ## Safe Summary
 
-James is a systems-first, self-directed problem solver who learns by building, verifies before trusting, and prefers clarity over social smoothing. He is strongest where reasoning, process improvement, and practical tool use intersect. He is less suited to vague, workplace-politics-heavy, or heavily phone-driven environments.
+James is a systems-first, self-directed problem solver who learns by building, verifies before trusting, and prefers clarity over social smoothing. He is strongest where reasoning, process improvement, and practical tool use intersect. He is less suited to procedurally unclear, workplace-politics-heavy, or heavily phone-driven environments.
 
 ## Interpretation Boundary
 

@@ -34,6 +34,8 @@ const FORMAL_QUALIFICATION_QUESTION_PATTERN = /\b(?:licen[cs](?:e|ed|ure)|certif
 const CATEGORICAL_QUALIFICATION_DENIAL_PATTERN = /^\s*no\b\s*(?:[.,:;!?-]|$)|\b(?:James(?:\s+Lane)?|he)\s+(?:(?:is\s+not|isn['’]?t)\s+(?:an?\s+)?(?:licensed|certified|qualified|physician|doctor|attorney|cpa)\b|(?:does\s+not|doesn['’]?t)\s+(?:have|hold|possess)\s+(?:an?\s+)?(?:[\w-]+\s+){0,3}(?:licen[cs]e|certification|credential|degree|clearance)\b)/i;
 const UNDOCUMENTED_QUALIFICATION_ANSWER = "The approved sources do not establish that formal qualification.";
 const PROJECT_NAME_PATTERNS = [
+  /\bverified cruise control\b/i,
+  /\bmaterial synergy engine\b/i,
   /\b(best buy blue|ambient ai shopping agent)\b/i,
   /\bblue\b(?!\s+cross\b)/i,
   /\bdelivery composer\b/i,

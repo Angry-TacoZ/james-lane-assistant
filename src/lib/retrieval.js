@@ -245,7 +245,13 @@ const MODE_GROUP_BOOSTS = {
   resume: ["resume-pdf", "work-location-preference"]
 };
 
+const PROCEDURE_QUESTION = /\b(ambiguity|ambiguous problems?|ambiguous startup|clearly defined problems?|discover requirements|conflicting procedures|operating procedures|open ended problems?)\b/;
+
 const PROJECT_ENTITIES = [
+  { id: "ambient-shopping", questionPattern: /\bambient ai shopping concept\b/, sectionId: "p2-project-ambient-shopping" },
+  { id: "svelte-experiment", questionPattern: /\bsvelte experiment\b/, sectionId: "p2-project-cogfit-jobs" },
+  { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionId: "p2-project-verified-cruise-control" },
+  { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionId: "p2-project-material-synergy-engine" },
   {
     id: "blue-ambient-shopping-agent",
     excludedQuestionPattern: /\bcapital blue cross\b/,
@@ -305,7 +311,7 @@ const PROJECT_ENTITIES = [
   {
     id: "cogfit-jobs",
     questionPattern: /\b(cogfit jobs|cogfit|cogfit-jobs\.web\.app|job fit tool|job fit evaluator|job ad evaluator)\b/,
-    sectionPattern: /\b(cogfit jobs|cogfit|cogfit-jobs\.web\.app|job fit tool|job fit evaluator|job ad evaluator)\b/
+    sectionPattern: /\bcogfit\b/
   },
   {
     id: "cruisn-pa",
@@ -395,6 +401,7 @@ const WRITING_ENTITIES = [
 function normalizeText(value) {
   return value
     .toLowerCase()
+    .replace(/résumé|resumé/g, "resume")
     .replace(/&/g, " and ")
     .replace(/[|/]/g, " ")
     .replace(/[^\x00-\x7F]/g, " ")
@@ -524,6 +531,13 @@ function buildQueryContext(question) {
   };
 }
 
+function projectListSource(question) {
+  if (!/\bprojects\b/.test(question)) return null;
+  if (/\b(resume|cv)\b/.test(question)) return "p2-selected-projects";
+  if (/\b(recently|recent|latest|newest)\b/.test(question)) return "portfolio-chronology";
+  return null;
+}
+
 function getIntent(question, preferredIntent = null) {
   const normalized = normalizeText(question);
   const matchedProjectEntity = getMatchedProjectEntity(normalized);
@@ -567,6 +581,10 @@ function getIntent(question, preferredIntent = null) {
   if (matchedProjectEntity) {
     return "projects";
   }
+
+  if (projectListSource(normalized)) return "projects";
+
+  if (isProcedureQuestion(normalized)) return "tradeoffs";
 
   if (
     /\b(medium|article|articles|essay|essays|writing|wrote|written|published writing|published essay|published article|blog|opinion pieces|writing samples)\b/.test(
@@ -623,6 +641,8 @@ function getIntent(question, preferredIntent = null) {
     return "education";
   }
 
+  if (/\b(github projects|projects has james built|portfolio projects)\b/.test(normalized)) return "projects";
+
   if (/\b(environment|environments|culture|manager|team|workplace politics|organizational politics|best fit conditions|poor fit conditions)\b/.test(normalized)) {
     return "environment";
   }
@@ -666,6 +686,11 @@ function isExampleRequest(normalizedQuestion) {
   return /\b(example|examples|specific example|concrete example|show me one|give me one)\b/.test(normalizedQuestion);
 }
 
+function isProcedureQuestion(question) {
+  return PROCEDURE_QUESTION.test(question) &&
+    !/\b(projects?|experience|qualified|qualifications?|credentials?|capital blue cross|icu medical|randstad|claims|job|role)\b/.test(question);
+}
+
 function getMatchedProjectEntity(normalizedQuestion) {
   return (
     PROJECT_ENTITIES.find(
@@ -683,6 +708,8 @@ function getMatchedWritingEntity(normalizedQuestion) {
 }
 
 function sectionMatchesProjectEntity(section, entity) {
+  if (section.id === "p2-selected-projects") return false;
+  if (entity.sectionId) return section.id === entity.sectionId;
   return entity.sectionPattern.test(getSectionSearchMetadata(section).normalizedText);
 }
 
@@ -836,6 +863,10 @@ function scoreSection(section, queryContext, intent, modeId = null) {
 
   if (intent === "environment" && /workplace politics|organizational politics|internal politics|politics/.test(normalizedQuestion) && /low fit environment traits|conditions that increase friction|poor fit conditions/.test(normalizedTitle)) {
     score += 6;
+  }
+
+  if (intent === "tradeoffs" && isProcedureQuestion(normalizedQuestion) && normalizedTitle.includes("ambiguity in operating procedures")) {
+    score += 12;
   }
 
   if (intent === "tradeoffs" && /recurring friction points|recurring tradeoffs|safe summary|misleading simplifications to avoid/.test(normalizedTitle)) {
@@ -1078,6 +1109,11 @@ function pickSections(scoredSections, intent, question = "") {
     const normalizedQuestion = normalizeText(question);
     const matchedProjectEntity = getMatchedProjectEntity(normalizedQuestion);
     const matchedWritingEntity = getMatchedWritingEntity(normalizedQuestion);
+
+    if (intent === "tradeoffs" && isProcedureQuestion(normalizedQuestion)) {
+      const procedure = limitedSections.find(entry => entry.section.id.endsWith("-ambiguity-in-operating-procedures"));
+      if (procedure) return [procedure];
+    }
 
     if (intent === "roleFit" && /hire|hired|degree|degrees|college|credential|credentials|pedigree|nontraditional/.test(normalizedQuestion)) {
       const selected = [];
@@ -1388,6 +1424,7 @@ function pickSections(scoredSections, intent, question = "") {
     }
 
     if (intent === "projects") {
+      if (!matchedProjectEntity && projectListSource(normalizedQuestion)) return limitedSections;
       const projectSections = limitedSections.filter((entry) => entry.section.group === "projects-catalog");
       const portfolioMedia = limitedSections.filter((entry) => entry.section.group === "portfolio-media-index");
 
@@ -1408,6 +1445,10 @@ function pickSections(scoredSections, intent, question = "") {
       }
 
       if (matchedProjectEntity) {
+        if (/\b(github|repo|repository|links?)\b/.test(normalizedQuestion)) {
+          const repository = projectSections.find(entry => entry.section.id === `github-project-${matchedProjectEntity.id}`);
+          if (repository) return [repository];
+        }
         const selected = [];
         const targetedSections = limitedSections
           .filter(
@@ -1664,7 +1705,7 @@ function buildAnswerLines(scoredSections, question, intent) {
             ? positiveItems.slice(0, fallbackCount).map((item) => item.text)
             : entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
 
-      if (entry.section.id === "live-project-links-index") {
+      if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")) {
         items = entry.section.items;
       }
 
@@ -1751,7 +1792,9 @@ export function findMatches(question, history = [], options = {}) {
   const effectiveQuestion = buildEffectiveQuestion(question, history);
   const intent = getIntent(effectiveQuestion, options.preferredIntent ?? null);
   const queryContext = buildQueryContext(effectiveQuestion);
+  const listSource = intent === "projects" && !queryContext.matchedProjectEntity && projectListSource(queryContext.normalizedQuestion);
   const matches = sourceCorpus
+    .filter(section => listSource ? section.id === listSource : section.id !== "portfolio-chronology")
     .map((section) => scoreSection(section, queryContext, intent, options.modeId ?? null))
     .filter((entry) => entry.score > 0)
     .sort((left, right) => right.score - left.score);

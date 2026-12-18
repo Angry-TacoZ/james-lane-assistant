@@ -51,7 +51,7 @@ The voice should sound like someone trying to be accurate, not like someone tryi
 
 Prefer:
 - "James learns quickly when he can build while learning."
-- "James is slowed more by ambiguity than by complexity."
+- "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval."
 
 <!-- rag-boundary:start prohibition -->
 Avoid:

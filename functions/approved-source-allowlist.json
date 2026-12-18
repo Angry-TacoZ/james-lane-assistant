@@ -1,6 +1,6 @@
 {
   "generatedFrom": "src/data/resumeCorpus.js",
-  "refCount": 238,
+  "refCount": 243,
   "refs": {
     "p1-contact": {
       "title": "Contact",
@@ -23,7 +23,7 @@
       "referenceLabel": "Page 1",
       "items": [
         "Professional Headline",
-        "AI Engineer, AI Products, Workflow Automation & Applied LLM Systems",
+        "AI Engineer | Applied LLM Systems, AI Products & Workflow Automation",
         "Supporting resources:"
       ]
     },
@@ -33,9 +33,9 @@
       "referenceLabel": "Page 1",
       "items": [
         "Summary",
-        "AI engineer who designs and builds working LLM systems, mostly retrieval-backed assistants and tools that keep a human in charge of the final decision.",
-        "Drove an enterprise AI assistant from a written proposal through VP and committee approval to pilot stage inside a healthcare company.",
-        "Seven years of enterprise systems support. Builds in public: 45 active repositories, at least 9 live, mostly React/TypeScript frontends with Python/FastAPI backends, pgvector retrieval, and Firebase or Cloudflare deployment.",
+        "AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
+        "Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval.",
+        "Seven years of enterprise IT support. The December 2026 resume lists 53 non-archived repositories, including 39 public, and work with Python, TypeScript, React, Firebase and cloud-hosted APIs.",
         "Supporting resources:"
       ]
     },
@@ -47,7 +47,7 @@
         "How I Work",
         "James identifies as neurodivergent, with Autism Level 1 and ADHD, and says this shapes how he works.",
         "He does his best work with written expectations, direct communication, a predictable schedule, and advance notice when plans change.",
-        "He describes strengths in sustained focus on hard problems, pattern recognition, and finding process failures beneath symptoms; he communicates directly and values candor and systems thinking.",
+        "He brings deep focus, pattern recognition and a habit of finding process failures beneath symptoms. He learns by building, testing and refining his understanding.",
         "Supporting resources:"
       ]
     },
@@ -57,17 +57,17 @@
       "referenceLabel": "Page 2",
       "items": [
         "Technical Skills",
-        "AI/LLM: RAG design, prompt engineering, agent workflows, evaluation harnesses, source grounding, human-in-the-loop design, and Copilot Studio.",
-        "Languages/Frameworks: TypeScript, JavaScript, Python, React, Vite, FastAPI, Framer Motion, and HTML/CSS.",
-        "Data/Backend: PostgreSQL, pgvector, SQLite, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, and Cloudflare Workers.",
-        "Quality/Delivery: Git/GitHub, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, and deployment verification.",
+        "AI/LLM: RAG, prompt engineering, multimodal workflows, agent tooling, model evaluation, source grounding, human-in-the-loop design, Copilot Studio, Codex, Claude, Gemini, Meta Muse/SAM. Familiar with MCP plugins, Codex plugins and agent skills.",
+        "Languages and frameworks: TypeScript, JavaScript, Python, React, Svelte (prototype/experiment), Vite, FastAPI, Django, Framer Motion, HTML/CSS.",
+        "Data and platform: PostgreSQL, pgvector, SQLite, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run.",
+        "Quality and delivery: Git/GitHub, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, comparative evaluation, secret scanning and deployment verification.",
         "Supporting resources:"
       ]
     },
     "p1-project-blue-shopping-agent": {
       "title": "Blue - Ambient AI Shopping Agent Concept",
-      "sourceLabel": "James-Lane-Resume.pdf",
-      "referenceLabel": "Page 2",
+      "sourceLabel": "Design portfolio",
+      "referenceLabel": "Blue",
       "items": [
         "Blue - Ambient AI Shopping Agent Concept",
         "Public GitHub repo and live concept: https://github.com/Angry-TacoZ/best-buy-blue-concept and https://angry-tacoz.github.io/best-buy-blue-concept/.",
@@ -84,10 +84,9 @@
       "referenceLabel": "Page 2",
       "items": [
         "Delivery Composer - AI-Assisted Consulting Staffing Workflow",
-        "Public GitHub repo and live demo: https://github.com/Angry-TacoZ/delivery-composer and https://composer.jamesai.space/.",
-        "Designed a multi-stage workflow that turns an unstructured client brief into requirements, candidate evidence, recommendation review, override, revision, and re-evaluation.",
-        "Created candidate comparison UX that exposes score deltas, evidence, eligibility gates, considerations, and tradeoffs while keeping the final decision with a human delivery leader.",
-        "The public demo uses synthetic data and deterministic portfolio mode; the planned PostgreSQL, pgvector, and Gemini path is an architectural extension point, not a verified public capability.",
+        "Delivery Composer uses React, FastAPI, Firebase Hosting and Cloud Run.",
+        "The synthetic-data staffing demo converts briefs into requirements, eligibility gates, attributable scoring, reviewer overrides and linked re-evaluation.",
+        "Hosted scoring is deterministic. PostgreSQL/pgvector and Gemini adapters are optional extensions.",
         "Supporting resources:"
       ]
     },
@@ -97,8 +96,8 @@
       "referenceLabel": "Page 2",
       "items": [
         "Living Resume / Recruiter Assistant",
-        "Source-grounded, recruiter-facing portfolio assistant built with React/Vite and Firebase Hosting/Functions, with verified resume data and voice guidance.",
-        "The resume describes it as a portfolio that interviews itself.",
+        "Source-grounded portfolio assistant built with Vite, JavaScript, Firebase Functions and Claude. It shows evidence and uses deterministic retrieval and fallback, server-side source allowlisting and bounded synthesis.",
+        "Responsive Playwright checks and GitHub Actions verify the application.",
         "Supporting resources:"
       ]
     },
@@ -108,17 +107,37 @@
       "referenceLabel": "Page 2",
       "items": [
         "CogFit Jobs",
-        "Explainable AI work-fit interface that turns a structured profile and job posting into visible fit dimensions, confidence levels, evidence, and improvement guidance.",
+        "Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured.",
         "Supporting resources:"
       ]
     },
     "p2-project-ambient-shopping": {
       "title": "Ambient AI Shopping Concept",
-      "sourceLabel": "James-Lane-Resume.pdf",
-      "referenceLabel": "Page 2",
+      "sourceLabel": "Design portfolio",
+      "referenceLabel": "Blue",
       "items": [
         "Ambient AI Shopping Concept",
         "Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer.",
+        "Supporting resources:"
+      ]
+    },
+    "p2-project-verified-cruise-control": {
+      "title": "Verified Cruise Control",
+      "sourceLabel": "James-Lane-Resume.pdf",
+      "referenceLabel": "Page 2",
+      "items": [
+        "Verified Cruise Control",
+        "Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated.",
+        "Supporting resources:"
+      ]
+    },
+    "p2-project-material-synergy-engine": {
+      "title": "Material Synergy Engine",
+      "sourceLabel": "James-Lane-Resume.pdf",
+      "referenceLabel": "Page 2",
+      "items": [
+        "Material Synergy Engine",
+        "Material Synergy Engine is a reusable 2D simulation core built with TypeScript, Phaser and Vite. Particle Lab demonstrates 19 materials with seeded simulation, thermal transfer, phase changes and combustion.",
         "Supporting resources:"
       ]
     },
@@ -128,9 +147,8 @@
       "referenceLabel": "Page 2",
       "items": [
         "Selected Projects",
-        "Delivery Composer is an AI-assisted consulting staffing workflow built with React, FastAPI, and PostgreSQL/pgvector. It turns a client brief into requirements and candidate evidence, then supports human review, override, and re-evaluation; score deltas and eligibility gates remain visible.",
-        "CogFit Jobs presents visible work-fit dimensions, confidence, evidence, and improvement guidance from a structured profile and job posting.",
-        "The Ambient AI Shopping Concept uses inspectable, editable, reversible browser-local memory and recommendations that show tradeoffs rather than one opaque answer.",
+        "Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions.",
+        "Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs.",
         "Supporting resources:"
       ]
     },
@@ -140,10 +158,10 @@
       "referenceLabel": "Page 1",
       "items": [
         "AI Product Engineer (Independent) | 2025-Present",
-        "Designs and builds AI products from the first sketch of the problem through deployment and evaluation.",
-        "Builds retrieval-backed assistants that cite sources, bounded automation with human review and override, and hybrid workflows mixing deterministic steps with generated output.",
-        "Uses structured A/B model comparisons, linting and type checks, Playwright browser verification, and live-deployment checks.",
-        "Documents an inspect-before-edit method, explicit trust boundaries, scoped changes, and traceable deployments.",
+        "Designs, builds and deploys AI products combining model outputs with deterministic validation, source evidence, human review and explicit failure states.",
+        "Builds reproducible evaluation harnesses and records baseline comparisons, results and tradeoffs in GitHub.",
+        "Uses Codex and Claude for cross-model PR review, verifies findings against repository evidence, runs automated checks and browser tests, and retains human approval before merge.",
+        "Enforces trust boundaries, server-side secrets, input validation, spending controls, scoped changes and traceable releases.",
         "Supporting resources:"
       ]
     },
@@ -160,15 +178,15 @@
       ]
     },
     "p2-exp-capital-blue-cross": {
-      "title": "Claims Examiner I - Capital Blue Cross | 2025-2026",
+      "title": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026",
       "sourceLabel": "James-Lane-Resume.pdf",
       "referenceLabel": "Page 1",
       "items": [
-        "Claims Examiner I - Capital Blue Cross | 2025-2026",
-        "Found recurring process failures in complex claims workflows and proposed fixes, flagging more improvement opportunities than the review pipeline could absorb.",
+        "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026",
+        "Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight.",
         "Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved.",
-        "Began building the assistant in Copilot Studio and set up an A/B evaluation plan to measure its effect on examiner throughput and accuracy.",
-        "Learned the Facets claims platform and its plan rules quickly; the resume says this confirmed system design and automation are where James does his best work.",
+        "Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+        "The projected savings were not measured.",
         "Supporting resources:"
       ]
     },
@@ -179,8 +197,8 @@
       "items": [
         "Help Desk Analyst / Enterprise Systems Support - ICU Medical via Randstad | 2018-2025",
         "Supported more than 3,000 enterprise users across Microsoft 365, Active Directory, Azure AD, Oracle EBS, VPN/VDI, and ServiceNow.",
-        "Turned recurring support problems into permanent fixes through scripts, macros, documentation, and escalation templates that cut down repeat tickets.",
-        "Proposed an AI assistant to improve service-desk efficiency; that proposal started the move into AI systems work.",
+        "Converted recurring incidents into scripts, macros, documentation and escalation templates.",
+        "Proposed an AI assistant to streamline service desk workflows.",
         "Supporting resources:"
       ]
     },
@@ -204,12 +222,44 @@
         "Supporting resources:"
       ]
     },
+    "github-project-verified-cruise-control": {
+      "title": "Verified Cruise Control repository",
+      "sourceLabel": "GitHub",
+      "referenceLabel": "Verified Cruise Control",
+      "items": [
+        "Verified Cruise Control repository",
+        "Verified Cruise Control: https://github.com/Angry-TacoZ/verified-cruise-control",
+        "Supporting resources:"
+      ]
+    },
+    "github-project-material-synergy-engine": {
+      "title": "Material Synergy Engine repository",
+      "sourceLabel": "GitHub",
+      "referenceLabel": "Material Synergy Engine",
+      "items": [
+        "Material Synergy Engine repository",
+        "Material Synergy Engine: https://github.com/Angry-TacoZ/material-synergy-engine",
+        "Supporting resources:"
+      ]
+    },
+    "portfolio-chronology": {
+      "title": "Portfolio examples without build dates",
+      "sourceLabel": "Project artifact index",
+      "referenceLabel": "Portfolio examples",
+      "items": [
+        "Portfolio examples without build dates",
+        "The portfolio does not establish which projects were built most recently. Two examples, not ranked by date: Verified Cruise Control (https://github.com/Angry-TacoZ/verified-cruise-control) and Material Synergy Engine (https://github.com/Angry-TacoZ/material-synergy-engine).",
+        "Supporting resources:"
+      ]
+    },
     "live-project-links-index": {
       "title": "Project Artifact Links",
-      "sourceLabel": "Live project artifact index",
+      "sourceLabel": "Project artifact index",
       "referenceLabel": "AI Engineering / GitHub live-link sweep",
       "items": [
         "Project Artifact Links",
+        "Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control",
+        "Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine",
         "Living Resume AI: https://james-lane-web-resume.web.app/",
         "Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept",
         "Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer",
@@ -1096,10 +1146,10 @@
       "referenceLabel": "cognitive-profile.md",
       "items": [
         "James Lane - Cognitive Profile / Relationship to Complexity",
-        "James handles complexity better than ambiguity.",
+        "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.",
         "Complexity alone is usually not the main problem. He can work through many variables, interconnected systems, and layered constraints.",
-        "The bigger friction point is ambiguity that allows several plausible interpretations without a clear way to choose between them.",
-        "When language, goals, or expectations are underspecified, he may branch into multiple interpretations and hesitate to proceed until the target is clearer.",
+        "He enjoys figuring out why a workflow breaks, even when the cause is unclear.",
+        "If two operating procedures conflict, he wants to know which rule applies before acting.",
         "This is not ordinary indecision. It is a consequence of wanting the underlying model of the task to be correct before building on it.",
         "Supporting resources:"
       ]
@@ -1325,13 +1375,13 @@
         "Supporting resources:"
       ]
     },
-    "cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-ambiguity-friction": {
-      "title": "James Lane - Cognitive Profile / Recurring Tradeoffs / Ambiguity friction",
+    "cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-conflicting-procedures": {
+      "title": "James Lane - Cognitive Profile / Recurring Tradeoffs / Conflicting procedures",
       "sourceLabel": "cognitive-profile.md",
       "referenceLabel": "cognitive-profile.md",
       "items": [
-        "James Lane - Cognitive Profile / Recurring Tradeoffs / Ambiguity friction",
-        "When goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one.",
+        "James Lane - Cognitive Profile / Recurring Tradeoffs / Conflicting procedures",
+        "When required procedures conflict, he may pause to clarify who has the authority to decide. An open-ended problem is an invitation to investigate.",
         "Supporting resources:"
       ]
     },
@@ -1439,7 +1489,7 @@
       "referenceLabel": "cognitive-profile.md",
       "items": [
         "James Lane - Cognitive Profile / Safe Summary",
-        "James is a systems-first, self-directed problem solver who learns by building, verifies before trusting, and prefers clarity over social smoothing. He is strongest where reasoning, process improvement, and practical tool use intersect. He is less suited to vague, workplace-politics-heavy, or heavily phone-driven environments.",
+        "James is a systems-first, self-directed problem solver who learns by building, verifies before trusting, and prefers clarity over social smoothing. He is strongest where reasoning, process improvement, and practical tool use intersect. He is less suited to procedurally unclear, workplace-politics-heavy, or heavily phone-driven environments.",
         "Supporting resources:"
       ]
     },
@@ -1494,14 +1544,14 @@
         "Supporting resources:"
       ]
     },
-    "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-can-create-processing-drag": {
-      "title": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity can create processing drag",
+    "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures": {
+      "title": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures",
       "sourceLabel": "friction-points-and-tradeoffs.md",
       "referenceLabel": "friction-points-and-tradeoffs.md",
       "items": [
-        "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity can create processing drag",
-        "James does not respond well to underspecified goals, vague wording, or instructions that support multiple plausible interpretations without clear selection criteria.",
-        "When this happens, he may:",
+        "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures",
+        "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+        "When required procedures conflict, he may:",
         "pause before acting",
         "seek precision",
         "branch into multiple interpretations",
@@ -1690,7 +1740,7 @@
         "James Lane - Friction Points and Tradeoffs / Employer-Relevant Interpretation",
         "A good employer should read this file as follows:",
         "James is not frictionless, but his friction points are often the mirror image of his strengths.",
-        "The same traits that can create mismatch in vague, workplace-politics-heavy, or low-substance environments can produce unusually strong performance in roles that require:",
+        "The same traits that can create mismatch in procedurally unclear, workplace-politics-heavy, or low-substance environments can produce unusually strong performance in roles that require:",
         "careful reasoning",
         "process improvement",
         "systems thinking",
@@ -1722,7 +1772,7 @@
       "referenceLabel": "friction-points-and-tradeoffs.md",
       "items": [
         "James Lane - Friction Points and Tradeoffs / Safe Summary",
-        "James has real tradeoffs. He is slowed by ambiguity more than by complexity, prefers substance over smoothing, and can be misread as intense when pursuing precision. He is a poor fit for vague, phone-heavy, workplace-politics-heavy environments and a stronger fit for roles that reward clarity, reasoning, autonomy, and process improvement.",
+        "James has real tradeoffs. He enjoys open-ended problems, prefers clear operating procedures and substance over smoothing, and can be misread as intense when pursuing precision. He is a poor fit where procedures conflict or in phone-heavy, workplace-politics-heavy environments and a stronger fit for roles that reward clarity, reasoning, autonomy, and process improvement.",
         "Supporting resources:"
       ]
     },
@@ -2046,7 +2096,7 @@
         "He may struggle on teams where:",
         "all meaning is socially encoded",
         "disagreement is treated as disloyalty",
-        "ambiguity is constant and unmanaged",
+        "operating procedures conflict and nobody can say which takes precedence",
         "weak systems are defended out of habit",
         "communication norms are so indirect that accurate reasoning becomes socially costly",
         "Supporting resources:"
@@ -2087,7 +2137,7 @@
       "items": [
         "James Lane - Environment Fit Model / Stress Pattern Under Mismatch",
         "When the environment is a poor fit, James is more likely to:",
-        "become cognitively jammed by ambiguity",
+        "pause to clarify conflicting operating procedures",
         "disengage from shallow or incoherent process",
         "grow frustrated with weak reasoning",
         "reduce discretionary effort if initiative is punished",
@@ -2157,7 +2207,7 @@
       "referenceLabel": "environment-fit-model.md",
       "items": [
         "James Lane - Environment Fit Model / Safe Summary",
-        "James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to vague, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.",
+        "James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to procedurally inconsistent, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.",
         "Supporting resources:"
       ]
     },
@@ -2230,7 +2280,7 @@
         "Style Rules / Use plain language",
         "Prefer:",
         "\"James learns quickly when he can build while learning.\"",
-        "\"James is slowed more by ambiguity than by complexity.\"",
+        "\"James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.\"",
         "Supporting resources:"
       ]
     },
@@ -2509,7 +2559,7 @@
       "referenceLabel": "core-identity.md",
       "items": [
         "Identity Summary",
-        "James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer, AI Products, Workflow Automation & Applied LLM Systems.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building.",
+        "James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building.",
         "He is not best represented by title history alone.",
         "The strongest evidence of his work appears in how he:",
         "turns ambiguous needs into interaction flows and constraints",
@@ -2589,7 +2639,7 @@
         "system interpretation",
         "deliberate use of AI in product and workflow design",
         "He is generally most useful when the problem involves one or more of the following:",
-        "ambiguity that needs to be clarified",
+        "open-ended problems where the first step is figuring out what to ask",
         "systems that do not behave as expected",
         "process friction",
         "weak handoffs between rules and practice",
@@ -2771,7 +2821,7 @@
         "Does the role reward systems thinking?",
         "Does it require diagnosing causes, not just executing tasks?",
         "Does it benefit from identifying process friction or hidden dependencies?",
-        "Does it require structured reasoning under ambiguity?",
+        "Does the role allow him to investigate an open-ended problem and define requirements? Are decision authority and acceptance criteria clear?",
         "Does it involve translating messy situations into usable models?",
         "Higher cognitive fit is likely when the role values:",
         "analysis",
@@ -2855,7 +2905,7 @@
         "environments are generally better fits.",
         "managed more by internal workplace politics than by function",
         "phone-heavy",
-        "vague",
+        "unclear about mandatory procedures and decision authority",
         "hierarchy-protective",
         "improvement-resistant",
         "environments are generally worse fits.",
@@ -3675,7 +3725,7 @@
         "ADHD in adults can affect attention management, organization, completing long tasks, internal restlessness, behavioral regulation, and consistency under high demand.",
         "Work-relevant interpretation for James:",
         "Social cues may require more explicitness than in highly indirect workplaces.",
-        "Executive-function friction may show up around task initiation, prioritization, switching contexts, tracking many loose threads, or maintaining momentum when tasks are vague.",
+        "Executive-function friction may show up around task initiation, prioritization, switching contexts, tracking many loose threads, or maintaining momentum when priorities or mandatory steps conflict.",
         "Sensory input can be more draining in noisy, chaotic, crowded, fluorescent, or interruption-heavy environments.",
         "Written structure, clear priorities, asynchronous communication, reduced interruptions, and explicit expectations are practical supports.",
         "Supporting resources:"
@@ -3769,7 +3819,7 @@
       "referenceLabel": "health-and-neurodivergence-context.md",
       "items": [
         "Health And Neurodivergence Context / Employer-Facing Safe Summary",
-        "James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why vague, socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+        "James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
         "Supporting resources:"
       ]
     },

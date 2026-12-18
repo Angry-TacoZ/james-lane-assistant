@@ -1,5 +1,10 @@
 # James AI - Portfolio Index
 
+## Project repositories
+
+- [Verified Cruise Control](https://github.com/Angry-TacoZ/verified-cruise-control): automotive listing audit prototype. Live model accuracy remains unvalidated.
+- [Material Synergy Engine](https://github.com/Angry-TacoZ/material-synergy-engine): 2D simulation core with seeded material interactions and a 19-material Particle Lab.
+
 ## Live Projects
 
 ### Delivery Composer

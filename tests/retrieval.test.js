@@ -6,13 +6,21 @@ import { profileModes } from "../src/data/profileModes.js";
 import { askAssistant } from "../src/lib/retrieval.js";
 
 describe("James AI retrieval", () => {
+  it("distinguishes ambiguous problems from unclear procedures", () => {
+    expect(askAssistant("Can James handle ambiguity?").answer).toContain("James loves solving ambiguous problems. He prefers clear operating procedures");
+  });
+
+  it.each(["Verified Cruise Control", "Material Synergy Engine"])("leads with resume evidence for %s", (name) => {
+    expect(askAssistant("What is " + name + "?").matches[0]?.title).toBe(name);
+  });
+
   it("uses a meaningful title for the professional headline source", () => {
     const response = askAssistant("What is the professional headline for James Lane?");
     const headlineMatch = response.matches.find((match) => match.ref === "p1-headline");
 
     expect(headlineMatch?.title).toBe("Professional Headline");
     expect(headlineMatch?.items).toEqual([
-      "AI Engineer, AI Products, Workflow Automation & Applied LLM Systems"
+      "AI Engineer | Applied LLM Systems, AI Products & Workflow Automation"
     ]);
   });
 
@@ -527,7 +535,7 @@ describe("James AI retrieval", () => {
 
     expect(response.refused).toBe(false);
     expect(response.answer).toContain("Claims Examiner I");
-    expect(response.answer).toContain("2025-2026");
+    expect(response.answer).toContain("Nov 2025 - May 2026");
     expect(response.answer).not.toMatch(/Capital Blue Cross[^\n]*Present/i);
   });
 
