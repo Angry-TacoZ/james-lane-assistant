@@ -421,6 +421,17 @@ const resumeSourceCorpus = [
     items: ["Material Synergy Engine: https://github.com/Angry-TacoZ/material-synergy-engine"]
   },
   {
+    id: "portfolio-chronology",
+    group: "projects-catalog",
+    sourceLabel: "Project artifact index",
+    referenceLabel: "Portfolio examples",
+    title: "Portfolio examples without build dates",
+    aliases: ["recent projects", "latest projects"],
+    items: [
+      "The portfolio does not establish which projects were built most recently. Two examples, not ranked by date: Verified Cruise Control (https://github.com/Angry-TacoZ/verified-cruise-control) and Material Synergy Engine (https://github.com/Angry-TacoZ/material-synergy-engine)."
+    ]
+  },
+  {
     id: "live-project-links-index",
     group: "projects-catalog",
     sourceLabel: "Project artifact index",

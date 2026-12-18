@@ -1,6 +1,6 @@
 {
   "generatedFrom": "src/data/resumeCorpus.js",
-  "refCount": 242,
+  "refCount": 243,
   "refs": {
     "p1-contact": {
       "title": "Contact",
@@ -239,6 +239,16 @@
       "items": [
         "Material Synergy Engine repository",
         "Material Synergy Engine: https://github.com/Angry-TacoZ/material-synergy-engine",
+        "Supporting resources:"
+      ]
+    },
+    "portfolio-chronology": {
+      "title": "Portfolio examples without build dates",
+      "sourceLabel": "Project artifact index",
+      "referenceLabel": "Portfolio examples",
+      "items": [
+        "Portfolio examples without build dates",
+        "The portfolio does not establish which projects were built most recently. Two examples, not ranked by date: Verified Cruise Control (https://github.com/Angry-TacoZ/verified-cruise-control) and Material Synergy Engine (https://github.com/Angry-TacoZ/material-synergy-engine).",
         "Supporting resources:"
       ]
     },

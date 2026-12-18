@@ -9,6 +9,22 @@ import { createRequire } from "node:module";
 const { isValidMatch } = createRequire(import.meta.url)("../functions/index.js")._test;
 
 describe("retrieval evaluation cases", () => {
+  it.each(["Which projects appear on the current resume?", "What projects are on his résumé?", "List the projects on James's resume."])("limits %s to the five PDF projects", question => {
+    const { matches, answer } = askAssistant(question);
+    expect(matches.map(m => m.ref)).toEqual(["p2-selected-projects"]);
+    for (const name of ["Verified Cruise Control", "Material Synergy Engine", "Delivery Composer", "Living Resume / Recruiter Assistant", "CogFit Jobs"]) {
+      expect(answer).toContain(name);
+    }
+    expect(answer).not.toMatch(/Blue|Fieldline|Iron Shores|LQRI/i);
+  });
+
+  it.each(["What projects has James built recently?", "Show me his latest projects", "What are James's recent projects?"])("does not infer chronology for %s", question => {
+    const { matches, answer } = askAssistant(question);
+    expect(matches.map(m => m.ref)).toEqual(["portfolio-chronology"]);
+    expect(answer).toContain("does not establish which projects were built most recently");
+    expect(answer).not.toMatch(/Blue|Fieldline|Iron Shores|LQRI|Delivery Composer/i);
+  });
+
   it("sends the full project index within Function limits", async () => {
     const question = "Where can I review his GitHub projects?";
     const { matches } = askAssistant(question);

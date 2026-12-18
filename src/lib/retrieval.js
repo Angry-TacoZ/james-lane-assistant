@@ -401,6 +401,7 @@ const WRITING_ENTITIES = [
 function normalizeText(value) {
   return value
     .toLowerCase()
+    .replace(/résumé|resumé/g, "resume")
     .replace(/&/g, " and ")
     .replace(/[|/]/g, " ")
     .replace(/[^\x00-\x7F]/g, " ")
@@ -530,6 +531,13 @@ function buildQueryContext(question) {
   };
 }
 
+function projectListSource(question) {
+  if (!/\bprojects\b/.test(question)) return null;
+  if (/\b(resume|cv)\b/.test(question)) return "p2-selected-projects";
+  if (/\b(recently|recent|latest|newest)\b/.test(question)) return "portfolio-chronology";
+  return null;
+}
+
 function getIntent(question, preferredIntent = null) {
   const normalized = normalizeText(question);
   const matchedProjectEntity = getMatchedProjectEntity(normalized);
@@ -573,6 +581,8 @@ function getIntent(question, preferredIntent = null) {
   if (matchedProjectEntity) {
     return "projects";
   }
+
+  if (projectListSource(normalized)) return "projects";
 
   if (isProcedureQuestion(normalized)) return "tradeoffs";
 
@@ -631,7 +641,7 @@ function getIntent(question, preferredIntent = null) {
     return "education";
   }
 
-  if (/\b(github projects|projects has james built|recent projects|portfolio projects|projects on (his |the )?resume)\b/.test(normalized)) return "projects";
+  if (/\b(github projects|projects has james built|portfolio projects)\b/.test(normalized)) return "projects";
 
   if (/\b(environment|environments|culture|manager|team|workplace politics|organizational politics|best fit conditions|poor fit conditions)\b/.test(normalized)) {
     return "environment";
@@ -1414,6 +1424,7 @@ function pickSections(scoredSections, intent, question = "") {
     }
 
     if (intent === "projects") {
+      if (!matchedProjectEntity && projectListSource(normalizedQuestion)) return limitedSections;
       const projectSections = limitedSections.filter((entry) => entry.section.group === "projects-catalog");
       const portfolioMedia = limitedSections.filter((entry) => entry.section.group === "portfolio-media-index");
 
@@ -1694,7 +1705,7 @@ function buildAnswerLines(scoredSections, question, intent) {
             ? positiveItems.slice(0, fallbackCount).map((item) => item.text)
             : entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
 
-      if (entry.section.id === "live-project-links-index") {
+      if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")) {
         items = entry.section.items;
       }
 
@@ -1781,7 +1792,9 @@ export function findMatches(question, history = [], options = {}) {
   const effectiveQuestion = buildEffectiveQuestion(question, history);
   const intent = getIntent(effectiveQuestion, options.preferredIntent ?? null);
   const queryContext = buildQueryContext(effectiveQuestion);
+  const listSource = intent === "projects" && !queryContext.matchedProjectEntity && projectListSource(queryContext.normalizedQuestion);
   const matches = sourceCorpus
+    .filter(section => listSource ? section.id === listSource : section.id !== "portfolio-chronology")
     .map((section) => scoreSection(section, queryContext, intent, options.modeId ?? null))
     .filter((entry) => entry.score > 0)
     .sort((left, right) => right.score - left.score);
