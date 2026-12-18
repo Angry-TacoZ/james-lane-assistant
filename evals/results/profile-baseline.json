@@ -1,0 +1,127 @@
+[
+  {
+    "question": "Can James handle ambiguity?",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures",
+      "cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-ambiguity-friction"
+    ],
+    "answer": "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. When required procedures conflict, he may: pause before acting seek precision [friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures]\nWhen goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one. [cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-ambiguity-friction]",
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. pause before acting seek precision\n\nJames Lane - Cognitive Profile / Recurring Tradeoffs / Ambiguity friction: When goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one.",
+    "pass": false
+  },
+  {
+    "question": "Does James require clearly defined problems?",
+    "refs": [],
+    "answer": "That question is outside the scope of the approved source documents. Please contact [email omitted] or James Lane on LinkedIn.",
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "Can James discover requirements independently?",
+    "refs": [
+      "p1-summary",
+      "p2-selected-projects",
+      "p1-tools-and-platforms",
+      "p2-exp-randstad-icu-medical",
+      "environment-fit-model-james-lane-environment-fit-model-role-family-implications"
+    ],
+    "answer": "AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems. [p1-summary]\nDelivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs. Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. [p2-selected-projects]\nAI/LLM: RAG, prompt engineering, multimodal workflows, agent tooling, model evaluation, source grounding, human-in-the-loop design, Copilot Studio, Codex, Claude, Gemini, Meta Muse/SAM. Familiar with MCP plugins, Codex plugins and agent skills. [p1-tools-and-platforms]\nConverted recurring incidents into scripts, macros, documentation and escalation templates. Proposed an AI assistant to streamline service desk workflows. [p2-exp-randstad-icu-medical]\nbusiness analysis process analysis workflow design technical support escalation [environment-fit-model-james-lane-environment-fit-model-role-family-implications]",
+    "fallback": "Summary: AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.\n\nSelected Projects: Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs. Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions.\n\nTechnical Skills: AI/LLM: RAG, prompt engineering, multimodal workflows, agent tooling, model evaluation, source grounding, human-in-the-loop design, Copilot Studio, Codex, Claude, Gemini, Meta Muse/SAM. Familiar with MCP plugins, Codex plugins and agent skills.\n\nHelp Desk Analyst / Enterprise Systems Support - ICU Medical via Randstad | 2018-2025: Converted recurring incidents into scripts, macros, documentation and escalation templates. Proposed an AI assistant to streamline service desk workflows.\n\nJames Lane - Environment Fit Model / Role Family Implications: business analysis process analysis workflow design",
+    "pass": false
+  },
+  {
+    "question": "How does James handle conflicting procedures?",
+    "refs": [
+      "environment-fit-model-james-lane-environment-fit-model-stress-pattern-under-mismatch"
+    ],
+    "answer": "pause to clarify conflicting operating procedures [environment-fit-model-james-lane-environment-fit-model-stress-pattern-under-mismatch]",
+    "fallback": "James Lane - Environment Fit Model / Stress Pattern Under Mismatch: pause to clarify conflicting operating procedures",
+    "pass": false
+  },
+  {
+    "question": "Would James thrive in an ambiguous startup environment?",
+    "refs": [
+      "core-identity-candidate-type",
+      "evidence-and-projects-evidence-strength-by-claim-type-moderately-supported-claims",
+      "evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools",
+      "role-fit-model-james-lane-role-fit-model-fit-categories-strong-fit",
+      "environment-fit-model-james-lane-environment-fit-model-stress-pattern-under-good-fit"
+    ],
+    "answer": "experienced in healthcare operations and enterprise systems support [core-identity-candidate-type]\nmay outperform conventional expectations in nontraditional analyst or AI-enablement roles can operate in policy-adjacent analytical contexts when grounded in primary source material [evidence-and-projects-evidence-strength-by-claim-type-moderately-supported-claims]\njob fit and cognitive fit logic thinking in terms of interfaces and decision support repeated interest in turning knowledge into usable systems [evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools]\nenvironment fit is favorable cognitive fit is high communication fit is good [role-fit-model-james-lane-role-fit-model-fit-categories-strong-fit]\nWhen the environment is a good fit, James is more likely to: communicate clearly in writing [environment-fit-model-james-lane-environment-fit-model-stress-pattern-under-good-fit]",
+    "fallback": "Candidate Type: experienced in healthcare operations and enterprise systems support\n\nEvidence Strength by Claim Type / Moderately supported claims: may outperform conventional expectations in nontraditional analyst or AI-enablement roles can operate in policy-adjacent analytical contexts when grounded in primary source material\n\nMajor Project and Evidence Areas / 4. Custom GPTs and AI-oriented workflow tools: job fit and cognitive fit logic thinking in terms of interfaces and decision support repeated interest in turning knowledge into usable systems\n\nJames Lane - Role Fit Model / Fit Categories / Strong Fit: environment fit is favorable cognitive fit is high communication fit is good\n\nJames Lane - Environment Fit Model / Stress Pattern Under Good Fit: communicate clearly in writing",
+    "pass": false
+  },
+  {
+    "question": "What is Verified Cruise Control?",
+    "refs": [
+      "p2-project-verified-cruise-control",
+      "p2-project-ambient-shopping",
+      "p2-selected-projects"
+    ],
+    "answer": "Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated. [p2-project-verified-cruise-control]\nRetail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer. [p2-project-ambient-shopping]\nVerified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs. [p2-selected-projects]",
+    "fallback": "Verified Cruise Control: Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated.\n\nAmbient AI Shopping Concept: Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer.\n\nSelected Projects: Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs.",
+    "pass": false
+  },
+  {
+    "question": "What is Material Synergy Engine?",
+    "refs": [
+      "p2-project-material-synergy-engine",
+      "p2-project-ambient-shopping",
+      "p2-selected-projects"
+    ],
+    "answer": "Material Synergy Engine is a reusable 2D simulation core built with TypeScript, Phaser and Vite. Particle Lab demonstrates 19 materials with seeded simulation, thermal transfer, phase changes and combustion. [p2-project-material-synergy-engine]\nRetail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer. [p2-project-ambient-shopping]\nVerified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs. [p2-selected-projects]",
+    "fallback": "Material Synergy Engine: Material Synergy Engine is a reusable 2D simulation core built with TypeScript, Phaser and Vite. Particle Lab demonstrates 19 materials with seeded simulation, thermal transfer, phase changes and combustion.\n\nAmbient AI Shopping Concept: Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer.\n\nSelected Projects: Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs.",
+    "pass": false
+  },
+  {
+    "question": "What limitations does Verified Cruise Control have?",
+    "refs": [
+      "p2-project-verified-cruise-control",
+      "p2-project-ambient-shopping",
+      "p2-selected-projects"
+    ],
+    "answer": "Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated. [p2-project-verified-cruise-control]\nRetail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer. [p2-project-ambient-shopping]\nVerified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs. [p2-selected-projects]",
+    "fallback": "Verified Cruise Control: Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated.\n\nAmbient AI Shopping Concept: Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer.\n\nSelected Projects: Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs.",
+    "pass": false
+  },
+  {
+    "question": "What is the Ambient AI Shopping Concept?",
+    "refs": [
+      "p1-project-blue-shopping-agent",
+      "p2-project-ambient-shopping"
+    ],
+    "answer": "Designed an ambient retail AI interaction model that accompanies product browsing instead of forcing a shopper into a separate chat panel. Public GitHub repo and live concept: https://github.com/Angry-TacoZ/best-buy-blue-concept and https://angry-tacoz.github.io/best-buy-blue-concept/. The public concept uses fictional data, deterministic local scoring, no external APIs, no authentication, no real checkout, and no tracking. [p1-project-blue-shopping-agent]\nRetail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer. [p2-project-ambient-shopping]",
+    "fallback": "Blue - Ambient AI Shopping Agent Concept: Designed an ambient retail AI interaction model that accompanies product browsing instead of forcing a shopper into a separate chat panel. Public GitHub repo and live concept: https://github.com/Angry-TacoZ/best-buy-blue-concept and https://angry-tacoz.github.io/best-buy-blue-concept/. The public concept uses fictional data, deterministic local scoring, no external APIs, no authentication, no real checkout, and no tracking.\n\nAmbient AI Shopping Concept: Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer.",
+    "pass": false
+  },
+  {
+    "question": "What projects has James built recently?",
+    "refs": [
+      "evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools",
+      "evidence-and-projects-major-project-and-evidence-areas-13-art-and-design-portfolio-work"
+    ],
+    "answer": "This supports evidence of: James has designed and built multiple AI-oriented tools, custom GPTs, or assistant concepts around: prompt or system design instincts [evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools]\nRepresent this as design and visual-communication evidence, not as formal agency experience unless separately established. James has an Art & Design Lens in the James AI site that showcases AI-assisted visual explorations and design artifacts. This is evidence of: Battlefield Blitz Poster: a Cruis'n PA cruise poster for a Gettysburg-area battlefield route, not a game poster [evidence-and-projects-major-project-and-evidence-areas-13-art-and-design-portfolio-work]",
+    "fallback": "Major Project and Evidence Areas / 4. Custom GPTs and AI-oriented workflow tools: prompt or system design instincts\n\nMajor Project and Evidence Areas / 13. Art and design portfolio work: Represent this as design and visual-communication evidence, not as formal agency experience unless separately established. James has an Art & Design Lens in the James AI site that showcases AI-assisted visual explorations and design artifacts. Battlefield Blitz Poster: a Cruis'n PA cruise poster for a Gettysburg-area battlefield route, not a game poster",
+    "pass": false
+  },
+  {
+    "question": "Where can I review his GitHub projects?",
+    "refs": [
+      "evidence-and-projects-major-project-and-evidence-areas-current-product-and-ux-case-studies",
+      "evidence-and-projects-major-project-and-evidence-areas-6-sql-power-bi-and-tableau-ramp"
+    ],
+    "answer": "The current resume and public GitHub work add direct evidence of product and interaction design: This evidence supports product thinking, interaction design, explicit constraints, transparent decision support, and verification. It should not be used to claim production ownership of systems whose public repositories describe simulated, synthetic, local-only, or planned behavior. Delivery Composer: a synthetic-data delivery-team composition demo with explicit eligibility constraints, attributable scoring, candidate comparison, revision deltas, and human approval. The public deployment is deterministic portfolio mode; planned database and model adapters are not public capability. [evidence-and-projects-major-project-and-evidence-areas-current-product-and-ux-case-studies]\nThis supports evidence of: Where relevant, represent this as self-directed applied learning and early-stage analytical build capacity unless a specific mature artifact is being referenced. [evidence-and-projects-major-project-and-evidence-areas-6-sql-power-bi-and-tableau-ramp]",
+    "fallback": "Major Project and Evidence Areas / Current product and UX case studies: This evidence supports product thinking, interaction design, explicit constraints, transparent decision support, and verification. It should not be used to claim production ownership of systems whose public repositories describe simulated, synthetic, local-only, or planned behavior. Delivery Composer: a synthetic-data delivery-team composition demo with explicit eligibility constraints, attributable scoring, candidate comparison, revision deltas, and human approval. The public deployment is deterministic portfolio mode; planned database and model adapters are not public capability.\n\nMajor Project and Evidence Areas / 6. SQL, Power BI, and Tableau ramp: Where relevant, represent this as self-directed applied learning and early-stage analytical build capacity unless a specific mature artifact is being referenced.",
+    "pass": false
+  },
+  {
+    "question": "What are the limitations of his Svelte experiment?",
+    "refs": [
+      "cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-ambiguity-friction",
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-4-he-is-poorly-matched-to-environments-that-punish-initiative"
+    ],
+    "answer": "When goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one. [cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-ambiguity-friction]\nideas are welcome only symbolically [friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-4-he-is-poorly-matched-to-environments-that-punish-initiative]",
+    "fallback": "James Lane - Cognitive Profile / Recurring Tradeoffs / Ambiguity friction: When goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one.\n\nJames Lane - Friction Points and Tradeoffs / Recurring Friction Points / 4. He is poorly matched to environments that punish initiative: ideas are welcome only symbolically",
+    "pass": false
+  }
+]

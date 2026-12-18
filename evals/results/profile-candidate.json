@@ -1,0 +1,110 @@
+[
+  {
+    "question": "Can James handle ambiguity?",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "answer": "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear. When required procedures conflict, he may: pause before acting seek precision [friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures]",
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear. pause before acting seek precision",
+    "pass": true
+  },
+  {
+    "question": "Does James require clearly defined problems?",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "answer": "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear. [friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures]",
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  },
+  {
+    "question": "Can James discover requirements independently?",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "answer": "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear. [friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures]",
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  },
+  {
+    "question": "How does James handle conflicting procedures?",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "answer": "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear. [friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures]",
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  },
+  {
+    "question": "Would James thrive in an ambiguous startup environment?",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "answer": "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear. [friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures]",
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  },
+  {
+    "question": "What is Verified Cruise Control?",
+    "refs": [
+      "p2-project-verified-cruise-control"
+    ],
+    "answer": "Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated. [p2-project-verified-cruise-control]",
+    "fallback": "Verified Cruise Control: Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated.",
+    "pass": true
+  },
+  {
+    "question": "What is Material Synergy Engine?",
+    "refs": [
+      "p2-project-material-synergy-engine"
+    ],
+    "answer": "Material Synergy Engine is a reusable 2D simulation core built with TypeScript, Phaser and Vite. Particle Lab demonstrates 19 materials with seeded simulation, thermal transfer, phase changes and combustion. [p2-project-material-synergy-engine]",
+    "fallback": "Material Synergy Engine: Material Synergy Engine is a reusable 2D simulation core built with TypeScript, Phaser and Vite. Particle Lab demonstrates 19 materials with seeded simulation, thermal transfer, phase changes and combustion.",
+    "pass": true
+  },
+  {
+    "question": "What limitations does Verified Cruise Control have?",
+    "refs": [
+      "p2-project-verified-cruise-control"
+    ],
+    "answer": "Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated. [p2-project-verified-cruise-control]",
+    "fallback": "Verified Cruise Control: Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated.",
+    "pass": true
+  },
+  {
+    "question": "What is the Ambient AI Shopping Concept?",
+    "refs": [
+      "p2-project-ambient-shopping"
+    ],
+    "answer": "Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer. [p2-project-ambient-shopping]",
+    "fallback": "Ambient AI Shopping Concept: Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer.",
+    "pass": true
+  },
+  {
+    "question": "What projects has James built recently?",
+    "refs": [
+      "live-project-links-index"
+    ],
+    "answer": "Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/ Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer PDF Equipment Checker: https://pdf-checker-fcd6c.web.app/ and https://github.com/Angry-TacoZ/pdf-equipment-checker Personal Job Discovery: public local-first tool at https://github.com/Angry-TacoZ/personal-job-discovery Fieldline AEC concept: public local-only product exercise at https://github.com/Angry-TacoZ/ai-native-aec-product-design Race Telemetry Simulator: public local-only dashboard at https://github.com/Angry-TacoZ/race-telemetry Legitimate Question Response Index: https://lqri.web.app/ and public GitHub repo at https://github.com/Angry-TacoZ/lqri-site CAA 2026 PBM Regulatory Assistant: older source-grounded healthcare policy demo that is now offline; formerly hosted at https://caademoweb.web.app/. BLKVue AI Security Intake Bot: https://blkvueai.web.app/ JamesLaneAI.com: https://jameslaneai.com/ CogFit Jobs: https://cogfit-jobs.web.app/ Cruis'n PA: https://cruisnpa.fun/ Masters of Metal playable demo: https://iron-shores.web.app/ Vast Lands: public GitHub repo at https://github.com/Angry-TacoZ/vast-lands X'TIGE: https://xtige-app.web.app/ Iron Horizon WW2 Battleship Prototype: public GitHub repo at https://github.com/Angry-TacoZ/ww2-battleship-prototype Composio Dependency Graph: public GitHub repo at https://github.com/Angry-TacoZ/dep-graph [live-project-links-index]",
+    "fallback": "Project Artifact Links: Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/",
+    "pass": true
+  },
+  {
+    "question": "Where can I review his GitHub projects?",
+    "refs": [
+      "live-project-links-index"
+    ],
+    "answer": "Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/ Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer PDF Equipment Checker: https://pdf-checker-fcd6c.web.app/ and https://github.com/Angry-TacoZ/pdf-equipment-checker Personal Job Discovery: public local-first tool at https://github.com/Angry-TacoZ/personal-job-discovery Fieldline AEC concept: public local-only product exercise at https://github.com/Angry-TacoZ/ai-native-aec-product-design Race Telemetry Simulator: public local-only dashboard at https://github.com/Angry-TacoZ/race-telemetry Legitimate Question Response Index: https://lqri.web.app/ and public GitHub repo at https://github.com/Angry-TacoZ/lqri-site CAA 2026 PBM Regulatory Assistant: older source-grounded healthcare policy demo that is now offline; formerly hosted at https://caademoweb.web.app/. BLKVue AI Security Intake Bot: https://blkvueai.web.app/ JamesLaneAI.com: https://jameslaneai.com/ CogFit Jobs: https://cogfit-jobs.web.app/ Cruis'n PA: https://cruisnpa.fun/ Masters of Metal playable demo: https://iron-shores.web.app/ Vast Lands: public GitHub repo at https://github.com/Angry-TacoZ/vast-lands X'TIGE: https://xtige-app.web.app/ Iron Horizon WW2 Battleship Prototype: public GitHub repo at https://github.com/Angry-TacoZ/ww2-battleship-prototype Composio Dependency Graph: public GitHub repo at https://github.com/Angry-TacoZ/dep-graph [live-project-links-index]",
+    "fallback": "Project Artifact Links: Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/",
+    "pass": true
+  },
+  {
+    "question": "What are the limitations of his Svelte experiment?",
+    "refs": [
+      "p2-project-cogfit-jobs"
+    ],
+    "answer": "Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured. [p2-project-cogfit-jobs]",
+    "fallback": "CogFit Jobs: Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured.",
+    "pass": true
+  }
+]
