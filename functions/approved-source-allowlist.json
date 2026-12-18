@@ -1,6 +1,6 @@
 {
   "generatedFrom": "src/data/resumeCorpus.js",
-  "refCount": 240,
+  "refCount": 242,
   "refs": {
     "p1-contact": {
       "title": "Contact",
@@ -84,10 +84,9 @@
       "referenceLabel": "Page 2",
       "items": [
         "Delivery Composer - AI-Assisted Consulting Staffing Workflow",
-        "Public GitHub repo and live demo: https://github.com/Angry-TacoZ/delivery-composer and https://composer.jamesai.space/.",
-        "Designed a multi-stage workflow that turns an unstructured client brief into requirements, candidate evidence, recommendation review, override, revision, and re-evaluation.",
-        "Created candidate comparison UX that exposes score deltas, evidence, eligibility gates, considerations, and tradeoffs while keeping the final decision with a human delivery leader.",
-        "The public demo uses synthetic data and deterministic portfolio mode; the planned PostgreSQL, pgvector, and Gemini path is an architectural extension point, not a verified public capability.",
+        "Delivery Composer uses React, FastAPI, Firebase Hosting and Cloud Run.",
+        "The synthetic-data staffing demo converts briefs into requirements, eligibility gates, attributable scoring, reviewer overrides and linked re-evaluation.",
+        "Hosted scoring is deterministic. PostgreSQL/pgvector and Gemini adapters are optional extensions.",
         "Supporting resources:"
       ]
     },
@@ -223,12 +222,34 @@
         "Supporting resources:"
       ]
     },
+    "github-project-verified-cruise-control": {
+      "title": "Verified Cruise Control repository",
+      "sourceLabel": "GitHub",
+      "referenceLabel": "Verified Cruise Control",
+      "items": [
+        "Verified Cruise Control repository",
+        "Verified Cruise Control: https://github.com/Angry-TacoZ/verified-cruise-control",
+        "Supporting resources:"
+      ]
+    },
+    "github-project-material-synergy-engine": {
+      "title": "Material Synergy Engine repository",
+      "sourceLabel": "GitHub",
+      "referenceLabel": "Material Synergy Engine",
+      "items": [
+        "Material Synergy Engine repository",
+        "Material Synergy Engine: https://github.com/Angry-TacoZ/material-synergy-engine",
+        "Supporting resources:"
+      ]
+    },
     "live-project-links-index": {
       "title": "Project Artifact Links",
-      "sourceLabel": "Live project artifact index",
+      "sourceLabel": "Project artifact index",
       "referenceLabel": "AI Engineering / GitHub live-link sweep",
       "items": [
         "Project Artifact Links",
+        "Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control",
+        "Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine",
         "Living Resume AI: https://james-lane-web-resume.web.app/",
         "Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept",
         "Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer",
@@ -1344,13 +1365,13 @@
         "Supporting resources:"
       ]
     },
-    "cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-ambiguity-friction": {
-      "title": "James Lane - Cognitive Profile / Recurring Tradeoffs / Ambiguity friction",
+    "cognitive-profile-james-lane-cognitive-profile-recurring-tradeoffs-conflicting-procedures": {
+      "title": "James Lane - Cognitive Profile / Recurring Tradeoffs / Conflicting procedures",
       "sourceLabel": "cognitive-profile.md",
       "referenceLabel": "cognitive-profile.md",
       "items": [
-        "James Lane - Cognitive Profile / Recurring Tradeoffs / Ambiguity friction",
-        "When goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one.",
+        "James Lane - Cognitive Profile / Recurring Tradeoffs / Conflicting procedures",
+        "When required procedures conflict, he may pause to clarify who has the authority to decide. An open-ended problem is an invitation to investigate.",
         "Supporting resources:"
       ]
     },
@@ -1519,7 +1540,7 @@
       "referenceLabel": "friction-points-and-tradeoffs.md",
       "items": [
         "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures",
-        "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.",
+        "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
         "When required procedures conflict, he may:",
         "pause before acting",
         "seek precision",
@@ -1741,7 +1762,7 @@
       "referenceLabel": "friction-points-and-tradeoffs.md",
       "items": [
         "James Lane - Friction Points and Tradeoffs / Safe Summary",
-        "James has real tradeoffs. He enjoys open-ended problems, prefers clear operating procedures and substance over smoothing, and can be misread as intense when pursuing precision. He is a poor fit for vague, phone-heavy, workplace-politics-heavy environments and a stronger fit for roles that reward clarity, reasoning, autonomy, and process improvement.",
+        "James has real tradeoffs. He enjoys open-ended problems, prefers clear operating procedures and substance over smoothing, and can be misread as intense when pursuing precision. He is a poor fit where procedures conflict or in phone-heavy, workplace-politics-heavy environments and a stronger fit for roles that reward clarity, reasoning, autonomy, and process improvement.",
         "Supporting resources:"
       ]
     },
@@ -2176,7 +2197,7 @@
       "referenceLabel": "environment-fit-model.md",
       "items": [
         "James Lane - Environment Fit Model / Safe Summary",
-        "James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to procedurally unclear, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.",
+        "James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to procedurally inconsistent, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.",
         "Supporting resources:"
       ]
     },
@@ -2790,7 +2811,7 @@
         "Does the role reward systems thinking?",
         "Does it require diagnosing causes, not just executing tasks?",
         "Does it benefit from identifying process friction or hidden dependencies?",
-        "Does it require structured reasoning under ambiguity?",
+        "Does the role allow him to investigate an open-ended problem and define requirements? Are decision authority and acceptance criteria clear?",
         "Does it involve translating messy situations into usable models?",
         "Higher cognitive fit is likely when the role values:",
         "analysis",
@@ -2874,7 +2895,7 @@
         "environments are generally better fits.",
         "managed more by internal workplace politics than by function",
         "phone-heavy",
-        "vague",
+        "unclear about mandatory procedures and decision authority",
         "hierarchy-protective",
         "improvement-resistant",
         "environments are generally worse fits.",
@@ -3694,7 +3715,7 @@
         "ADHD in adults can affect attention management, organization, completing long tasks, internal restlessness, behavioral regulation, and consistency under high demand.",
         "Work-relevant interpretation for James:",
         "Social cues may require more explicitness than in highly indirect workplaces.",
-        "Executive-function friction may show up around task initiation, prioritization, switching contexts, tracking many loose threads, or maintaining momentum when tasks are vague.",
+        "Executive-function friction may show up around task initiation, prioritization, switching contexts, tracking many loose threads, or maintaining momentum when priorities or mandatory steps conflict.",
         "Sensory input can be more draining in noisy, chaotic, crowded, fluorescent, or interruption-heavy environments.",
         "Written structure, clear priorities, asynchronous communication, reduced interruptions, and explicit expectations are practical supports.",
         "Supporting resources:"
@@ -3788,7 +3809,7 @@
       "referenceLabel": "health-and-neurodivergence-context.md",
       "items": [
         "Health And Neurodivergence Context / Employer-Facing Safe Summary",
-        "James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why vague, socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+        "James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
         "Supporting resources:"
       ]
     },

@@ -1,4 +1,12 @@
 export const retrievalEvaluationCases = [
+  ...["Verified Cruise Control", "Material Synergy Engine"].map(name => {
+    const ref = "p2-project-" + name.toLowerCase().replaceAll(" ", "-");
+    return {
+      name, question: "What is " + name + "?", expectedIntent: "projects",
+      expectedFirstRef: ref, requiredRefs: [ref],
+      forbiddenRefs: ["p2-selected-projects", "p2-project-ambient-shopping", "live-project-links-index"]
+    };
+  }),
   {
     name: "Blue design prompt",
     question: "Tell me about the Blue design.",

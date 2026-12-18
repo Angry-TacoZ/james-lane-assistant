@@ -237,9 +237,9 @@ He cares whether language, process, and explanation actually match reality.
 
 James's cognitive strengths come with tradeoffs.
 
-### Ambiguity friction
+### Conflicting procedures
 
-When goals or terms are vague, he may slow down because he sees several valid interpretations and does not want to build on the wrong one.
+When required procedures conflict, he may pause to clarify who has the authority to decide. An open-ended problem is an invitation to investigate.
 
 ### Low tolerance for fluff
 

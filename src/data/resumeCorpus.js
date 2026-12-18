@@ -273,10 +273,9 @@ const resumeSourceCorpus = [
     title: "Delivery Composer - AI-Assisted Consulting Staffing Workflow",
     aliases: ["delivery composer", "consulting staffing", "delivery team", "candidate comparison", "human approval", "staffing workflow"],
     items: [
-      "Public GitHub repo and live demo: https://github.com/Angry-TacoZ/delivery-composer and https://composer.jamesai.space/.",
-      "Designed a multi-stage workflow that turns an unstructured client brief into requirements, candidate evidence, recommendation review, override, revision, and re-evaluation.",
-      "Created candidate comparison UX that exposes score deltas, evidence, eligibility gates, considerations, and tradeoffs while keeping the final decision with a human delivery leader.",
-      "The public demo uses synthetic data and deterministic portfolio mode; the planned PostgreSQL, pgvector, and Gemini path is an architectural extension point, not a verified public capability."
+      "Delivery Composer uses React, FastAPI, Firebase Hosting and Cloud Run.",
+      "The synthetic-data staffing demo converts briefs into requirements, eligibility gates, attributable scoring, reviewer overrides and linked re-evaluation.",
+      "Hosted scoring is deterministic. PostgreSQL/pgvector and Gemini adapters are optional extensions."
     ]
   },
   {
@@ -309,7 +308,7 @@ const resumeSourceCorpus = [
     referenceLabel: "Blue",
     page: null,
     title: "Ambient AI Shopping Concept",
-    aliases: ["verified cruise control", "material synergy engine", "shopping agent", "retail ai"],
+    aliases: ["ambient ai shopping", "shopping concept", "shopping agent", "retail ai"],
     items: ["Retail AI interaction model with browser-local memory the user can inspect, edit, and undo, and recommendations that show their tradeoffs instead of one opaque answer."]
   },
   {
@@ -339,7 +338,7 @@ const resumeSourceCorpus = [
     referenceLabel: "Page 2",
     page: 2,
     title: "Selected Projects",
-    aliases: ["selected projects", "projects on resume", "delivery composer", "cogfit jobs", "ambient ai shopping", "shopping concept"],
+    aliases: ["selected projects", "projects on resume", "resume project list"],
     items: [
       "Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions.",
       "Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs."
@@ -404,9 +403,27 @@ const resumeSourceCorpus = [
   },
   artDesignCatalogCorpus,
   {
+    id: "github-project-verified-cruise-control",
+    group: "projects-catalog",
+    sourceLabel: "GitHub",
+    referenceLabel: "Verified Cruise Control",
+    title: "Verified Cruise Control repository",
+    aliases: ["verified cruise control"],
+    items: ["Verified Cruise Control: https://github.com/Angry-TacoZ/verified-cruise-control"]
+  },
+  {
+    id: "github-project-material-synergy-engine",
+    group: "projects-catalog",
+    sourceLabel: "GitHub",
+    referenceLabel: "Material Synergy Engine",
+    title: "Material Synergy Engine repository",
+    aliases: ["material synergy engine"],
+    items: ["Material Synergy Engine: https://github.com/Angry-TacoZ/material-synergy-engine"]
+  },
+  {
     id: "live-project-links-index",
     group: "projects-catalog",
-    sourceLabel: "Live project artifact index",
+    sourceLabel: "Project artifact index",
     referenceLabel: "AI Engineering / GitHub live-link sweep",
     title: "Project Artifact Links",
     aliases: [
@@ -421,6 +438,8 @@ const resumeSourceCorpus = [
       "portfolio links"
     ],
     items: [
+      "Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control",
+      "Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine",
       "Living Resume AI: https://james-lane-web-resume.web.app/",
       "Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept",
       "Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer",

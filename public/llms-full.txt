@@ -77,10 +77,12 @@ The site uses a lightweight RAG-style assistant. It includes:
 
 This is fair to call lightweight retrieval-augmented generation. It is not an enterprise vector database implementation unless embeddings/vector indexing are added later.
 
-## Live Projects
+## Portfolio projects and repositories
 
 - Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer. Synthetic-data delivery-team composition demo with explicit constraints, attributable scoring, candidate comparison, revision deltas, and human approval. The public deployment uses deterministic portfolio mode; planned database and model adapters are not public capability.
 - Blue - Ambient Shopping Agent: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept. Independent retail AI concept with inspectable browser-local memory, deterministic recommendations, fictional data, and a local curated-shortlist-to-checkout simulation journey. Each generated collection keeps an immutable memory snapshot; rebuilding creates a new collection. It has no external APIs, authentication, real checkout, tracking, inventory, or payment behavior.
+- Verified Cruise Control: https://github.com/Angry-TacoZ/verified-cruise-control (repository). Automotive listing audit prototype; live model accuracy remains unvalidated.
+- Material Synergy Engine: https://github.com/Angry-TacoZ/material-synergy-engine (repository). Seeded 2D material simulation.
 - PDF Equipment Checker: https://pdf-checker-fcd6c.web.app/ and https://github.com/Angry-TacoZ/pdf-equipment-checker. Deterministic tool that compares equipment schedule rows with plan-drawing tags and reports missing, mismatched, and ambiguous results.
 - Personal Job Discovery: https://github.com/Angry-TacoZ/personal-job-discovery. Local-first single-user Python application that monitors public ATS feeds, stores validated listings in SQLite, and explains deterministic match scores. It is not a public job board, private-page crawler, or LLM application.
 - Fieldline - Decision Continuity Artifact: https://github.com/Angry-TacoZ/ai-native-aec-product-design. Speculative local-only AEC product exercise; its approvals, handoff, content, and integrations are simulated.

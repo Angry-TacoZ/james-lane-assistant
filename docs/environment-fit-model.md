@@ -304,7 +304,7 @@ When using this file:
 
 ## Safe Summary
 
-James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to procedurally unclear, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.
+James is best suited to clear, reasoning-heavy, improvement-oriented environments that value written communication, autonomy, and substance over performance. He is less suited to procedurally inconsistent, workplace-politics-heavy, phone-dominant, or improvement-resistant cultures. His performance is highly sensitive to whether the environment turns his systems thinking into leverage or into friction.
 
 ## Interpretation Boundary
 

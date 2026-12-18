@@ -245,9 +245,13 @@ const MODE_GROUP_BOOSTS = {
   resume: ["resume-pdf", "work-location-preference"]
 };
 
+const PROCEDURE_QUESTION = /\b(ambiguity|ambiguous problems?|ambiguous startup|clearly defined problems?|discover requirements|conflicting procedures|operating procedures|open ended problems?)\b/;
+
 const PROJECT_ENTITIES = [
-  { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionPattern: /\bverified cruise control\b/ },
-  { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionPattern: /\bmaterial synergy engine\b/ },
+  { id: "ambient-shopping", questionPattern: /\bambient ai shopping concept\b/, sectionId: "p2-project-ambient-shopping" },
+  { id: "svelte-experiment", questionPattern: /\bsvelte experiment\b/, sectionId: "p2-project-cogfit-jobs" },
+  { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionId: "p2-project-verified-cruise-control" },
+  { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionId: "p2-project-material-synergy-engine" },
   {
     id: "blue-ambient-shopping-agent",
     excludedQuestionPattern: /\bcapital blue cross\b/,
@@ -307,7 +311,7 @@ const PROJECT_ENTITIES = [
   {
     id: "cogfit-jobs",
     questionPattern: /\b(cogfit jobs|cogfit|cogfit-jobs\.web\.app|job fit tool|job fit evaluator|job ad evaluator)\b/,
-    sectionPattern: /\b(cogfit jobs|cogfit|cogfit-jobs\.web\.app|job fit tool|job fit evaluator|job ad evaluator)\b/
+    sectionPattern: /\bcogfit\b/
   },
   {
     id: "cruisn-pa",
@@ -570,6 +574,8 @@ function getIntent(question, preferredIntent = null) {
     return "projects";
   }
 
+  if (isProcedureQuestion(normalized)) return "tradeoffs";
+
   if (
     /\b(medium|article|articles|essay|essays|writing|wrote|written|published writing|published essay|published article|blog|opinion pieces|writing samples)\b/.test(
       normalized
@@ -625,11 +631,13 @@ function getIntent(question, preferredIntent = null) {
     return "education";
   }
 
+  if (/\b(github projects|projects has james built|recent projects|portfolio projects|projects on (his |the )?resume)\b/.test(normalized)) return "projects";
+
   if (/\b(environment|environments|culture|manager|team|workplace politics|organizational politics|best fit conditions|poor fit conditions)\b/.test(normalized)) {
     return "environment";
   }
 
-  if (/\b(tradeoff|tradeoffs|friction|weakness|weaknesses|limitation|limitations|mismatch risk|ambiguity|ambiguous problems|operating procedures)\b/.test(normalized)) {
+  if (/\b(tradeoff|tradeoffs|friction|weakness|weaknesses|limitation|limitations|mismatch risk)\b/.test(normalized)) {
     return "tradeoffs";
   }
 
@@ -668,6 +676,11 @@ function isExampleRequest(normalizedQuestion) {
   return /\b(example|examples|specific example|concrete example|show me one|give me one)\b/.test(normalizedQuestion);
 }
 
+function isProcedureQuestion(question) {
+  return PROCEDURE_QUESTION.test(question) &&
+    !/\b(projects?|experience|qualified|qualifications?|credentials?|capital blue cross|icu medical|randstad|claims|job|role)\b/.test(question);
+}
+
 function getMatchedProjectEntity(normalizedQuestion) {
   return (
     PROJECT_ENTITIES.find(
@@ -685,6 +698,8 @@ function getMatchedWritingEntity(normalizedQuestion) {
 }
 
 function sectionMatchesProjectEntity(section, entity) {
+  if (section.id === "p2-selected-projects") return false;
+  if (entity.sectionId) return section.id === entity.sectionId;
   return entity.sectionPattern.test(getSectionSearchMetadata(section).normalizedText);
 }
 
@@ -840,8 +855,8 @@ function scoreSection(section, queryContext, intent, modeId = null) {
     score += 6;
   }
 
-  if (/\b(ambiguity|ambiguous problems|operating procedures)\b/.test(normalizedQuestion) && normalizedTitle.includes("ambiguity in operating procedures")) {
-    score += 25;
+  if (intent === "tradeoffs" && isProcedureQuestion(normalizedQuestion) && normalizedTitle.includes("ambiguity in operating procedures")) {
+    score += 12;
   }
 
   if (intent === "tradeoffs" && /recurring friction points|recurring tradeoffs|safe summary|misleading simplifications to avoid/.test(normalizedTitle)) {
@@ -1084,6 +1099,11 @@ function pickSections(scoredSections, intent, question = "") {
     const normalizedQuestion = normalizeText(question);
     const matchedProjectEntity = getMatchedProjectEntity(normalizedQuestion);
     const matchedWritingEntity = getMatchedWritingEntity(normalizedQuestion);
+
+    if (intent === "tradeoffs" && isProcedureQuestion(normalizedQuestion)) {
+      const procedure = limitedSections.find(entry => entry.section.id.endsWith("-ambiguity-in-operating-procedures"));
+      if (procedure) return [procedure];
+    }
 
     if (intent === "roleFit" && /hire|hired|degree|degrees|college|credential|credentials|pedigree|nontraditional/.test(normalizedQuestion)) {
       const selected = [];
@@ -1414,6 +1434,10 @@ function pickSections(scoredSections, intent, question = "") {
       }
 
       if (matchedProjectEntity) {
+        if (/\b(github|repo|repository|links?)\b/.test(normalizedQuestion)) {
+          const repository = projectSections.find(entry => entry.section.id === `github-project-${matchedProjectEntity.id}`);
+          if (repository) return [repository];
+        }
         const selected = [];
         const targetedSections = limitedSections
           .filter(

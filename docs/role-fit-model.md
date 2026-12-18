@@ -45,7 +45,7 @@ Ask:
 - Does the role reward systems thinking?
 - Does it require diagnosing causes, not just executing tasks?
 - Does it benefit from identifying process friction or hidden dependencies?
-- Does it require structured reasoning under ambiguity?
+- Does the role allow him to investigate an open-ended problem and define requirements? Are decision authority and acceptance criteria clear?
 - Does it involve translating messy situations into usable models?
 
 Higher cognitive fit is likely when the role values:
@@ -121,7 +121,7 @@ environments are generally better fits.
 Roles in:
 - managed more by internal workplace politics than by function
 - phone-heavy
-- vague
+- unclear about mandatory procedures and decision authority
 - hierarchy-protective
 - improvement-resistant
 

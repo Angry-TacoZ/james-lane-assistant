@@ -6,10 +6,19 @@ export function canUseRemoteSynthesis(hostname) {
 
 export async function synthesize(question, retrievedMatches, options = {}) {
   try {
+    // Respect the Function's eight-item limit without truncating the project index.
+    const matches = retrievedMatches.flatMap(match => {
+      if (match.ref !== "live-project-links-index") return [match];
+      const parts = [];
+      for (let i = 0; i < match.items.length; i += 8) {
+        parts.push({ ...match, items: match.items.slice(i, i + 8) });
+      }
+      return parts;
+    });
     const response = await fetch(SYNTHESIS_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question, matches: retrievedMatches, mode: options.mode ?? null })
+      body: JSON.stringify({ question, matches, mode: options.mode ?? null })
     });
 
     if (!response.ok) {

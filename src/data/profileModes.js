@@ -78,7 +78,7 @@ export const profileModes = [
         eyebrow: "Mismatch Risk",
         title: "Open-ended problems, clear procedures",
         body:
-          "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He prefers to know who makes the call and which rules apply.",
+          "James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
         ref: "environment-fit-model / Low-Fit Environment Traits"
       }
     ]

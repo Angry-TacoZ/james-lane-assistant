@@ -45,7 +45,7 @@ General clinical framing:
 
 Work-relevant interpretation for James:
 - Social cues may require more explicitness than in highly indirect workplaces.
-- Executive-function friction may show up around task initiation, prioritization, switching contexts, tracking many loose threads, or maintaining momentum when tasks are vague.
+- Executive-function friction may show up around task initiation, prioritization, switching contexts, tracking many loose threads, or maintaining momentum when priorities or mandatory steps conflict.
 - Sensory input can be more draining in noisy, chaotic, crowded, fluorescent, or interruption-heavy environments.
 - Written structure, clear priorities, asynchronous communication, reduced interruptions, and explicit expectations are practical supports.
 
@@ -116,7 +116,7 @@ Represent this preference as practical fit logic, not convenience-seeking.
 
 ## Employer-Facing Safe Summary
 
-James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why vague, socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.
+James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.
 
 ## Source Notes For General Medical Definitions
 

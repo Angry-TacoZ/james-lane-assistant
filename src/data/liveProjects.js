@@ -134,5 +134,19 @@ export const liveProjects = [
       "Benchmark-style tool dependency graph that maps prerequisite inputs, precursor tools, user-input fallbacks, and risk-confirmation edges for agent workflows.",
     url: "https://github.com/Angry-TacoZ/dep-graph",
     ref: "Public GitHub repo / dep-graph"
+  },
+  {
+    id: "verified-cruise-control",
+    title: "Verified Cruise Control",
+    description: "Automotive listing audit prototype that checks image evidence against vehicle-specific rules. Live model accuracy remains unvalidated.",
+    url: "https://github.com/Angry-TacoZ/verified-cruise-control",
+    ref: "Public GitHub repository"
+  },
+  {
+    id: "material-synergy-engine",
+    title: "Material Synergy Engine",
+    description: "A reproducible 2D simulation of heat transfer, phase changes and combustion. Particle Lab demonstrates 19 materials.",
+    url: "https://github.com/Angry-TacoZ/material-synergy-engine",
+    ref: "Public GitHub repository"
   }
 ];
