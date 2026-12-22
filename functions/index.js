@@ -36,7 +36,7 @@ const UNDOCUMENTED_QUALIFICATION_ANSWER = "The approved sources do not establish
 const PROJECT_NAME_PATTERNS = [
   /\bverified cruise control\b/i,
   /\b(conquest ?lands|godot game)\b/i,
-  /\b(astra|ai audio capability lab|audio evaluations?)\b/i,
+  /\b(astra|ai audio capability lab|audio evaluations?|white[ -]noise trials?|close pitches|pitch[ -]ranking|native audio.*white[ -]noise)\b/i,
   /\bmaterial synergy engine\b/i,
   /\b(best buy blue|ambient ai shopping agent)\b/i,
   /\bblue\b(?!\s+cross\b)/i,
@@ -82,7 +82,7 @@ function fallbackFormat(retrievedMatches) {
       const facts = match.items
         .map((item) => item.trim())
         .filter((item) => item && !item.endsWith(":"))
-        .slice(0, 3);
+        .slice(0, match.ref === "p1-tools-and-platforms" ? undefined : 3);
 
       return facts.length ? `${match.title}: ${facts.join(" ")}` : match.title;
     })

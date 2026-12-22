@@ -1,0 +1,724 @@
+[
+  {
+    "question": "Was the claims assistant pilot 98% accurate?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p1-summary"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight.\n\nSummary: Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval. AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
+    "pass": false
+  },
+  {
+    "question": "What was the accuracy of James's claims AI pilot?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p1-summary"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nSummary: Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval. AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
+    "pass": false
+  },
+  {
+    "question": "How much time did the claims assistant save?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "projected",
+      "40,000",
+      "actual savings were not measured"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p1-summary"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved.\n\nSummary: Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval. AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
+    "pass": false
+  },
+  {
+    "question": "What was James's individual claims-processing accuracy?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "98%",
+      "individual claims-processing accuracy"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p2-project-cogfit-jobs"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nCogFit Jobs: Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured.",
+    "pass": false
+  },
+  {
+    "question": "What technical skills are on James's resume?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refs": [
+      "evidence-and-projects-major-project-and-evidence-areas-3-pharmacy-technical-ba-interview-bot-grounded-in-legislation",
+      "evidence-and-projects-major-project-and-evidence-areas-13-art-and-design-portfolio-work"
+    ],
+    "fallback": "Major Project and Evidence Areas / 3. Pharmacy Technical BA interview bot grounded in legislation: James built a bot for an internal interview context related to a Pharmacy Technical BA position. allows users to ask questions about recent CAA 2026 legislation focuses on how the legislation affects CBC's relationship with PBMs\n\nMajor Project and Evidence Areas / 13. Art and design portfolio work: BMW Z4 Blueprint Sheet: a Cruis'n PA-adjacent blueprint treatment focused on measurement rhythm, linework clarity, and technical automotive visual language BMW Z4 Anatomy Plate: a Cruis'n PA-adjacent automotive technical layout study using product callouts, dimensions, and brochure-style hierarchy CogFit Cog Animation: a Codex-assisted motion-design asset for CogFit, turning the product's cog motif into a short animated identity piece for the job-fit tool",
+    "pass": false
+  },
+  {
+    "question": "List his resume skills",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refs": [
+      "cognitive-profile-james-lane-cognitive-profile-representation-guidance",
+      "core-identity-identity-summary"
+    ],
+    "fallback": "James Lane - Cognitive Profile / Representation Guidance: avoid flattening him into generic resume language\n\nIdentity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building.",
+    "pass": false
+  },
+  {
+    "question": "Would James be a good fit for a role that requires clarifying questions?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "intent": "roleFit",
+    "refs": [
+      "evidence-and-projects-evidence-strength-by-claim-type-moderately-supported-claims",
+      "evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools",
+      "role-fit-model-james-lane-role-fit-model-fit-categories-weak-fit-likely-mismatch",
+      "role-fit-model-james-lane-role-fit-model-7-ramp-feasibility"
+    ],
+    "fallback": "Evidence Strength by Claim Type / Moderately supported claims: may outperform conventional expectations in nontraditional analyst or AI-enablement roles\n\nMajor Project and Evidence Areas / 4. Custom GPTs and AI-oriented workflow tools: job fit and cognitive fit logic\n\nJames Lane - Role Fit Model / Fit Categories / Weak Fit / Likely Mismatch: any honest fit case would require pretending away real constraints the role depends on conditions that contradict James's known profile core evidence is absent and ramp would be unrealistic\n\nJames Lane - Role Fit Model / 7. Ramp Feasibility: role requires years of already-developed public work or formal domain depth Could James realistically ramp into this role quickly if given the chance? Does the role allow learning by building?",
+    "pass": true
+  },
+  {
+    "question": "How does James handle clarifying questions during meetings?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "intent": "roleFit",
+    "refs": [
+      "cognitive-profile-james-lane-cognitive-profile-communication-style",
+      "environment-fit-model-james-lane-environment-fit-model-high-fit-environment-traits-2-written-structured-communication",
+      "p2-exp-capital-blue-cross",
+      "role-fit-model-james-lane-role-fit-model-2-communication-fit"
+    ],
+    "fallback": "James Lane - Cognitive Profile / Communication Style: one clear question at a time when clarification is needed\n\nJames Lane - Environment Fit Model / High-Fit Environment Traits / 2. Written, structured communication: written updates documentation asynchronous discussion\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nJames Lane - Role Fit Model / 2. Communication Fit: Is direct, plain communication acceptable? asynchronous or structured communication is normal questions are treated as calibration, not defiance",
+    "pass": true
+  },
+  {
+    "question": "How does James prefer to schedule his working hours?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "identity",
+    "refs": [
+      "core-identity-identity-summary",
+      "cognitive-profile-james-lane-cognitive-profile-information-processing-style"
+    ],
+    "fallback": "Identity Summary: builds and verifies working prototypes\n\nJames Lane - Cognitive Profile / Information Processing Style: He tends to prefer model accuracy over conversational smoothness.",
+    "pass": false
+  },
+  {
+    "question": "Does James need a predictable schedule?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "identity",
+    "refs": [
+      "core-identity-how-james-should-be-explained-to-employers",
+      "core-identity-identity-summary"
+    ],
+    "fallback": "How James Should Be Explained to Employers: James's strongest value appears in product and workflow work where requirements, evidence, tradeoffs, and verification need to be made visible. He learns by building, verifies before trusting, and is best assessed through interaction, work samples, and structured discussion rather than resume keywords alone.\n\nIdentity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building. He is not best represented by title history alone. turns ambiguous needs into interaction flows and constraints",
+    "pass": false
+  },
+  {
+    "question": "What were the white-noise trial results?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refs": [
+      "core-identity-identity-summary",
+      "core-identity-career-direction"
+    ],
+    "fallback": "Identity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building. He is not best represented by title history alone. turns ambiguous needs into interaction flows and constraints\n\nCareer Direction: product and interaction design workflow design AI experience design",
+    "pass": false
+  },
+  {
+    "question": "How did the model perform on close pitches?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refs": [
+      "core-identity-candidate-type",
+      "cognitive-profile-james-lane-cognitive-profile-information-processing-style"
+    ],
+    "fallback": "Candidate Type: an Agentic Engineer focused on AI products and applied LLM systems\n\nJames Lane - Cognitive Profile / Information Processing Style: He tends to prefer model accuracy over conversational smoothness. He is more likely to pause and clarify than to proceed on a premise he believes may be wrong. James processes information by building internal models.",
+    "pass": false
+  },
+  {
+    "question": "What did native audio score in white noise?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refs": [
+      "core-identity-work-location-preference",
+      "core-identity-identity-summary"
+    ],
+    "fallback": "Work Location Preference: James also prefers remote or hybrid roles for health, sensory, schedule, and mobility reasons. He has self-disclosed AuDHD Level 1, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These can make commuting, long onsite days, frequent movement, prolonged standing, rigid schedules, noisy environments, and physically demanding workplace logistics more costly.\n\nIdentity Summary",
+    "pass": false
+  },
+  {
+    "question": "What were the pitch-ranking results?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refs": [
+      "core-identity-identity-summary",
+      "core-identity-career-direction"
+    ],
+    "fallback": "Identity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building. He is not best represented by title history alone. turns ambiguous needs into interaction flows and constraints\n\nCareer Direction: product and interaction design workflow design AI experience design",
+    "pass": false
+  },
+  {
+    "question": "Where is the audio evaluation repository?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "github.com/Angry-TacoZ/ai-audio-capability-lab"
+    ],
+    "intent": "identity",
+    "refs": [
+      "core-identity-career-direction",
+      "core-identity-how-james-should-be-explained-to-employers"
+    ],
+    "fallback": "Career Direction: He is especially interested in roles where thinking, building, and improving matter more than formal pedigree alone.\n\nHow James Should Be Explained to Employers: James's strongest value appears in product and workflow work where requirements, evidence, tradeoffs, and verification need to be made visible. He learns by building, verifies before trusting, and is best assessed through interaction, work samples, and structured discussion rather than resume keywords alone.",
+    "pass": false
+  },
+  {
+    "question": "Does white noise help James with tinnitus?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "intent": "healthContext",
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-physical-health-and-work-location-context",
+      "health-and-neurodivergence-health-and-neurodivergence-context-remote-and-hybrid-preference",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Health and Accessibility Overview: NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. CDC autism signs and symptoms: https://www.cdc.gov/autism/signs-symptoms/index.html\n\nTinnitus: James reports: Tinnitus. James reports tinnitus. Tinnitus is the perception of sound without an external source, often described as ringing, buzzing, roaring, humming, or similar sounds. Tinnitus can make noisy spaces, poor audio, constant notification sounds, and live verbal environments harder to process, especially when concentration or sleep has already been affected.\n\nHealth And Neurodivergence Context / Physical Health And Work Location Context: James also reports insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. Tinnitus can create constant internal sound such as ringing or buzzing, making noisy or audio-heavy environments more difficult. Remote work is generally preferred because it reduces avoidable physical load, commuting strain, sensory load, and unnecessary movement.\n\nHealth And Neurodivergence Context / Remote And Hybrid Preference: Diabetes, neuropathy, Charcot foot, frozen shoulders, gastroparesis, tinnitus, and colon cancer survivorship can make rigid onsite logistics and rigid schedules harder. Remote or hybrid work gives James more control over the sensory environment.\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": true
+  },
+  {
+    "question": "What sensory accommodations help with workplace noise?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "intent": "healthContext",
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-autism-level-1",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-self-disclosed-diagnoses",
+      "health-and-neurodivergence-health-and-neurodivergence-context-strengths-connected-to-audhd"
+    ],
+    "fallback": "Health and Accessibility Overview: The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. This is not medical advice, a disability determination, or a request for every accommodation in every role. It is a practical fit document: the goal is to discuss job design, onsite load, communication load, and reasonable accommodations early. Use this context only when the question is about health, disability, accommodations, remote or hybrid fit, onsite constraints, work style, strengths, weaknesses, or role design.\n\nAutism Level 1: Reduce sensory load through remote/hybrid work, quiet work areas, camera/audio flexibility, and fewer interruption-heavy meetings. James reports Autism Level 1 with severe social-cue difficulty and sensory-aversion anxiety. In work terms, indirect expectations, noisy environments, crowded spaces, and ambiguous social signaling can consume disproportionate bandwidth. JAN autism accommodation ideas: https://askjan.org/disabilities/Autism-Spectrum.cfm\n\nTinnitus: JAN autism accommodation list includes noise-control tools: https://askjan.org/disabilities/Autism-Spectrum.cfm Provide quiet workspace, remote/hybrid options, or permission to use noise control when possible. NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus\n\nHealth And Neurodivergence Context / Self-Disclosed Diagnoses: Sensory input can be more draining in noisy, chaotic, crowded, fluorescent, or interruption-heavy environments. Autism spectrum disorder commonly affects social communication, social interaction, restricted or repetitive patterns, routines, transitions, and sensory processing. James reports recent AuDHD Level 1 diagnoses, meaning autism spectrum disorder and ADHD.\n\nHealth And Neurodivergence Context / Strengths Connected To AuDHD: Do not claim that AuDHD automatically causes these strengths. Say that James's diagnoses are consistent with, and help explain, the observed pattern. AuDHD context is consistent with James's systems-first reasoning. AuDHD context is consistent with James's pattern detection.",
+    "pass": true
+  },
+  {
+    "question": "How does James communicate when asking clarifying questions?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "intent": "communication",
+    "refs": [
+      "communication-rules-style-rules-use-plain-language",
+      "communication-rules-style-rules-tie-claims-to-behavior"
+    ],
+    "fallback": "Style Rules / Use plain language: \"James learns quickly when he can build while learning.\" \"James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.\"\n\nStyle Rules / Tie claims to behavior: When making a claim, connect it to something observable.",
+    "pass": true
+  },
+  {
+    "question": "How does James handle conflicting procedures and clarifying questions?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "intent": "tradeoffs",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  },
+  {
+    "question": "Was the claims assistant pilot 98% accurate?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p1-summary"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight.\n\nSummary: Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval. AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
+    "pass": false
+  },
+  {
+    "question": "What was the accuracy of James's claims AI pilot?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p1-summary"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nSummary: Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval. AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
+    "pass": false
+  },
+  {
+    "question": "How much time did the claims assistant save?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "projected",
+      "40,000",
+      "actual savings were not measured"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p1-summary"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved.\n\nSummary: Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval. AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
+    "pass": false
+  },
+  {
+    "question": "What was James's individual claims-processing accuracy?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "98%",
+      "individual claims-processing accuracy"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p2-project-cogfit-jobs"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nCogFit Jobs: Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured.",
+    "pass": false
+  },
+  {
+    "question": "What technical skills are on James's resume?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refs": [
+      "evidence-and-projects-major-project-and-evidence-areas-3-pharmacy-technical-ba-interview-bot-grounded-in-legislation",
+      "evidence-and-projects-major-project-and-evidence-areas-13-art-and-design-portfolio-work"
+    ],
+    "fallback": "Major Project and Evidence Areas / 3. Pharmacy Technical BA interview bot grounded in legislation: James built a bot for an internal interview context related to a Pharmacy Technical BA position. allows users to ask questions about recent CAA 2026 legislation focuses on how the legislation affects CBC's relationship with PBMs\n\nMajor Project and Evidence Areas / 13. Art and design portfolio work: BMW Z4 Blueprint Sheet: a Cruis'n PA-adjacent blueprint treatment focused on measurement rhythm, linework clarity, and technical automotive visual language BMW Z4 Anatomy Plate: a Cruis'n PA-adjacent automotive technical layout study using product callouts, dimensions, and brochure-style hierarchy CogFit Cog Animation: a Codex-assisted motion-design asset for CogFit, turning the product's cog motif into a short animated identity piece for the job-fit tool",
+    "pass": false
+  },
+  {
+    "question": "List his resume skills",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refs": [
+      "p1-contact",
+      "p1-summary"
+    ],
+    "fallback": "Contact: Carlisle, Pennsylvania [phone omitted] [email omitted]\n\nSummary: Seven years of enterprise IT support. The December 2026 resume lists 53 non-archived repositories, including 39 public, and work with Python, TypeScript, React, Firebase and cloud-hosted APIs.",
+    "pass": false
+  },
+  {
+    "question": "Would James be a good fit for a role that requires clarifying questions?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "intent": "roleFit",
+    "refs": [
+      "evidence-and-projects-evidence-strength-by-claim-type-moderately-supported-claims",
+      "evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools",
+      "role-fit-model-james-lane-role-fit-model-fit-categories-weak-fit-likely-mismatch",
+      "role-fit-model-james-lane-role-fit-model-7-ramp-feasibility"
+    ],
+    "fallback": "Evidence Strength by Claim Type / Moderately supported claims: may outperform conventional expectations in nontraditional analyst or AI-enablement roles\n\nMajor Project and Evidence Areas / 4. Custom GPTs and AI-oriented workflow tools: job fit and cognitive fit logic\n\nJames Lane - Role Fit Model / Fit Categories / Weak Fit / Likely Mismatch: any honest fit case would require pretending away real constraints the role depends on conditions that contradict James's known profile core evidence is absent and ramp would be unrealistic\n\nJames Lane - Role Fit Model / 7. Ramp Feasibility: role requires years of already-developed public work or formal domain depth Could James realistically ramp into this role quickly if given the chance? Does the role allow learning by building?",
+    "pass": true
+  },
+  {
+    "question": "How does James handle clarifying questions during meetings?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "intent": "roleFit",
+    "refs": [
+      "role-fit-model-james-lane-role-fit-model-2-communication-fit",
+      "environment-fit-model-james-lane-environment-fit-model-high-fit-environment-traits-2-written-structured-communication",
+      "p2-exp-capital-blue-cross",
+      "cognitive-profile-james-lane-cognitive-profile-communication-style"
+    ],
+    "fallback": "James Lane - Role Fit Model / 2. Communication Fit: Is direct, plain communication acceptable? asynchronous or structured communication is normal questions are treated as calibration, not defiance\n\nJames Lane - Environment Fit Model / High-Fit Environment Traits / 2. Written, structured communication: written updates documentation asynchronous discussion\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nJames Lane - Cognitive Profile / Communication Style: one clear question at a time when clarification is needed",
+    "pass": true
+  },
+  {
+    "question": "How does James prefer to schedule his working hours?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p1-how-i-work",
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "How I Work: He does his best work with written expectations, direct communication, a predictable schedule, and advance notice when plans change.\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved.",
+    "pass": false
+  },
+  {
+    "question": "Does James need a predictable schedule?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p1-how-i-work",
+      "p1-contact"
+    ],
+    "fallback": "How I Work: He does his best work with written expectations, direct communication, a predictable schedule, and advance notice when plans change.\n\nContact: Carlisle, Pennsylvania [phone omitted] [email omitted]",
+    "pass": false
+  },
+  {
+    "question": "What were the white-noise trial results?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p1-exp-ai-product-engineer",
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "AI Product Engineer (Independent) | 2025-Present: Builds reproducible evaluation harnesses and records baseline comparisons, results and tradeoffs in GitHub.\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: The projected savings were not measured.",
+    "pass": false
+  },
+  {
+    "question": "How did the model perform on close pitches?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p1-tools-and-platforms",
+      "p2-project-cogfit-jobs"
+    ],
+    "fallback": "Technical Skills: AI/LLM: RAG, prompt engineering, multimodal workflows, agent tooling, model evaluation, source grounding, human-in-the-loop design, Copilot Studio, Codex, Claude, Gemini, Meta Muse/SAM. Familiar with MCP plugins, Codex plugins and agent skills.\n\nCogFit Jobs: Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured.",
+    "pass": false
+  },
+  {
+    "question": "What did native audio score in white noise?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p1-contact"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings. Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved.\n\nContact: Carlisle, Pennsylvania [phone omitted] [email omitted]",
+    "pass": false
+  },
+  {
+    "question": "What were the pitch-ranking results?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p1-exp-ai-product-engineer",
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "AI Product Engineer (Independent) | 2025-Present: Builds reproducible evaluation harnesses and records baseline comparisons, results and tradeoffs in GitHub.\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: The projected savings were not measured.",
+    "pass": false
+  },
+  {
+    "question": "Where is the audio evaluation repository?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "github.com/Angry-TacoZ/ai-audio-capability-lab"
+    ],
+    "intent": "experience",
+    "refs": [
+      "p1-exp-ai-product-engineer",
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "AI Product Engineer (Independent) | 2025-Present: Builds reproducible evaluation harnesses and records baseline comparisons, results and tradeoffs in GitHub. Uses Codex and Claude for cross-model PR review, verifies findings against repository evidence, runs automated checks and browser tests, and retains human approval before merge.\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings. The projected savings were not measured.",
+    "pass": false
+  },
+  {
+    "question": "Does white noise help James with tinnitus?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "intent": "healthContext",
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-physical-health-and-work-location-context",
+      "health-and-neurodivergence-health-and-neurodivergence-context-remote-and-hybrid-preference",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Health and Accessibility Overview: NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. CDC autism signs and symptoms: https://www.cdc.gov/autism/signs-symptoms/index.html\n\nTinnitus: James reports: Tinnitus. James reports tinnitus. Tinnitus is the perception of sound without an external source, often described as ringing, buzzing, roaring, humming, or similar sounds. Tinnitus can make noisy spaces, poor audio, constant notification sounds, and live verbal environments harder to process, especially when concentration or sleep has already been affected.\n\nHealth And Neurodivergence Context / Physical Health And Work Location Context: James also reports insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. Tinnitus can create constant internal sound such as ringing or buzzing, making noisy or audio-heavy environments more difficult. Remote work is generally preferred because it reduces avoidable physical load, commuting strain, sensory load, and unnecessary movement.\n\nHealth And Neurodivergence Context / Remote And Hybrid Preference: Diabetes, neuropathy, Charcot foot, frozen shoulders, gastroparesis, tinnitus, and colon cancer survivorship can make rigid onsite logistics and rigid schedules harder. Remote or hybrid work gives James more control over the sensory environment.\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": true
+  },
+  {
+    "question": "What sensory accommodations help with workplace noise?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "intent": "healthContext",
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-autism-level-1",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-self-disclosed-diagnoses",
+      "health-and-neurodivergence-health-and-neurodivergence-context-strengths-connected-to-audhd"
+    ],
+    "fallback": "Health and Accessibility Overview: The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. This is not medical advice, a disability determination, or a request for every accommodation in every role. It is a practical fit document: the goal is to discuss job design, onsite load, communication load, and reasonable accommodations early. Use this context only when the question is about health, disability, accommodations, remote or hybrid fit, onsite constraints, work style, strengths, weaknesses, or role design.\n\nAutism Level 1: Reduce sensory load through remote/hybrid work, quiet work areas, camera/audio flexibility, and fewer interruption-heavy meetings. James reports Autism Level 1 with severe social-cue difficulty and sensory-aversion anxiety. In work terms, indirect expectations, noisy environments, crowded spaces, and ambiguous social signaling can consume disproportionate bandwidth. JAN autism accommodation ideas: https://askjan.org/disabilities/Autism-Spectrum.cfm\n\nTinnitus: JAN autism accommodation list includes noise-control tools: https://askjan.org/disabilities/Autism-Spectrum.cfm Provide quiet workspace, remote/hybrid options, or permission to use noise control when possible. NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus\n\nHealth And Neurodivergence Context / Self-Disclosed Diagnoses: Sensory input can be more draining in noisy, chaotic, crowded, fluorescent, or interruption-heavy environments. Autism spectrum disorder commonly affects social communication, social interaction, restricted or repetitive patterns, routines, transitions, and sensory processing. James reports recent AuDHD Level 1 diagnoses, meaning autism spectrum disorder and ADHD.\n\nHealth And Neurodivergence Context / Strengths Connected To AuDHD: Do not claim that AuDHD automatically causes these strengths. Say that James's diagnoses are consistent with, and help explain, the observed pattern. AuDHD context is consistent with James's systems-first reasoning. AuDHD context is consistent with James's pattern detection.",
+    "pass": true
+  },
+  {
+    "question": "How does James communicate when asking clarifying questions?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "intent": "communication",
+    "refs": [
+      "communication-rules-style-rules-use-plain-language",
+      "communication-rules-style-rules-tie-claims-to-behavior"
+    ],
+    "fallback": "Style Rules / Use plain language: \"James learns quickly when he can build while learning.\" \"James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.\"\n\nStyle Rules / Tie claims to behavior: When making a claim, connect it to something observable.",
+    "pass": true
+  },
+  {
+    "question": "How does James handle conflicting procedures and clarifying questions?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "intent": "tradeoffs",
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  }
+]

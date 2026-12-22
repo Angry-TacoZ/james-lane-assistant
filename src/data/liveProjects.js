@@ -136,6 +136,20 @@ export const liveProjects = [
     ref: "Public GitHub repo / dep-graph"
   },
   {
+    id: "conquestlands",
+    title: "Conquestlands",
+    description: "Multiplayer survival game prototype built with AI agents, Godot, Blender and Krita. Explore crafting, territory control and staged world generation in the source.",
+    url: "https://github.com/Angry-TacoZ/Conquestlands",
+    ref: "GitHub only / Game prototype"
+  },
+  {
+    id: "astra",
+    title: "Astra Audio Capability Lab",
+    description: "Research comparing GPT-6.3 Astra native audio, spectrograms and FFT analysis on pitch ranking. The repository includes trial results and replayable evidence.",
+    url: "https://github.com/Angry-TacoZ/ai-audio-capability-lab",
+    ref: "GitHub / Research evidence"
+  },
+  {
     id: "verified-cruise-control",
     title: "Verified Cruise Control",
     description: "Automotive listing audit prototype that checks image evidence against vehicle-specific rules. Live model accuracy remains unvalidated.",
