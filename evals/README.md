@@ -1,3 +1,17 @@
+## V5 independent review follow-up
+
+19 questions in both Profile and Resume with actual mode defaults. One deterministic pass each on Node 24.13.1:
+
+| Revision | Passed | Failed | Output |
+| --- | ---: | ---: | --- |
+| Main 0513d53 | 12 | 26 | [Base](results/review-base.json) |
+| Reviewed PR 562945a | 6 | 32 | [Reviewed](results/review-reviewed.json) |
+| Fix 66f4a4f | 38 | 0 | [Fixed](results/review-fixed.json) |
+
+Use npm ci in each checkout. Copy scripts/resume-review.mjs from 66f4a4f to each older checkout. Run `npx vite-node scripts/resume-review.mjs --capture-review fixed` substituting base or reviewed as appropriate. Email and phone numbers are redacted. The report saves fallback text, intent, refs and the joint answer/fallback verdict. The script checks required phrases, selected intents, exclusive audio evidence and exclusion of Astra for health questions. An intent pass alone does not establish answer quality. Base and reviewed both missed the combined schedule distinction; only the reviewed revision lost role and meeting routing. The eleven original V5 cases remain separate.
+
+Candidate-only tests additionally inspect submitted matches, server validation, mocked HTTP 503 and Function formatting, provenance and selective retrieval. Playwright submits skills and pilot questions locally on mobile and desktop. No paid calls, provider judgments or general accuracy estimate. Multi-topic conversations and live Claude wording are outside this comparison.
+
 ## December V5 resume
 
 Baseline 0513d53 [results](results/resume-v5-baseline.json): 0/11. Candidate a868296 [results](results/resume-v5-candidate.json): 11/11. This measures coverage of the **new** resume, not general accuracy. For example, the old list correctly reflected the old PDF but omitted two new projects. White-noise questions previously returned unrelated health context.
