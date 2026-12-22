@@ -35,6 +35,8 @@ const CATEGORICAL_QUALIFICATION_DENIAL_PATTERN = /^\s*no\b\s*(?:[.,:;!?-]|$)|\b(
 const UNDOCUMENTED_QUALIFICATION_ANSWER = "The approved sources do not establish that formal qualification.";
 const PROJECT_NAME_PATTERNS = [
   /\bverified cruise control\b/i,
+  /\b(conquest ?lands|godot game)\b/i,
+  /\b(astra|ai audio capability lab|audio evaluations?)\b/i,
   /\bmaterial synergy engine\b/i,
   /\b(best buy blue|ambient ai shopping agent)\b/i,
   /\bblue\b(?!\s+cross\b)/i,

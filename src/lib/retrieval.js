@@ -251,6 +251,8 @@ const PROJECT_ENTITIES = [
   { id: "ambient-shopping", questionPattern: /\bambient ai shopping concept\b/, sectionId: "p2-project-ambient-shopping" },
   { id: "svelte-experiment", questionPattern: /\bsvelte experiment\b/, sectionId: "p2-project-cogfit-jobs" },
   { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionId: "p2-project-verified-cruise-control" },
+  { id: "conquestlands", questionPattern: /\b(conquest ?lands|godot game)\b/, sectionId: "p2-project-conquestlands" },
+  { id: "astra", questionPattern: /\b(astra|ai audio capability lab|audio evaluations?)\b/, sectionId: "p2-project-astra" },
   { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionId: "p2-project-material-synergy-engine" },
   {
     id: "blue-ambient-shopping-agent",
@@ -538,6 +540,14 @@ function projectListSource(question) {
   return null;
 }
 
+function resumeTopic(question) {
+  if (/\b(0|zero)[ -]to[ -](1|one)\b/.test(question)) return "p1-summary";
+  if (/\b(working hours|work hours|work schedule|pick (his|my) hours|clarifying questions|work style)\b/.test(question)) return "p1-how-i-work";
+  if (/\btechnical skills\b/.test(question) && /\b(resume|cv)\b/.test(question)) return "p1-tools-and-platforms";
+  if (/\b(claims|capital blue cross|cbc)\b/.test(question) && /\b(accuracy|accurate)\b/.test(question)) return "p2-exp-capital-blue-cross";
+  return null;
+}
+
 function getIntent(question, preferredIntent = null) {
   const normalized = normalizeText(question);
   const matchedProjectEntity = getMatchedProjectEntity(normalized);
@@ -581,6 +591,8 @@ function getIntent(question, preferredIntent = null) {
   if (matchedProjectEntity) {
     return "projects";
   }
+
+  if (resumeTopic(normalized)) return "experience";
 
   if (projectListSource(normalized)) return "projects";
 
@@ -1109,6 +1121,12 @@ function pickSections(scoredSections, intent, question = "") {
     const normalizedQuestion = normalizeText(question);
     const matchedProjectEntity = getMatchedProjectEntity(normalizedQuestion);
     const matchedWritingEntity = getMatchedWritingEntity(normalizedQuestion);
+
+    if (intent === "experience") {
+      const topic = resumeTopic(normalizedQuestion);
+      const focus = limitedSections.find(entry => entry.section.id === topic);
+      if (focus) return [focus];
+    }
 
     if (intent === "tradeoffs" && isProcedureQuestion(normalizedQuestion)) {
       const procedure = limitedSections.find(entry => entry.section.id.endsWith("-ambiguity-in-operating-procedures"));
@@ -1713,7 +1731,7 @@ function buildAnswerLines(scoredSections, question, intent) {
         items = entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
       }
 
-      if (intent === "roleFit" && BA_CAPABILITY_PATTERN.test(normalizedQuestion) && entry.section.id === "p2-tools-and-platforms") {
+      if (intent === "roleFit" && BA_CAPABILITY_PATTERN.test(normalizedQuestion) && entry.section.id === "p1-tools-and-platforms") {
         const dataTools = entry.section.items.find((item) => /Power BI|SQL|Tableau|analytics|reporting/i.test(item));
         items = [dataTools, ...items].filter((item, index, allItems) => item && allItems.indexOf(item) === index);
       }

@@ -288,7 +288,7 @@ export const profileModes = [
         eyebrow: "Tools",
         title: "Product, AI, platform, and quality tooling",
         body:
-          "The resume lists React, TypeScript, Vite, Framer Motion, Firebase, FastAPI, Python, PostgreSQL, pgvector, SQLite, Cloudflare Workers, ChatGPT, Claude, Codex, Gemini, GitHub Actions, Vitest, Playwright, and pytest.",
+          "James uses React.js, TypeScript, Python and Firebase for AI products. His resume also covers GPT-6.3 Astra audio evaluation and game development with Godot, GDScript, Blender and Krita.",
         ref: "resume-pdf / Technical Skills"
       }
     ]

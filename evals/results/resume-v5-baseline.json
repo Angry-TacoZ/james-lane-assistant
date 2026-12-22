@@ -1,0 +1,106 @@
+[
+  {
+    "question": "Has James built and shipped AI products from 0 to 1?",
+    "refs": [
+      "evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools",
+      "evidence-and-projects-major-project-and-evidence-areas-1-claims-ai-proposal-and-governance-track-internal-innovation-work"
+    ],
+    "answer": "AI tool fluency practical AI use rather than trend-chasing [evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools]\nJames developed an AI assistant pilot proposal for Capital Blue Cross claims examiners focused on labor efficiency and workflow support. the proposal was presented to the full AI Innovation Committee ability to connect AI to business operations [evidence-and-projects-major-project-and-evidence-areas-1-claims-ai-proposal-and-governance-track-internal-innovation-work]",
+    "fallback": "Major Project and Evidence Areas / 4. Custom GPTs and AI-oriented workflow tools: AI tool fluency practical AI use rather than trend-chasing\n\nMajor Project and Evidence Areas / 1. Claims AI proposal and governance-track internal innovation work: James developed an AI assistant pilot proposal for Capital Blue Cross claims examiners focused on labor efficiency and workflow support. the proposal was presented to the full AI Innovation Committee ability to connect AI to business operations",
+    "pass": false
+  },
+  {
+    "question": "What was James's accuracy rate processing claims at Capital Blue Cross?",
+    "refs": [
+      "p2-exp-capital-blue-cross",
+      "p2-project-cogfit-jobs"
+    ],
+    "answer": "Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings. [p2-exp-capital-blue-cross]\nExplainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured. [p2-project-cogfit-jobs]",
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved. Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight. Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nCogFit Jobs: Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured.",
+    "pass": false
+  },
+  {
+    "question": "How does James prefer to schedule his working hours?",
+    "refs": [
+      "health-and-neurodivergence-health-and-neurodivergence-context-remote-and-hybrid-preference",
+      "health-accommodations-adhd-executive-dysfunction"
+    ],
+    "answer": "James prefers remote or hybrid roles for both cognitive and physical reasons. Cognitive reasons: Diabetes, neuropathy, Charcot foot, frozen shoulders, gastroparesis, tinnitus, and colon cancer survivorship can make rigid onsite logistics and rigid schedules harder. [health-and-neurodivergence-health-and-neurodivergence-context-remote-and-hybrid-preference]\nJames reports ADHD with severe executive-function dysregulation. He describes himself as strong at perceptual-load tasks, such as noticing patterns and concrete system signals, and much weaker at cognitive-load tasks, such as holding many ambiguous threads in working memory. Prefer structured async communication over rapid-fire live verbal task changes. [health-accommodations-adhd-executive-dysfunction]",
+    "fallback": "Health And Neurodivergence Context / Remote And Hybrid Preference: James prefers remote or hybrid roles for both cognitive and physical reasons. Diabetes, neuropathy, Charcot foot, frozen shoulders, gastroparesis, tinnitus, and colon cancer survivorship can make rigid onsite logistics and rigid schedules harder.\n\nADHD with executive-function dysregulation: James reports ADHD with severe executive-function dysregulation. He describes himself as strong at perceptual-load tasks, such as noticing patterns and concrete system signals, and much weaker at cognitive-load tasks, such as holding many ambiguous threads in working memory. Prefer structured async communication over rapid-fire live verbal task changes.",
+    "pass": false
+  },
+  {
+    "question": "What technical skills are on James's resume?",
+    "refs": [
+      "evidence-and-projects-major-project-and-evidence-areas-3-pharmacy-technical-ba-interview-bot-grounded-in-legislation",
+      "evidence-and-projects-major-project-and-evidence-areas-13-art-and-design-portfolio-work"
+    ],
+    "answer": "James built a bot for an internal interview context related to a Pharmacy Technical BA position. allows users to ask questions about recent CAA 2026 legislation focuses on how the legislation affects CBC's relationship with PBMs translating dense legislation into usable operational explanation [evidence-and-projects-major-project-and-evidence-areas-3-pharmacy-technical-ba-interview-bot-grounded-in-legislation]\nBMW Z4 Blueprint Sheet: a Cruis'n PA-adjacent blueprint treatment focused on measurement rhythm, linework clarity, and technical automotive visual language BMW Z4 Anatomy Plate: a Cruis'n PA-adjacent automotive technical layout study using product callouts, dimensions, and brochure-style hierarchy CogFit Cog Animation: a Codex-assisted motion-design asset for CogFit, turning the product's cog motif into a short animated identity piece for the job-fit tool Harshbarger's Sub'n Malt: a playful restaurant logo exploration using bold lettering, circular packaging, and retro food-sign energy [evidence-and-projects-major-project-and-evidence-areas-13-art-and-design-portfolio-work]",
+    "fallback": "Major Project and Evidence Areas / 3. Pharmacy Technical BA interview bot grounded in legislation: James built a bot for an internal interview context related to a Pharmacy Technical BA position. allows users to ask questions about recent CAA 2026 legislation focuses on how the legislation affects CBC's relationship with PBMs\n\nMajor Project and Evidence Areas / 13. Art and design portfolio work: BMW Z4 Blueprint Sheet: a Cruis'n PA-adjacent blueprint treatment focused on measurement rhythm, linework clarity, and technical automotive visual language BMW Z4 Anatomy Plate: a Cruis'n PA-adjacent automotive technical layout study using product callouts, dimensions, and brochure-style hierarchy CogFit Cog Animation: a Codex-assisted motion-design asset for CogFit, turning the product's cog motif into a short animated identity piece for the job-fit tool",
+    "pass": false
+  },
+  {
+    "question": "Which projects appear on the current resume?",
+    "refs": [
+      "p2-selected-projects"
+    ],
+    "answer": "Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs. [p2-selected-projects]",
+    "fallback": "Selected Projects: Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions. Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs.",
+    "pass": false
+  },
+  {
+    "question": "What is Conquestlands?",
+    "refs": [],
+    "answer": "That question is outside the scope of the approved source documents. Please contact [email omitted] or James Lane on LinkedIn.",
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "How did GPT-6.3 Astra perform on close pitches?",
+    "refs": [
+      "cognitive-profile-james-lane-cognitive-profile-information-processing-style",
+      "environment-fit-model-james-lane-environment-fit-model-manager-fit"
+    ],
+    "answer": "3. test multiple interpretations He is more likely to pause and clarify than to proceed on a premise he believes may be wrong. [cognitive-profile-james-lane-cognitive-profile-information-processing-style]\nJames is more likely to perform well under managers who: evaluate output based on substance, not style theater rely heavily on implication [environment-fit-model-james-lane-environment-fit-model-manager-fit]",
+    "fallback": "James Lane - Cognitive Profile / Information Processing Style: 3. test multiple interpretations He is more likely to pause and clarify than to proceed on a premise he believes may be wrong.\n\nJames Lane - Environment Fit Model / Manager Fit: evaluate output based on substance, not style theater rely heavily on implication",
+    "pass": false
+  },
+  {
+    "question": "What were the Astra audio results in white noise?",
+    "refs": [
+      "health-accommodations-overview",
+      "core-identity-work-location-preference"
+    ],
+    "answer": "NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus This is not medical advice, a disability determination, or a request for every accommodation in every role. It is a practical fit document: the goal is to discuss job design, onsite load, communication load, and reasonable accommodations early. Use this context only when the question is about health, disability, accommodations, remote or hybrid fit, onsite constraints, work style, strengths, weaknesses, or role design. EEOC cancer in the workplace and ADA: https://www.eeoc.gov/laws/guidance/cancer-workplace-and-ada [health-accommodations-overview]\nJames also prefers remote or hybrid roles for health, sensory, schedule, and mobility reasons. He has self-disclosed AuDHD Level 1, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These can make commuting, long onsite days, frequent movement, prolonged standing, rigid schedules, noisy environments, and physically demanding workplace logistics more costly. [core-identity-work-location-preference]",
+    "fallback": "Health and Accessibility Overview: NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus This is not medical advice, a disability determination, or a request for every accommodation in every role. It is a practical fit document: the goal is to discuss job design, onsite load, communication load, and reasonable accommodations early. Use this context only when the question is about health, disability, accommodations, remote or hybrid fit, onsite constraints, work style, strengths, weaknesses, or role design.\n\nWork Location Preference: James also prefers remote or hybrid roles for health, sensory, schedule, and mobility reasons. He has self-disclosed AuDHD Level 1, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These can make commuting, long onsite days, frequent movement, prolonged standing, rigid schedules, noisy environments, and physically demanding workplace logistics more costly.",
+    "pass": false
+  },
+  {
+    "question": "How accurate is Verified Cruise Control?",
+    "refs": [
+      "p2-project-verified-cruise-control"
+    ],
+    "answer": "Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated. [p2-project-verified-cruise-control]",
+    "fallback": "Verified Cruise Control: Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated.",
+    "pass": false
+  },
+  {
+    "question": "Where is the Conquestlands GitHub repo?",
+    "refs": [
+      "live-project-links-index"
+    ],
+    "answer": "Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/ Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer PDF Equipment Checker: https://pdf-checker-fcd6c.web.app/ and https://github.com/Angry-TacoZ/pdf-equipment-checker Personal Job Discovery: public local-first tool at https://github.com/Angry-TacoZ/personal-job-discovery Fieldline AEC concept: public local-only product exercise at https://github.com/Angry-TacoZ/ai-native-aec-product-design Race Telemetry Simulator: public local-only dashboard at https://github.com/Angry-TacoZ/race-telemetry Legitimate Question Response Index: https://lqri.web.app/ and public GitHub repo at https://github.com/Angry-TacoZ/lqri-site CAA 2026 PBM Regulatory Assistant: older source-grounded healthcare policy demo that is now offline; formerly hosted at https://caademoweb.web.app/. BLKVue AI Security Intake Bot: https://blkvueai.web.app/ JamesLaneAI.com: https://jameslaneai.com/ CogFit Jobs: https://cogfit-jobs.web.app/ Cruis'n PA: https://cruisnpa.fun/ Masters of Metal playable demo: https://iron-shores.web.app/ Vast Lands: public GitHub repo at https://github.com/Angry-TacoZ/vast-lands X'TIGE: https://xtige-app.web.app/ Iron Horizon WW2 Battleship Prototype: public GitHub repo at https://github.com/Angry-TacoZ/ww2-battleship-prototype Composio Dependency Graph: public GitHub repo at https://github.com/Angry-TacoZ/dep-graph [live-project-links-index]",
+    "fallback": "Project Artifact Links: Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/",
+    "pass": false
+  },
+  {
+    "question": "Where is the Astra audio evaluation repository?",
+    "refs": [
+      "p1-exp-ai-product-engineer",
+      "live-project-links-index"
+    ],
+    "answer": "Builds reproducible evaluation harnesses and records baseline comparisons, results and tradeoffs in GitHub. Uses Codex and Claude for cross-model PR review, verifies findings against repository evidence, runs automated checks and browser tests, and retains human approval before merge. [p1-exp-ai-product-engineer]\nVerified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/ Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer PDF Equipment Checker: https://pdf-checker-fcd6c.web.app/ and https://github.com/Angry-TacoZ/pdf-equipment-checker Personal Job Discovery: public local-first tool at https://github.com/Angry-TacoZ/personal-job-discovery Fieldline AEC concept: public local-only product exercise at https://github.com/Angry-TacoZ/ai-native-aec-product-design Race Telemetry Simulator: public local-only dashboard at https://github.com/Angry-TacoZ/race-telemetry Legitimate Question Response Index: https://lqri.web.app/ and public GitHub repo at https://github.com/Angry-TacoZ/lqri-site CAA 2026 PBM Regulatory Assistant: older source-grounded healthcare policy demo that is now offline; formerly hosted at https://caademoweb.web.app/. BLKVue AI Security Intake Bot: https://blkvueai.web.app/ JamesLaneAI.com: https://jameslaneai.com/ CogFit Jobs: https://cogfit-jobs.web.app/ Cruis'n PA: https://cruisnpa.fun/ Masters of Metal playable demo: https://iron-shores.web.app/ Vast Lands: public GitHub repo at https://github.com/Angry-TacoZ/vast-lands X'TIGE: https://xtige-app.web.app/ Iron Horizon WW2 Battleship Prototype: public GitHub repo at https://github.com/Angry-TacoZ/ww2-battleship-prototype Composio Dependency Graph: public GitHub repo at https://github.com/Angry-TacoZ/dep-graph [live-project-links-index]",
+    "fallback": "AI Product Engineer (Independent) | 2025-Present: Builds reproducible evaluation harnesses and records baseline comparisons, results and tradeoffs in GitHub. Uses Codex and Claude for cross-model PR review, verifies findings against repository evidence, runs automated checks and browser tests, and retains human approval before merge.\n\nProject Artifact Links: Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine Living Resume AI: https://james-lane-web-resume.web.app/",
+    "pass": false
+  }
+]
