@@ -40,7 +40,7 @@ export function formatFallbackAnswer(retrievedMatches) {
       const facts = match.items
         .map((item) => item.trim())
         .filter((item) => item && !item.endsWith(":"))
-        .slice(0, 3);
+        .slice(0, match.ref === "p1-tools-and-platforms" ? undefined : 3);
 
       return facts.length ? `${match.title}: ${facts.join(" ")}` : match.title;
     })

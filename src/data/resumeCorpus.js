@@ -214,9 +214,9 @@ const resumeSourceCorpus = [
     title: "Summary",
     aliases: ["summary", "overview", "background", "profile", "about"],
     items: [
-      "AI product engineer building retrieval-backed assistants, multimodal AI workflows, and deterministic decision-support systems.",
-      "Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval.",
-      "Seven years of enterprise IT support. The December 2026 resume lists 53 non-archived repositories, including 39 public, and work with Python, TypeScript, React, Firebase and cloud-hosted APIs."
+      "James has built and shipped AI products from 0 to 1, including a portfolio assistant that shows its sources and a job-fit tool that explains its recommendations.",
+      "James took a claims assistant from proposal to pilot approval at Capital Blue Cross.",
+      "He has seven years of enterprise IT support experience. His independent work includes evaluating how AI models interpret sound and images and using coding agents to build a multiplayer game."
     ]
   },
   {
@@ -226,12 +226,21 @@ const resumeSourceCorpus = [
     referenceLabel: "Page 1",
     page: 1,
     title: "How I Work",
-    aliases: ["work style", "work environment", "neurodivergent", "autism", "adhd", "written expectations", "direct communication", "systems thinking"],
+    aliases: ["work style", "work environment", "working hours", "work schedule", "clarifying questions", "direct feedback", "deadlines"],
     items: [
       "James identifies as neurodivergent, with Autism Level 1 and ADHD, and says this shapes how he works.",
-      "He does his best work with written expectations, direct communication, a predictable schedule, and advance notice when plans change.",
-      "He brings deep focus, pattern recognition and a habit of finding process failures beneath symptoms. He learns by building, testing and refining his understanding."
+      "James asks clarifying questions and works best when he can pick his hours to meet a deadline.",
+      "He enjoys solving ambiguous problems. Clear operating procedures and direct feedback help him focus on decisions that require judgment."
     ]
+  },
+  {
+    id: "work-design-hours",
+    group: "work-design",
+    sourceLabel: "Resume and Health & Accessibility Lens",
+    referenceLabel: "Working hours and breaks",
+    title: "Working hours and schedule preferences",
+    aliases: ["predictable schedule", "working hours", "flexible hours", "work schedule", "pick his hours"],
+    items: ["James asks clarifying questions and works best when he can pick his hours to meet a deadline. He values predictable expectations and breaks, which need not mean fixed daily hours."]
   },
   {
     id: "p1-tools-and-platforms",
@@ -242,10 +251,12 @@ const resumeSourceCorpus = [
     title: "Technical Skills",
     aliases: ["skills", "tools", "technologies", "frameworks", "technical stack", "platforms", "ai", "llm", "backend", "quality", "delivery"],
     items: [
-      "AI/LLM: RAG, prompt engineering, multimodal workflows, agent tooling, model evaluation, source grounding, human-in-the-loop design, Copilot Studio, Codex, Claude, Gemini, Meta Muse/SAM. Familiar with MCP plugins, Codex plugins and agent skills.",
-      "Languages and frameworks: TypeScript, JavaScript, Python, React, Svelte (prototype/experiment), Vite, FastAPI, Django, Framer Motion, HTML/CSS.",
-      "Data and platform: PostgreSQL, pgvector, SQLite, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run.",
-      "Quality and delivery: Git/GitHub, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, comparative evaluation, secret scanning and deployment verification."
+      "AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM.",
+      "Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).",
+      "Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS.",
+      "Game development and art: Godot, GDScript, Phaser, Blender and Krita.",
+      "Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run.",
+      "Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification."
     ]
   },
   {
@@ -270,12 +281,23 @@ const resumeSourceCorpus = [
     sourceLabel: RESUME_SOURCE_LABEL,
     referenceLabel: "Page 2",
     page: 2,
-    title: "Delivery Composer - AI-Assisted Consulting Staffing Workflow",
+    title: "Delivery Composer",
     aliases: ["delivery composer", "consulting staffing", "delivery team", "candidate comparison", "human approval", "staffing workflow"],
     items: [
-      "Delivery Composer uses React, FastAPI, Firebase Hosting and Cloud Run.",
+      "Delivery Composer uses React.js, FastAPI, Firebase Hosting and Cloud Run.",
       "The synthetic-data staffing demo converts briefs into requirements, eligibility gates, attributable scoring, reviewer overrides and linked re-evaluation.",
-      "Hosted scoring is deterministic. PostgreSQL/pgvector and Gemini adapters are optional extensions."
+      "Hosted scoring is deterministic."
+    ]
+  },
+  {
+    id: "delivery-composer-adapters",
+    group: "projects-catalog",
+    sourceLabel: "Delivery Composer repository",
+    referenceLabel: "Optional integrations",
+    title: "Delivery Composer adapters",
+    aliases: ["delivery composer", "adapters", "pgvector"],
+    items: [
+      "PostgreSQL/pgvector and Gemini adapters are optional extensions to Delivery Composer, not the hosted scoring path."
     ]
   },
   {
@@ -287,19 +309,36 @@ const resumeSourceCorpus = [
     title: "Living Resume / Recruiter Assistant",
     aliases: ["james ai", "living resume", "recruiter assistant", "voice guidance"],
     items: [
-      "Source-grounded portfolio assistant built with Vite, JavaScript, Firebase Functions and Claude. It shows evidence and uses deterministic retrieval and fallback, server-side source allowlisting and bounded synthesis.",
-      "Responsive Playwright checks and GitHub Actions verify the application."
+      "Living Resume is a portfolio assistant built with Vite, JavaScript, Firebase Functions and Claude. It shows evidence, limits Claude to approved material on the server and provides a local fallback."
     ]
   },
   {
+    id: "living-resume-verification",
+    group: "projects-catalog",
+    sourceLabel: "James Lane Assistant repository",
+    referenceLabel: "Verification workflow",
+    title: "James AI verification",
+    aliases: ["living resume ai", "playwright"],
+    items: ["James AI uses deterministic retrieval, server-side source allowlisting and bounded synthesis. Responsive Playwright checks and GitHub Actions verify the application."]
+  },
+  {
     id: "p2-project-cogfit-jobs",
+    group: "projects-catalog",
+    sourceLabel: "CogFit Jobs project evidence",
+    referenceLabel: "Svelte experiment",
+    title: "CogFit Jobs",
+    aliases: ["cogfit jobs", "cogfit", "job fit evaluator", "work-fit interface"],
+    items: ["An unmerged Svelte experiment on CogFit Jobs reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured."]
+  },
+  {
+    id: "resume-cogfit-jobs",
     group: "resume-pdf",
     sourceLabel: RESUME_SOURCE_LABEL,
     referenceLabel: "Page 2",
     page: 2,
     title: "CogFit Jobs",
-    aliases: ["cogfit jobs", "cogfit", "job fit evaluator", "work-fit interface"],
-    items: ["Explainable job-fit prototype built with React, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage controls. An unmerged Svelte experiment reduced entry JS by 34.46% raw and 30.33% gzipped. Seven local UI checks passed on both revisions; runtime speed was not measured."]
+    aliases: ["cogfit jobs", "job fit prototype"],
+    items: ["CogFit Jobs is a job-fit prototype built with React.js, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage limits. A separate Svelte experiment reduced compressed entry bundle size by 30.33%."]
   },
   {
     id: "p2-project-ambient-shopping",
@@ -319,7 +358,27 @@ const resumeSourceCorpus = [
     page: 2,
     title: "Verified Cruise Control",
     aliases: ["verified cruise control"],
-    items: ["Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It uses image localization, conditional crop re-analysis, vehicle-specific rules, five-state evidence reconciliation, durable jobs and spending caps. PR #3 documented 387 passing backend tests; live model accuracy remains unvalidated."]
+    items: ["Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It checks advertised adaptive cruise control against photos and vehicle documentation, using thumbnail screening and spending caps. Failed live runs are logged, reviewers make final decisions and real-world accuracy remains unvalidated."]
+  },
+  {
+    id: "p2-project-conquestlands",
+    group: "resume-pdf",
+    sourceLabel: RESUME_SOURCE_LABEL,
+    referenceLabel: "Page 2",
+    page: 2,
+    title: "Conquestlands",
+    aliases: ["conquestlands", "conquest lands", "godot game"],
+    items: ["James uses AI agents to build Conquestlands, a first-person multiplayer survival prototype in Godot using GDScript, Blender for 3D modeling and Krita for artwork. He built crafting and territory control mechanics, tested in-engine and staged world generation to improve loading."]
+  },
+  {
+    id: "p2-project-astra",
+    group: "resume-pdf",
+    sourceLabel: RESUME_SOURCE_LABEL,
+    referenceLabel: "Page 2",
+    page: 2,
+    title: "GPT-6.3 Astra Audio Evaluations",
+    aliases: ["astra", "audio evaluations", "ai audio capability lab", "pitch ranking"],
+    items: ["James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions."]
   },
   {
     id: "p2-project-material-synergy-engine",
@@ -329,7 +388,7 @@ const resumeSourceCorpus = [
     page: 2,
     title: "Material Synergy Engine",
     aliases: ["material synergy engine"],
-    items: ["Material Synergy Engine is a reusable 2D simulation core built with TypeScript, Phaser and Vite. Particle Lab demonstrates 19 materials with seeded simulation, thermal transfer, phase changes and combustion."]
+    items: ["Material Synergy Engine uses TypeScript, Phaser and Vite. James separated simulation logic from rendering so seeded tests can reproduce heat transfer, phase changes and combustion. The Particle Lab demo includes 19 materials."]
   },
   {
     id: "p2-selected-projects",
@@ -340,8 +399,7 @@ const resumeSourceCorpus = [
     title: "Selected Projects",
     aliases: ["selected projects", "projects on resume", "resume project list"],
     items: [
-      "Verified Cruise Control audits automotive listings. Material Synergy Engine simulates material interactions.",
-      "Delivery Composer turns client briefs into requirements and eligibility gates using synthetic data. Hosted scoring is deterministic; PostgreSQL/pgvector and Gemini adapters are optional extensions. Other selected projects include Living Resume / Recruiter Assistant and CogFit Jobs."
+      "The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine."
     ]
   },
   {
@@ -353,10 +411,10 @@ const resumeSourceCorpus = [
     title: "AI Product Engineer (Independent) | 2025-Present",
     aliases: ["current role", "current job", "ai product engineer", "independent", "jameslaneai", "james lane ai", "consulting"],
     items: [
-      "Designs, builds and deploys AI products combining model outputs with deterministic validation, source evidence, human review and explicit failure states.",
-      "Builds reproducible evaluation harnesses and records baseline comparisons, results and tradeoffs in GitHub.",
-      "Uses Codex and Claude for cross-model PR review, verifies findings against repository evidence, runs automated checks and browser tests, and retains human approval before merge.",
-      "Enforces trust boundaries, server-side secrets, input validation, spending controls, scoped changes and traceable releases."
+      "Builds and deploys AI tools in Python, TypeScript, React.js and Firebase, using rules to check evidence and flag uncertain results for human review.",
+      "Designs repeatable evaluations, compares approaches on the same inputs and publishes results, failed runs and limitations on GitHub.",
+      "Uses Codex and Claude to write and review changes, checks findings against code and runs automated tests and browser checks before approving a merge.",
+      "Keeps credentials on the server, validates incoming requests and sets model spending limits."
     ]
   },
   {
@@ -381,17 +439,16 @@ const resumeSourceCorpus = [
     title: "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026",
     aliases: ["capital blue cross", "cbc", "claims examiner", "claims examiner i", "claims", "facets", "phi-safe claims ai pilot"],
     items: [
-      "Identified recurring workflow failures and designed a PHI-safe claims assistant with source grounding, linked-step navigation, refusal boundaries and human oversight.",
-      "Proposed a PHI-safe AI assistant pilot for claims workflows, with source grounding, linked-step navigation, human review gates, and governance boundaries. A VP and both enterprise AI committees backed the proposal; it projected 40,000 labor hours a year in savings and the pilot was approved.",
-      "Began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
-      "The projected savings were not measured."
+      "In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented.",
+      "At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured.",
+      "He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings."
     ]
   },
   {
     id: "p2-exp-randstad-icu-medical",
     group: "resume-pdf",
     sourceLabel: RESUME_SOURCE_LABEL,
-    referenceLabel: "Pages 1-2",
+    referenceLabel: "Page 1",
     page: 1,
     title: "Help Desk Analyst / Enterprise Systems Support - ICU Medical via Randstad | 2018-2025",
     aliases: ["randstad", "icu medical", "help desk analyst", "enterprise systems support", "enterprise it", "oracle ebs", "active directory", "azure ad"],
@@ -402,6 +459,18 @@ const resumeSourceCorpus = [
     ]
   },
   artDesignCatalogCorpus,
+  ...[
+    ["conquestlands", "Conquestlands", "Conquestlands"],
+    ["astra", "GPT-6.3 Astra Audio Evaluations", "ai-audio-capability-lab"]
+  ].map(([id, name, repo]) => ({
+    id: `github-project-${id}`,
+    group: "projects-catalog",
+    sourceLabel: "GitHub",
+    referenceLabel: name,
+    title: `${name} repository`,
+    aliases: [id],
+    items: [`${name}: https://github.com/Angry-TacoZ/${repo}`]
+  })),
   {
     id: "github-project-verified-cruise-control",
     group: "projects-catalog",
@@ -451,6 +520,8 @@ const resumeSourceCorpus = [
     items: [
       "Verified Cruise Control (repository): https://github.com/Angry-TacoZ/verified-cruise-control",
       "Material Synergy Engine (repository): https://github.com/Angry-TacoZ/material-synergy-engine",
+      "Conquestlands (repository): https://github.com/Angry-TacoZ/Conquestlands",
+      "GPT-6.3 Astra Audio Evaluations (repository): https://github.com/Angry-TacoZ/ai-audio-capability-lab",
       "Living Resume AI: https://james-lane-web-resume.web.app/",
       "Blue - Ambient AI Shopping Agent Concept: https://angry-tacoz.github.io/best-buy-blue-concept/ and https://github.com/Angry-TacoZ/best-buy-blue-concept",
       "Delivery Composer: https://composer.jamesai.space/ and https://github.com/Angry-TacoZ/delivery-composer",

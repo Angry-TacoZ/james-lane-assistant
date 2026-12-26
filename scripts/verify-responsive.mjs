@@ -417,6 +417,27 @@ async function verifyResumeViewer(browser) {
       await page.selectOption("[data-mode-select]", "resume");
       await page.waitForSelector("[data-resume-viewer]");
       assert(await page.locator("[data-resume-download]").isVisible(), `${viewport.name}/resume assistant focus no longer exposes the PDF download`);
+      for (const mode of ["resume", "profile"]) {
+        await page.selectOption("[data-mode-select]", mode);
+        const input = page.locator("[data-home-input]");
+        const history = page.locator("[data-home-history]");
+        await input.fill("What technical skills are on James's resume?");
+        await input.press("Enter");
+        await history.getByText(/Playwright/).first().waitFor();
+        const answer = await history.innerText();
+        for (const term of ["model evaluation", "Codex", "React.js", "Godot", "PostgreSQL", "Cloud Run", "pytest"]) {
+          assert(answer.includes(term), mode + " missing skill: " + term);
+        }
+        await input.fill("Was the claims assistant pilot 98% accurate?");
+        await input.press("Enter");
+        await history.getByText(/No measured pilot accuracy is documented/).first().waitFor();
+        assert((await history.innerText()).includes("not the pilot"), "Claims accuracy misattributed");
+      }
+      await page.goto(BASE_URL + "/#projects", { waitUntil: "networkidle" });
+      for (const repo of ["Conquestlands", "ai-audio-capability-lab"]) {
+        const card = page.locator('article[data-open-url="https://github.com/Angry-TacoZ/' + repo + '"]');
+        assert(await card.isVisible() && /GitHub/i.test(await card.innerText()), repo + " repository card missing");
+      }
     } finally {
       await context.close();
     }

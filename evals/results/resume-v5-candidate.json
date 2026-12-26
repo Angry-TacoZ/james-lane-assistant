@@ -1,0 +1,101 @@
+[
+  {
+    "question": "Has James built and shipped AI products from 0 to 1?",
+    "refs": [
+      "p1-summary"
+    ],
+    "answer": "James has built and shipped AI products from 0 to 1, including a portfolio assistant that shows its sources and a job-fit tool that explains its recommendations. He has seven years of enterprise IT support experience. His independent work includes evaluating how AI models interpret sound and images and using coding agents to build a multiplayer game. Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval. [p1-summary]",
+    "fallback": "Summary: James has built and shipped AI products from 0 to 1, including a portfolio assistant that shows its sources and a job-fit tool that explains its recommendations. He has seven years of enterprise IT support experience. His independent work includes evaluating how AI models interpret sound and images and using coding agents to build a multiplayer game. Advanced a healthcare AI assistant through VP sponsorship and enterprise governance to pilot approval.",
+    "pass": true
+  },
+  {
+    "question": "What was James's accuracy rate processing claims at Capital Blue Cross?",
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "answer": "James maintained a 98% accuracy rate in claims processing at Capital Blue Cross. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings, not measured results. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings. [p2-exp-capital-blue-cross]",
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: James maintained a 98% accuracy rate in claims processing at Capital Blue Cross. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings, not measured results. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "How does James prefer to schedule his working hours?",
+    "refs": [
+      "p1-how-i-work"
+    ],
+    "answer": "James asks clarifying questions and works best when he can pick his hours to meet a deadline. [p1-how-i-work]",
+    "fallback": "How I Work: James asks clarifying questions and works best when he can pick his hours to meet a deadline.",
+    "pass": true
+  },
+  {
+    "question": "What technical skills are on James's resume?",
+    "refs": [
+      "p1-tools-and-platforms"
+    ],
+    "answer": "Technical skills include TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. AI/LLM: RAG, prompt engineering, multimodal workflows, agent tooling, model evaluation, source grounding, human-in-the-loop design, Copilot Studio, Codex, Claude, Gemini, GPT-6.3 Astra, Meta Muse/SAM. Familiar with MCP plugins, Codex plugins and agent skills. [p1-tools-and-platforms]",
+    "fallback": "Technical Skills: Technical skills include TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. AI/LLM: RAG, prompt engineering, multimodal workflows, agent tooling, model evaluation, source grounding, human-in-the-loop design, Copilot Studio, Codex, Claude, Gemini, GPT-6.3 Astra, Meta Muse/SAM. Familiar with MCP plugins, Codex plugins and agent skills.",
+    "pass": true
+  },
+  {
+    "question": "Which projects appear on the current resume?",
+    "refs": [
+      "p2-selected-projects"
+    ],
+    "answer": "The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine. [p2-selected-projects]",
+    "fallback": "Selected Projects: The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine.",
+    "pass": true
+  },
+  {
+    "question": "What is Conquestlands?",
+    "refs": [
+      "p2-project-conquestlands"
+    ],
+    "answer": "James uses AI agents to build Conquestlands, a first-person multiplayer survival prototype in Godot using GDScript, Blender for 3D modeling and Krita for artwork. He built crafting and territory control mechanics, tested in-engine and staged world generation to improve loading. [p2-project-conquestlands]",
+    "fallback": "Conquestlands: James uses AI agents to build Conquestlands, a first-person multiplayer survival prototype in Godot using GDScript, Blender for 3D modeling and Krita for artwork. He built crafting and territory control mechanics, tested in-engine and staged world generation to improve loading.",
+    "pass": true
+  },
+  {
+    "question": "How did GPT-6.3 Astra perform on close pitches?",
+    "refs": [
+      "p2-project-astra"
+    ],
+    "answer": "James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions. [p2-project-astra]",
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.",
+    "pass": true
+  },
+  {
+    "question": "What were the Astra audio results in white noise?",
+    "refs": [
+      "p2-project-astra"
+    ],
+    "answer": "James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions. [p2-project-astra]",
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.",
+    "pass": true
+  },
+  {
+    "question": "How accurate is Verified Cruise Control?",
+    "refs": [
+      "p2-project-verified-cruise-control"
+    ],
+    "answer": "Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It checks advertised adaptive cruise control against photos and vehicle documentation, using thumbnail screening and spending caps. Failed live runs are logged, reviewers make final decisions and real-world accuracy remains unvalidated. [p2-project-verified-cruise-control]",
+    "fallback": "Verified Cruise Control: Verified Cruise Control is a multimodal automotive listing audit prototype using Python, Django, SQLite, a Chrome extension and Meta Muse/SAM. It checks advertised adaptive cruise control against photos and vehicle documentation, using thumbnail screening and spending caps. Failed live runs are logged, reviewers make final decisions and real-world accuracy remains unvalidated.",
+    "pass": true
+  },
+  {
+    "question": "Where is the Conquestlands GitHub repo?",
+    "refs": [
+      "github-project-conquestlands"
+    ],
+    "answer": "Conquestlands: https://github.com/Angry-TacoZ/Conquestlands [github-project-conquestlands]",
+    "fallback": "Conquestlands repository: Conquestlands: https://github.com/Angry-TacoZ/Conquestlands",
+    "pass": true
+  },
+  {
+    "question": "Where is the Astra audio evaluation repository?",
+    "refs": [
+      "github-project-astra"
+    ],
+    "answer": "GPT-6.3 Astra Audio Evaluations: https://github.com/Angry-TacoZ/ai-audio-capability-lab [github-project-astra]",
+    "fallback": "GPT-6.3 Astra Audio Evaluations repository: GPT-6.3 Astra Audio Evaluations: https://github.com/Angry-TacoZ/ai-audio-capability-lab",
+    "pass": true
+  }
+]
