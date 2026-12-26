@@ -1,3 +1,7 @@
+## V5 follow-up: skills, audio and source attribution
+
+25 prompts in Profile and Resume. [88c0fd2 baseline](results/review-before-nits.json) passed 38/50; [5f59d99 candidate](results/review-after-nits.json) passed 50/50. Use Node 24, npm ci and scripts/resume-review.mjs from 5f59d99 on both revisions. Run `npx vite-node scripts/resume-review.mjs --capture-review before-nits` on baseline and substitute `after-nits` on candidate. Same deterministic scoring as below plus source restrictions and single-category checks. No live model calls. The original 38 cases stayed green. Separate review found uncovered API and Model Context Protocol queries and comparisons using "against"; these are not counted as passes in this set.
+
 ## V5 independent review follow-up
 
 19 questions in both Profile and Resume with actual mode defaults. One deterministic pass each on Node 24.13.1:
