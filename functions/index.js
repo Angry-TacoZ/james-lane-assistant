@@ -36,7 +36,7 @@ const UNDOCUMENTED_QUALIFICATION_ANSWER = "The approved sources do not establish
 const PROJECT_NAME_PATTERNS = [
   /\bverified cruise control\b/i,
   /\b(conquest ?lands|godot game)\b/i,
-  /\b(astra|ai audio capability lab|audio evaluations?|white[ -]noise trials?|close pitches|pitch[ -]ranking|native audio.*white[ -]noise)\b/i,
+  /\b(astra|ai audio capability lab|audio evaluations?|white[ -]noise trials?|close pitches|pitch[ -]ranking|spectrograms?|fft|native audio)\b/i,
   /\bmaterial synergy engine\b/i,
   /\b(best buy blue|ambient ai shopping agent)\b/i,
   /\bblue\b(?!\s+cross\b)/i,

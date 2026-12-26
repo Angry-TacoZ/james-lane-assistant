@@ -252,7 +252,7 @@ const PROJECT_ENTITIES = [
   { id: "svelte-experiment", questionPattern: /\bsvelte experiment\b/, sectionId: "p2-project-cogfit-jobs" },
   { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionId: "p2-project-verified-cruise-control" },
   { id: "conquestlands", questionPattern: /\b(conquest ?lands|godot game)\b/, sectionId: "p2-project-conquestlands" },
-  { id: "astra", questionPattern: /\b(astra|ai audio capability lab|audio evaluations?|white[ -]noise trials?|close pitches|pitch[ -]ranking|native audio.*white[ -]noise)\b/, sectionId: "p2-project-astra" },
+  { id: "astra", questionPattern: /\b(astra|ai audio capability lab|audio evaluations?|white[ -]noise trials?|close pitches|pitch[ -]ranking|spectrograms?|fft|native audio)\b/, sectionId: "p2-project-astra" },
   { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionId: "p2-project-material-synergy-engine" },
   {
     id: "blue-ambient-shopping-agent",
@@ -541,17 +541,17 @@ function projectListSource(question) {
 }
 
 function resumeSkills(question) {
-  return /\bskills\b/.test(question) && /\b(resume|cv|technical skills)\b/.test(question)
+  return /\bskills\b/.test(question)
     && !/\b(soft|interpersonal|leadership|communication)\b/.test(question);
 }
 
 const skillCategories = [
-  [/\b(databases?|data|cloud|sql|postgresql|sqlite|firebase|infrastructure)\b/, "Data and platform:"],
-  [/\b(testing|tests|automated|quality|playwright|pytest|vitest|devops)\b/, "Quality and delivery:"],
-  [/\b(game|gaming|art|godot|blender|krita)\b/, "Game development and art:"],
-  [/\b(languages?|programming|frameworks?|python|javascript|react|typescript)\b/, "Languages and frameworks:"],
-  [/\b(ai|llm|evaluation|rag)\b/, "AI and evaluation:"],
-  [/\b(agents?|codex|mcp)\b/, "Agent workflows:"]
+  [/\b(databases?|data|cloud|sql|postgresql|sqlite|firebase|infrastructure|pgvector|cloudflare|rest|json|app check|hosting|auth)\b/, "Data and platform:"],
+  [/\b(testing|tests|automated|quality|playwright|pytest|vitest|devops|git|github actions|ci cd|eslint|secret scanning|deployment verification)\b/, "Quality and delivery:"],
+  [/\b(game|gaming|art|godot|blender|krita|gdscript|phaser)\b/, "Game development and art:"],
+  [/\b(languages?|programming|frameworks?|python|javascript|react|typescript|svelte|vite|fastapi|django|framer motion|html|css)\b/, "Languages and frameworks:"],
+  [/\b(ai|llm|evaluation|rag|copilot|claude|gemini|muse|prompt engineering)\b/, "AI and evaluation:"],
+  [/\b(agents?|codex|mcp|plugins?)\b/, "Agent workflows:"]
 ];
 
 function resumeTopic(question) {
@@ -1741,7 +1741,8 @@ function buildAnswerLines(scoredSections, question, intent) {
 
       if (entry.section.id === "p1-tools-and-platforms" && intent === "skills" && resumeSkills(normalizedQuestion)) {
         const categories = skillCategories.filter(([pattern]) => pattern.test(normalizedQuestion));
-        items = entry.section.items.filter(item => !categories.length || categories.some(([, label]) => item.startsWith(label)));
+        const specific = entry.section.items.filter(item => categories.some(([, label]) => item.startsWith(label)));
+        items = specific.length ? specific : entry.section.items;
       }
 
       if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")
@@ -1812,7 +1813,9 @@ function buildAnswerLines(scoredSections, question, intent) {
 }
 
 function isOutOfScope(scoredSections, question) {
-  if (UNSUPPORTED_PATTERN.test(question)) {
+  // Exempt only comparisons between documented methods, not other comparisons in the prompt.
+  const screened = question.replace(/\b(?:(?:spectrograms?|native audio|fft) compare (?:to|with)|(?:compare|comparison (?:of|between)) (?:spectrograms?|native audio|fft) (?:to|with|and)) (?:spectrograms?|native audio|fft)\b/gi, "");
+  if (UNSUPPORTED_PATTERN.test(screened)) {
     return true;
   }
 

@@ -194,11 +194,11 @@
     },
     "p2-project-material-synergy-engine": {
       "title": "Material Synergy Engine",
-      "sourceLabel": "Material Synergy Engine repository",
-      "referenceLabel": "Particle Lab",
+      "sourceLabel": "James-Lane-Resume.pdf",
+      "referenceLabel": "Page 2",
       "items": [
         "Material Synergy Engine",
-        "Material Synergy Engine is a reusable 2D simulation core built with TypeScript, Phaser and Vite. Particle Lab demonstrates 19 materials with seeded simulation, thermal transfer, phase changes and combustion.",
+        "Material Synergy Engine uses TypeScript, Phaser and Vite. James separated simulation logic from rendering so seeded tests can reproduce heat transfer, phase changes and combustion. The Particle Lab demo includes 19 materials.",
         "Supporting resources:"
       ]
     },

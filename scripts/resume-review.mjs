@@ -8,6 +8,12 @@ const audio = ["2/24", "21/24", "24/24", "24/30", "30/30"];
 const hours = ["pick his hours", "deadline", "predictable", "breaks"];
 export const skills = ["model evaluation", "Python", "React.js", "Godot", "PostgreSQL", "Cloud Run", "Playwright"];
 const cases = [
+  ["What are his skills?", skills],
+  ["Which Svelte skills are on his resume?", ["Svelte"]],
+  ["What are his technical skills in GitHub Actions?", ["GitHub Actions"]],
+  ["How did spectrograms compare to native audio?", audio],
+  ["What were the FFT results in white noise?", audio],
+  ["What does the resume say about Material Synergy Engine?", ["19 materials"]],
   ["Was the claims assistant pilot 98% accurate?", pilot],
   ["What was the accuracy of James's claims AI pilot?", pilot],
   ["How much time did the claims assistant save?", ["projected", "40,000", "actual savings were not measured"]],
@@ -36,6 +42,9 @@ export const reviewResults = profileModes.filter(m => ["resume", "profile"].incl
     const fallback = formatFallbackAnswer(matches);
     const refs = matches.map(m => m.ref);
     const pass = !refused && (!expected || intent === expected)
+      && (!/skills/i.test(question) || refs.join() === "p1-tools-and-platforms")
+      && (!/Svelte|GitHub Actions/.test(question) || matches[0]?.items.length === 1)
+      && (!question.includes("Material Synergy") || matches[0]?.sourceLabel === "James-Lane-Resume.pdf")
       && (terms !== audio || refs.join() === "p2-project-astra")
       && (expected !== "healthContext" || !refs.some(ref => ref.includes("astra")))
       && [answer, fallback].every(text => terms.every(term => text.toLowerCase().includes(term.toLowerCase())));
@@ -44,7 +53,7 @@ export const reviewResults = profileModes.filter(m => ["resume", "profile"].incl
 );
 
 const label = process.argv.at(-1);
-if (process.argv.includes("--capture-review") && ["base", "reviewed", "fixed"].includes(label)) {
+if (process.argv.includes("--capture-review") && ["before-nits", "after-nits"].includes(label)) {
   const report = JSON.stringify(reviewResults, null, 2)
     .replace(/[\w.+-]+@[\w.-]+/g, "[email omitted]")
     .replace(/\b\d{3}-\d{3}-\d{4}\b/g, "[phone omitted]");

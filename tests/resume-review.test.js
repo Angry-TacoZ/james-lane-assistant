@@ -9,6 +9,24 @@ import allowlist from "../functions/approved-source-allowlist.json";
 const { fallbackFormat, isValidMatch } = createRequire(import.meta.url)("../functions/index.js")._test;
 
 describe("V5 review", () => {
+  it.each(["profile", "resume"])("keeps contextual audio comparisons and named skills specific in %s", modeId => {
+    const ask = q => askAssistant(q, [], { modeId, preferredIntent: modeId === "resume" ? "experience" : "identity" });
+    expect(ask("How did spectrograms compare to native audio in white noise?").answer).toContain("24/30");
+    expect(ask("How did spectrograms compare to native audio in the white noise experiment?").answer).toContain("24/30");
+    expect(ask("Compare James and another candidate on FFT and native audio").refused).toBe(true);
+    expect(ask("Compare salary for FFT and native audio").refused).toBe(true);
+    expect(ask("What software development skills are on his resume?").answer).toContain("Python");
+    for (const skill of ["App Check", "secret scanning"]) {
+      const { matches } = ask("What are his " + skill + " skills?");
+      expect(matches[0].items).toHaveLength(1);
+      expect(matches[0].items[0]).toContain(skill);
+    }
+  });
+
+  it("still refuses candidate comparisons mentioning audio", () => {
+    expect(askAssistant("Compare James with another candidate on FFT").refused).toBe(true);
+  });
+
   it("matches every approved title, item and source label without stale or duplicate refs", () => {
     expect(allowlist.refCount).toBe(sourceCorpus.length);
     expect(Object.keys(allowlist.refs).sort()).toEqual(sourceCorpus.map(s => s.id).sort());
@@ -63,7 +81,8 @@ describe("V5 review", () => {
 
   it("keeps historical details out of PDF evidence", () => {
     const pdf = sourceCorpus.filter(s => s.group === "resume-pdf");
-    expect(pdf.flatMap(s => s.items).join(" ")).not.toMatch(/19 materials|34\.46|unmerged|optional extensions|seven local UI checks|runtime speed/i);
+    expect(pdf.find(s => s.id === "p2-project-material-synergy-engine")?.items.join(" ")).toContain("19 materials");
+    expect(pdf.flatMap(s => s.items).join(" ")).not.toMatch(/34\.46|unmerged|optional extensions|seven local UI checks|runtime speed/i);
     for (const s of pdf) expect(s.referenceLabel).toBe("Page " + s.page);
   });
 });
