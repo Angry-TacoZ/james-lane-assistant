@@ -252,7 +252,7 @@ const PROJECT_ENTITIES = [
   { id: "svelte-experiment", questionPattern: /\bsvelte experiment\b/, sectionId: "p2-project-cogfit-jobs" },
   { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionId: "p2-project-verified-cruise-control" },
   { id: "conquestlands", questionPattern: /\b(conquest ?lands|godot game)\b/, sectionId: "p2-project-conquestlands" },
-  { id: "astra", questionPattern: /\b(astra|ai audio capability lab|audio evaluations?|white[ -]noise trials?|close pitches|pitch[ -]ranking|spectrograms?|fft|native audio)\b/, sectionId: "p2-project-astra" },
+  { id: "astra", questionPattern: /\b(astra|ai audio capability lab|audio evaluations?)\b/, sectionId: "p2-project-astra" },
   { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionId: "p2-project-material-synergy-engine" },
   {
     id: "blue-ambient-shopping-agent",
@@ -541,40 +541,13 @@ function projectListSource(question) {
 }
 
 function resumeSkills(question) {
-  return /\bskills\b/.test(question)
-    && !/\b(soft|interpersonal|leadership|communication)\b/.test(question);
-}
-
-// Only synonyms need manual mapping. Named tools come from the approved skills lines.
-const skillAliases = {
-  "Data and platform": ["api", "json", "sql", "cloud", "infrastructure", "firebase", "hosting", "cloudflare", "database", "sqlite"],
-  "Quality and delivery": ["testing", "test", "automated", "devops"],
-  "Game development and art": ["gaming"],
-  "Languages and frameworks": ["programming", "react"],
-  "AI and evaluation": ["llm", "model evaluation", "copilot", "muse"],
-  "Agent workflows": ["model context protocol"]
-};
-
-function selectSkills(items, question) {
-  const query = " " + question + " ";
-  const specific = items.filter(item => {
-    const [category, names] = item.split(":");
-    const terms = [
-      ...category.split(" ").filter(word => !["and", "development"].includes(word)),
-      ...names.split(/,|\/|\(|\)|\band\b/),
-      ...(skillAliases[category] ?? [])
-    ];
-    return terms.some(term => {
-      const root = normalizeText(term).replace(/s$/, "");
-      return root && (query.includes(" " + root + " ") || query.includes(" " + root + "s "));
-    });
-  });
-  return specific.length ? specific : items;
+  return /\bskills\b/.test(question) &&
+    !question.replace(/\b(what|which|are|the|list|show|me|his|james|lane|s|technical|skills|on|resume|cv|does|he|have|current|all|of)\b/g, "").trim();
 }
 
 function resumeTopic(question) {
   if (/\b(0|zero)[ -]to[ -](1|one)\b/.test(question)) return "p1-summary";
-  if (/\b(working hours|work hours|work schedule|predictable schedule|flexible hours|pick (his|my) hours)\b/.test(question)) return "work-design-hours";
+  if (/\b(working hours|work hours|schedule|scheduling|flexible hours|pick (his|my) hours)\b/.test(question)) return "work-design-hours";
   if (/\b(clarifying questions|work style)\b/.test(question)) return "p1-how-i-work";
   if (/\b(capital blue cross|cbc)\b/.test(question) || (/\bclaims\b/.test(question) && /\b(accuracy|accurate|pilot|savings|save|saved)\b/.test(question))) return "p2-exp-capital-blue-cross";
   return null;
@@ -655,8 +628,8 @@ function getIntent(question, preferredIntent = null) {
     return "roleFit";
   }
 
-  if (/\bclarifying questions\b/.test(normalized) && MEETING_PATTERN.test(normalized)) return "communication";
   if (resumeSkills(normalized)) return "skills";
+  if (resumeTopic(normalized) === "work-design-hours") return "experience";
   if (resumeTopic(normalized) === "p1-summary") return "experience";
 
   if (
@@ -1155,12 +1128,6 @@ function pickSections(scoredSections, intent, question = "") {
     const normalizedQuestion = normalizeText(question);
     const matchedProjectEntity = getMatchedProjectEntity(normalizedQuestion);
     const matchedWritingEntity = getMatchedWritingEntity(normalizedQuestion);
-
-    if (["roleFit", "communication"].includes(intent) && /\bclarifying questions\b/.test(normalizedQuestion)) {
-      const relevant = limitedSections.filter(({ section }) =>
-        /communication style|communication fit/i.test(section.title) || section.id === "p1-how-i-work");
-      if (relevant.length) return relevant;
-    }
 
     if (intent === "tradeoffs" && isProcedureQuestion(normalizedQuestion)) {
       const procedure = limitedSections.find(entry => entry.section.id.endsWith("-ambiguity-in-operating-procedures"));
@@ -1758,7 +1725,7 @@ function buildAnswerLines(scoredSections, question, intent) {
             : entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
 
       if (entry.section.id === "p1-tools-and-platforms" && intent === "skills" && resumeSkills(normalizedQuestion)) {
-        items = selectSkills(entry.section.items, normalizedQuestion);
+        items = entry.section.items;
       }
 
       if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")
@@ -1768,11 +1735,6 @@ function buildAnswerLines(scoredSections, question, intent) {
 
       if (entry.section.id === "writing-catalog" || entry.section.id === "writing-boundary") {
         items = entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
-      }
-
-      if (/\bclarifying questions\b/.test(normalizedQuestion) && ["roleFit", "communication"].includes(intent)) {
-        const clarification = entry.section.items.filter(item => /clarifying questions|one clear question|questions are treated/i.test(item));
-        if (clarification.length) items = clarification;
       }
 
       if (intent === "roleFit" && BA_CAPABILITY_PATTERN.test(normalizedQuestion) && entry.section.id === "p1-tools-and-platforms") {
@@ -1829,15 +1791,7 @@ function buildAnswerLines(scoredSections, question, intent) {
 }
 
 function isOutOfScope(scoredSections, question) {
-  // Exempt only comparisons between documented methods, not other comparisons in the prompt.
-  const comparison = normalizeText(question)
-    .replace(/\b(?:the|a|an)\b/g, " ")
-    .replace(/[^a-z0-9 ]/g, " ")
-    .replace(/\b(?:spectrograms?|native audio|fft)\b/g, "@")
-    .replace(/\s+/g, " ");
-  const audioPair = /(?:\bcompare @|\bcomparison (?:of|between) @|@ compare) (?:and|to|with|against|versus|vs) @|@ and @ compare\b/;
-  const screened = audioPair.test(comparison) ? question.replace(/\b(compare|comparison)\b/i, "") : question;
-  if (UNSUPPORTED_PATTERN.test(screened)) {
+  if (UNSUPPORTED_PATTERN.test(question)) {
     return true;
   }
 
