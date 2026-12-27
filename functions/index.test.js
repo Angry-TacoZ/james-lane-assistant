@@ -5,6 +5,8 @@ const approvedSourceAllowlist = require("./approved-source-allowlist.json");
 
 const [approvedRef, approvedMatch] = Object.entries(approvedSourceAllowlist.refs)[0];
 const projectEvidenceCases = [
+  ["What is Conquestlands?", "p2-project-conquestlands"],
+  ["What are the Astra audio results?", "p2-project-astra"],
   ["What is Verified Cruise Control?", "p2-project-verified-cruise-control"],
   ["What is Material Synergy Engine?", "p2-project-material-synergy-engine"],
   ["Tell me about the Blue design.", "p1-project-blue-shopping-agent"],

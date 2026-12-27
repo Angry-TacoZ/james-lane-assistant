@@ -3,16 +3,24 @@ import { askAssistant } from "../src/lib/retrieval.js";
 import { retrievalEvaluationCases } from "../scripts/retrieval-evaluation-cases.mjs";
 
 import { results } from "../scripts/profile-check.mjs";
+import { resumeResults } from "../scripts/resume-v5-check.mjs";
 import { synthesize } from "../src/lib/synthesizer.js";
 import { vi } from "vitest";
 import { createRequire } from "node:module";
 const { isValidMatch } = createRequire(import.meta.url)("../functions/index.js")._test;
 
 describe("retrieval evaluation cases", () => {
-  it.each(["Which projects appear on the current resume?", "What projects are on his résumé?", "List the projects on James's resume."])("limits %s to the five PDF projects", question => {
+  it.each(resumeResults)("grounds resume answers and fallback: $question", ({ question, pass }) => {
+    expect(pass).toBe(true);
+    const { matches } = askAssistant(question);
+    expect(matches).toHaveLength(1);
+    expect(isValidMatch(matches[0])).toBe(true);
+  });
+
+  it.each(["Which projects appear on the current resume?", "What projects are on his résumé?", "List the projects on James's resume."])("limits %s to the seven PDF projects", question => {
     const { matches, answer } = askAssistant(question);
     expect(matches.map(m => m.ref)).toEqual(["p2-selected-projects"]);
-    for (const name of ["Verified Cruise Control", "Material Synergy Engine", "Delivery Composer", "Living Resume / Recruiter Assistant", "CogFit Jobs"]) {
+    for (const name of ["Conquestlands", "GPT-6.3 Astra Audio Evaluations", "Verified Cruise Control", "Material Synergy Engine", "Delivery Composer", "Living Resume / Recruiter Assistant", "CogFit Jobs"]) {
       expect(answer).toContain(name);
     }
     expect(answer).not.toMatch(/Blue|Fieldline|Iron Shores|LQRI/i);

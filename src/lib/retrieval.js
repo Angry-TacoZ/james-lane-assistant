@@ -222,7 +222,7 @@ const GROUP_BY_INTENT = {
   tools: ["resume-pdf"],
   analytics: ["resume-pdf"],
   education: ["resume-pdf"],
-  experience: ["resume-pdf"],
+  experience: ["resume-pdf", "work-design"],
   identity: ["core-identity", "cognitive-profile"],
   environment: ["environment-fit-model", "health-and-neurodivergence"],
   tradeoffs: ["friction-points-and-tradeoffs", "cognitive-profile", "health-and-neurodivergence"],
@@ -251,6 +251,8 @@ const PROJECT_ENTITIES = [
   { id: "ambient-shopping", questionPattern: /\bambient ai shopping concept\b/, sectionId: "p2-project-ambient-shopping" },
   { id: "svelte-experiment", questionPattern: /\bsvelte experiment\b/, sectionId: "p2-project-cogfit-jobs" },
   { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionId: "p2-project-verified-cruise-control" },
+  { id: "conquestlands", questionPattern: /\b(conquest ?lands|godot game)\b/, sectionId: "p2-project-conquestlands" },
+  { id: "astra", questionPattern: /\b(astra|ai audio capability lab|audio evaluations?)\b/, sectionId: "p2-project-astra" },
   { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionId: "p2-project-material-synergy-engine" },
   {
     id: "blue-ambient-shopping-agent",
@@ -286,7 +288,7 @@ const PROJECT_ENTITIES = [
   {
     id: "living-resume-ai",
     questionPattern: /\b(living resume ai|living resume|interactive resume|james ai)\b/,
-    sectionPattern: /\b(living resume ai|interactive resume|james ai)\b/
+    sectionPattern: /\b(living resume ai|living resume is a portfolio assistant|interactive resume|james ai)\b/
   },
   {
     id: "lqri",
@@ -538,6 +540,19 @@ function projectListSource(question) {
   return null;
 }
 
+function resumeSkills(question) {
+  return /\bskills\b/.test(question) &&
+    !question.replace(/\b(what|which|are|the|list|show|me|his|james|lane|s|technical|skills|on|resume|cv|does|he|have|current|all|of)\b/g, "").trim();
+}
+
+function resumeTopic(question) {
+  if (/\b(0|zero)[ -]to[ -](1|one)\b/.test(question)) return "p1-summary";
+  if (/\b(working hours|work hours|schedule|scheduling|flexible hours|pick (his|my) hours)\b/.test(question)) return "work-design-hours";
+  if (/\b(clarifying questions|work style)\b/.test(question)) return "p1-how-i-work";
+  if (/\b(capital blue cross|cbc)\b/.test(question) || (/\bclaims\b/.test(question) && /\b(accuracy|accurate|pilot|savings|save|saved)\b/.test(question))) return "p2-exp-capital-blue-cross";
+  return null;
+}
+
 function getIntent(question, preferredIntent = null) {
   const normalized = normalizeText(question);
   const matchedProjectEntity = getMatchedProjectEntity(normalized);
@@ -613,6 +628,10 @@ function getIntent(question, preferredIntent = null) {
     return "roleFit";
   }
 
+  if (resumeSkills(normalized)) return "skills";
+  if (resumeTopic(normalized) === "work-design-hours") return "experience";
+  if (resumeTopic(normalized) === "p1-summary") return "experience";
+
   if (
     /\b(jameslaneai|james lane ai consulting|ai product builder|ai consultant|consultant|owner|capital blue cross|claims examiner|claims operations analyst|claims|randstad|icu medical|enterprise it)\b/.test(
       normalized
@@ -679,7 +698,7 @@ function getIntent(question, preferredIntent = null) {
     return "identity";
   }
 
-  return preferredIntent;
+  return resumeTopic(normalized) ? "experience" : preferredIntent;
 }
 
 function isExampleRequest(normalizedQuestion) {
@@ -1705,7 +1724,12 @@ function buildAnswerLines(scoredSections, question, intent) {
             ? positiveItems.slice(0, fallbackCount).map((item) => item.text)
             : entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
 
-      if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")) {
+      if (entry.section.id === "p1-tools-and-platforms" && intent === "skills" && resumeSkills(normalizedQuestion)) {
+        items = entry.section.items;
+      }
+
+      if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")
+        || (entry.section.id === "p2-exp-capital-blue-cross" && intent === "experience")) {
         items = entry.section.items;
       }
 
@@ -1713,7 +1737,7 @@ function buildAnswerLines(scoredSections, question, intent) {
         items = entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
       }
 
-      if (intent === "roleFit" && BA_CAPABILITY_PATTERN.test(normalizedQuestion) && entry.section.id === "p2-tools-and-platforms") {
+      if (intent === "roleFit" && BA_CAPABILITY_PATTERN.test(normalizedQuestion) && entry.section.id === "p1-tools-and-platforms") {
         const dataTools = entry.section.items.find((item) => /Power BI|SQL|Tableau|analytics|reporting/i.test(item));
         items = [dataTools, ...items].filter((item, index, allItems) => item && allItems.indexOf(item) === index);
       }
@@ -1737,7 +1761,7 @@ function buildAnswerLines(scoredSections, question, intent) {
 
       items = items.filter((item) => !EXCLUDE_EXAMPLE_LINES.test(item));
 
-      if (wantsRoleTitle && entry.section.group === "resume-pdf" && entry.section.id !== "p1-headline") {
+      if (wantsRoleTitle && entry.section.group === "resume-pdf" && !["p1-headline", "p1-how-i-work"].includes(entry.section.id)) {
         items = [entry.section.title, ...items].filter((item, index, allItems) => allItems.indexOf(item) === index);
       }
 
@@ -1792,9 +1816,13 @@ export function findMatches(question, history = [], options = {}) {
   const effectiveQuestion = buildEffectiveQuestion(question, history);
   const intent = getIntent(effectiveQuestion, options.preferredIntent ?? null);
   const queryContext = buildQueryContext(effectiveQuestion);
-  const listSource = intent === "projects" && !queryContext.matchedProjectEntity && projectListSource(queryContext.normalizedQuestion);
+  const { normalizedQuestion, matchedProjectEntity } = queryContext;
+  let focus;
+  if (intent === "experience") focus = resumeTopic(normalizedQuestion);
+  if (intent === "skills" && resumeSkills(normalizedQuestion)) focus = "p1-tools-and-platforms";
+  if (intent === "projects" && !matchedProjectEntity) focus = projectListSource(normalizedQuestion);
   const matches = sourceCorpus
-    .filter(section => listSource ? section.id === listSource : section.id !== "portfolio-chronology")
+    .filter(section => focus ? section.id === focus : !["portfolio-chronology", "work-design-hours"].includes(section.id))
     .map((section) => scoreSection(section, queryContext, intent, options.modeId ?? null))
     .filter((entry) => entry.score > 0)
     .sort((left, right) => right.score - left.score);

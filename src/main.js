@@ -813,7 +813,7 @@ function composeLocalAnswer(matches, mode, question) {
   const leadFacts = lead.items
     .map(normalizeEvidenceLine)
     .filter(Boolean)
-    .slice(0, 3);
+    .slice(0, lead.ref === "p1-tools-and-platforms" ? undefined : 3);
 
   if (mode.id === "projects") {
     paragraphs.push(`${lead.title} is the strongest match here. ${leadFacts.join(" ")}`);
