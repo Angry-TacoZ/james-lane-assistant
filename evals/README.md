@@ -1,6 +1,6 @@
 ## December V5 resume
 
-Baseline 0513d53 [results](results/resume-v5-baseline.json): 0/11. Candidate a868296 [results](results/resume-v5-candidate.json): 11/11. This measures coverage of the **new** resume, not general accuracy. For example, the old list correctly reflected the old PDF but omitted two new projects. White-noise questions previously returned unrelated health context.
+Baseline 0513d53 [results](results/resume-v5-baseline.json): 0/11. Candidate aa950de [results](results/resume-v5-candidate.json): 11/11. This measures coverage of the **new** resume, not general accuracy. For example, the old list correctly reflected the old PDF but omitted two new projects. White-noise questions previously returned unrelated health context.
 
 Use Node 24.13.1 and npm ci in separate checkouts. Copy scripts/resume-v5-check.mjs from the candidate into the baseline checkout. Run `npx vite-node scripts/resume-v5-check.mjs --capture baseline` there and substitute `candidate` in the candidate checkout. One deterministic pass per revision, no network synthesis or provider cost. Each fixed question requires the listed terms and rejects exclusions in both the retrieved text and browser fallback. The candidate tests also check a single server-approved source per case. Compound prompts and live Claude wording are not evaluated.
 
