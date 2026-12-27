@@ -1,3 +1,9 @@
+## Resume routing review
+
+Using Node 24 and npm ci, run `npx vite-node scripts/resume-review.mjs --capture-review final-routing` on 795c788. For 2f84922 copy the candidate script into that checkout and use first-routing (saved here as original-routing). One deterministic pass, no provider calls. Same criteria as below, requiring single-category retrieval for named skills.
+
+36 questions x Profile and Resume: [original](results/review-original-routing.json) 58/72, [candidate](results/review-final-routing.json) 72/72. The earlier 32-question [baseline](results/review-before-routing.json) 54/64 and [intermediate](results/review-after-routing.json) 64/64 predate reviewer probes that exposed false matches on engineering and app. The intermediate working copy was not committed. The final set does not cover the later failures for GPT-6.3 skills or comparisons with "results" between method and verb. No claim about live synthesis.
+
 ## V5 follow-up: skills, audio and source attribution
 
 25 prompts in Profile and Resume. [88c0fd2 baseline](results/review-before-nits.json) passed 38/50; [5f59d99 candidate](results/review-after-nits.json) passed 50/50. Use Node 24, npm ci and scripts/resume-review.mjs from 5f59d99 on both revisions. Run `npx vite-node scripts/resume-review.mjs --capture-review before-nits` on baseline and substitute `after-nits` on candidate. Same deterministic scoring as below plus source restrictions and single-category checks. No live model calls. The original 38 cases stayed green. Separate review found uncovered API and Model Context Protocol queries and comparisons using "against"; these are not counted as passes in this set.
