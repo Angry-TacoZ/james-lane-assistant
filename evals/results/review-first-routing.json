@@ -1,0 +1,1688 @@
+[
+  {
+    "question": "Can James set his own hours?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-identity-summary",
+      "core-identity-career-direction"
+    ],
+    "fallback": "Identity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building. He is not best represented by title history alone. turns ambiguous needs into interaction flows and constraints\n\nCareer Direction: product and interaction design workflow design AI experience design",
+    "pass": false
+  },
+  {
+    "question": "What are his GPT-6.3 skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "GPT-6.3 Astra"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "p2-selected-projects"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).\n\nSelected Projects: The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine.",
+    "pass": false
+  },
+  {
+    "question": "How did FFT results compare with native audio?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What are his Kubernetes skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary",
+      "cognitive-profile-james-lane-cognitive-profile-safe-summary"
+    ],
+    "fallback": "Health And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.\n\nJames Lane - Cognitive Profile / Safe Summary: James is a systems-first, self-directed problem solver who learns by building, verifies before trusting, and prefers clarity over social smoothing. He is strongest where reasoning, process improvement, and practical tool use intersect. He is less suited to procedurally unclear, workplace-politics-heavy, or heavily phone-driven environments.",
+    "pass": false
+  },
+  {
+    "question": "Compare James and Alex on FFT and native audio.",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": true
+  },
+  {
+    "question": "James vs Alex on FFT and native audio",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-candidate-type",
+      "core-identity-work-location-preference"
+    ],
+    "fallback": "Candidate Type: an Agentic Engineer focused on AI products and applied LLM systems\n\nWork Location Preference: James also prefers remote or hybrid roles for health, sensory, schedule, and mobility reasons. He has self-disclosed AuDHD Level 1, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These can make commuting, long onsite days, frequent movement, prolonged standing, rigid schedules, noisy environments, and physically demanding workplace logistics more costly.",
+    "pass": false
+  },
+  {
+    "question": "Who did better on FFT and native audio, James or Alex?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-candidate-type",
+      "core-identity-work-location-preference"
+    ],
+    "fallback": "Candidate Type: an Agentic Engineer focused on AI products and applied LLM systems\n\nWork Location Preference: James also prefers remote or hybrid roles for health, sensory, schedule, and mobility reasons. He has self-disclosed AuDHD Level 1, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These can make commuting, long onsite days, frequent movement, prolonged standing, rigid schedules, noisy environments, and physically demanding workplace logistics more costly.",
+    "pass": false
+  },
+  {
+    "question": "Did James use FFT for stock prices?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-career-direction",
+      "core-identity-identity-summary"
+    ],
+    "fallback": "Career Direction\n\nIdentity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building. He is not best represented by title history alone. turns ambiguous needs into interaction flows and constraints",
+    "pass": false
+  },
+  {
+    "question": "What software engineering skills does he have?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "evidence-and-projects-evidence-strength-by-claim-type-not-automatically-supported-claims",
+      "core-identity-safe-summary"
+    ],
+    "fallback": "Evidence Strength by Claim Type / Not automatically supported claims: deep professional software engineering breadth beyond demonstrated scope The correct interpretation is serious practical capability and repeated build or analysis behavior, not omnipotence in a blazer.\n\nSafe Summary: James Lane is an Agentic Engineer focused on AI products and applied LLM systems, with a background in enterprise support, healthcare operations, interaction design, and practical tool-building. His portfolio is best understood through the workflows, constraints, evidence, and verification visible in the work.",
+    "pass": false
+  },
+  {
+    "question": "What are his React app development skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "React.js"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Technical Skills: Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run.\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": false
+  },
+  {
+    "question": "How do spectrograms and native audio compare?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "Can you compare the spectrograms with native audio?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What are his API skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "REST/JSON APIs"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary",
+      "cognitive-profile-james-lane-cognitive-profile-safe-summary"
+    ],
+    "fallback": "Health And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.\n\nJames Lane - Cognitive Profile / Safe Summary: James is a systems-first, self-directed problem solver who learns by building, verifies before trusting, and prefers clarity over social smoothing. He is strongest where reasoning, process improvement, and practical tool use intersect. He is less suited to procedurally unclear, workplace-politics-heavy, or heavily phone-driven environments.",
+    "pass": false
+  },
+  {
+    "question": "What are his Model Context Protocol skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "Model Context Protocol"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Technical Skills: Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM.\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": false
+  },
+  {
+    "question": "What are his Firebase Functions skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "Firebase"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Technical Skills: Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": false
+  },
+  {
+    "question": "What are his human review skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "human review"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "evidence-and-projects-safe-summary",
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Safe Summary: James's evidence base is strongest in repeated self-directed building, workflow and interaction design, bounded AI experiences, structured analysis, troubleshooting depth, and turning rough ideas into usable artifacts. The portfolio is most useful as evidence of how he makes requirements, evidence, tradeoffs, and human review visible in working prototypes.\n\nTechnical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).",
+    "pass": false
+  },
+  {
+    "question": "How did spectrograms compare against native audio?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "Compare FFT versus spectrograms on close pitches.",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "Can I get a comparison between native audio and FFT?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What are his skills?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification.",
+    "pass": true
+  },
+  {
+    "question": "Which Svelte skills are on his resume?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "Svelte"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p2-selected-projects",
+      "core-identity-candidate-type"
+    ],
+    "fallback": "Selected Projects: The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine.\n\nCandidate Type: more legible through interaction and work samples than through resume keywords alone an Agentic Engineer focused on AI products and applied LLM systems experienced in healthcare operations and enterprise systems support",
+    "pass": false
+  },
+  {
+    "question": "What are his technical skills in GitHub Actions?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "GitHub Actions"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "evidence-and-projects-reading-rule"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).\n\nReading Rule: technical experiments Do not treat every item here as equal in maturity, scale, or external validation. public writing",
+    "pass": false
+  },
+  {
+    "question": "How did spectrograms compare to native audio?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What were the FFT results in white noise?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-identity-summary",
+      "core-identity-career-direction"
+    ],
+    "fallback": "Identity Summary\n\nCareer Direction: He is especially interested in roles where thinking, building, and improving matter more than formal pedigree alone.",
+    "pass": false
+  },
+  {
+    "question": "What does the resume say about Material Synergy Engine?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "19 materials"
+    ],
+    "intent": "projects",
+    "refused": false,
+    "refs": [
+      "p2-project-material-synergy-engine"
+    ],
+    "fallback": "Material Synergy Engine: Material Synergy Engine uses TypeScript, Phaser and Vite. James separated simulation logic from rendering so seeded tests can reproduce heat transfer, phase changes and combustion. The Particle Lab demo includes 19 materials.",
+    "pass": true
+  },
+  {
+    "question": "Was the claims assistant pilot 98% accurate?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "What was the accuracy of James's claims AI pilot?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "How much time did the claims assistant save?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "projected",
+      "40,000",
+      "actual savings were not measured"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "What was James's individual claims-processing accuracy?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "98%",
+      "individual claims-processing accuracy"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "What technical skills are on James's resume?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification.",
+    "pass": true
+  },
+  {
+    "question": "List his resume skills",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification.",
+    "pass": true
+  },
+  {
+    "question": "Would James be a good fit for a role that requires clarifying questions?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "roleFit",
+    "intent": "roleFit",
+    "refused": false,
+    "refs": [
+      "evidence-and-projects-evidence-strength-by-claim-type-moderately-supported-claims",
+      "evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools",
+      "role-fit-model-james-lane-role-fit-model-fit-categories-weak-fit-likely-mismatch",
+      "role-fit-model-james-lane-role-fit-model-7-ramp-feasibility"
+    ],
+    "fallback": "Evidence Strength by Claim Type / Moderately supported claims: may outperform conventional expectations in nontraditional analyst or AI-enablement roles\n\nMajor Project and Evidence Areas / 4. Custom GPTs and AI-oriented workflow tools: job fit and cognitive fit logic\n\nJames Lane - Role Fit Model / Fit Categories / Weak Fit / Likely Mismatch: any honest fit case would require pretending away real constraints the role depends on conditions that contradict James's known profile core evidence is absent and ramp would be unrealistic\n\nJames Lane - Role Fit Model / 7. Ramp Feasibility: role requires years of already-developed public work or formal domain depth Could James realistically ramp into this role quickly if given the chance? Does the role allow learning by building?",
+    "pass": true
+  },
+  {
+    "question": "How does James handle clarifying questions during meetings?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "roleFit",
+    "intent": "roleFit",
+    "refused": false,
+    "refs": [
+      "cognitive-profile-james-lane-cognitive-profile-communication-style",
+      "environment-fit-model-james-lane-environment-fit-model-high-fit-environment-traits-2-written-structured-communication",
+      "p2-exp-capital-blue-cross",
+      "role-fit-model-james-lane-role-fit-model-2-communication-fit"
+    ],
+    "fallback": "James Lane - Cognitive Profile / Communication Style: one clear question at a time when clarification is needed\n\nJames Lane - Environment Fit Model / High-Fit Environment Traits / 2. Written, structured communication: written updates documentation asynchronous discussion\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nJames Lane - Role Fit Model / 2. Communication Fit: Is direct, plain communication acceptable? asynchronous or structured communication is normal questions are treated as calibration, not defiance",
+    "pass": true
+  },
+  {
+    "question": "How does James prefer to schedule his working hours?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "work-design-hours"
+    ],
+    "fallback": "Working hours and schedule preferences: James asks clarifying questions and works best when he can pick his hours to meet a deadline. He values predictable expectations and breaks, which need not mean fixed daily hours.",
+    "pass": true
+  },
+  {
+    "question": "Does James need a predictable schedule?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "work-design-hours"
+    ],
+    "fallback": "Working hours and schedule preferences: James asks clarifying questions and works best when he can pick his hours to meet a deadline. He values predictable expectations and breaks, which need not mean fixed daily hours.",
+    "pass": true
+  },
+  {
+    "question": "What were the white-noise trial results?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-identity-summary",
+      "core-identity-career-direction"
+    ],
+    "fallback": "Identity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building. He is not best represented by title history alone. turns ambiguous needs into interaction flows and constraints\n\nCareer Direction: product and interaction design workflow design AI experience design",
+    "pass": false
+  },
+  {
+    "question": "How did the model perform on close pitches?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-candidate-type",
+      "cognitive-profile-james-lane-cognitive-profile-information-processing-style"
+    ],
+    "fallback": "Candidate Type: an Agentic Engineer focused on AI products and applied LLM systems\n\nJames Lane - Cognitive Profile / Information Processing Style: He tends to prefer model accuracy over conversational smoothness. He is more likely to pause and clarify than to proceed on a premise he believes may be wrong. James processes information by building internal models.",
+    "pass": false
+  },
+  {
+    "question": "What did native audio score in white noise?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-work-location-preference",
+      "core-identity-identity-summary"
+    ],
+    "fallback": "Work Location Preference: James also prefers remote or hybrid roles for health, sensory, schedule, and mobility reasons. He has self-disclosed AuDHD Level 1, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These can make commuting, long onsite days, frequent movement, prolonged standing, rigid schedules, noisy environments, and physically demanding workplace logistics more costly.\n\nIdentity Summary",
+    "pass": false
+  },
+  {
+    "question": "What were the pitch-ranking results?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "identity",
+    "refused": false,
+    "refs": [
+      "core-identity-identity-summary",
+      "core-identity-career-direction"
+    ],
+    "fallback": "Identity Summary: James Lane's public-facing professional title is Agentic Engineer. His current resume headline is \"AI Engineer | Applied LLM Systems, AI Products & Workflow Automation.\" His background spans enterprise IT support, healthcare operations, interaction design, and practical tool-building. He is not best represented by title history alone. turns ambiguous needs into interaction flows and constraints\n\nCareer Direction: product and interaction design workflow design AI experience design",
+    "pass": false
+  },
+  {
+    "question": "Where is the audio evaluation repository?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [
+      "github.com/Angry-TacoZ/ai-audio-capability-lab"
+    ],
+    "intent": "projects",
+    "refused": false,
+    "refs": [
+      "github-project-astra"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations repository: GPT-6.3 Astra Audio Evaluations: https://github.com/Angry-TacoZ/ai-audio-capability-lab",
+    "pass": true
+  },
+  {
+    "question": "Does white noise help James with tinnitus?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "healthContext",
+    "intent": "healthContext",
+    "refused": false,
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-physical-health-and-work-location-context",
+      "health-and-neurodivergence-health-and-neurodivergence-context-remote-and-hybrid-preference",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Health and Accessibility Overview: NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. CDC autism signs and symptoms: https://www.cdc.gov/autism/signs-symptoms/index.html\n\nTinnitus: James reports: Tinnitus. James reports tinnitus. Tinnitus is the perception of sound without an external source, often described as ringing, buzzing, roaring, humming, or similar sounds. Tinnitus can make noisy spaces, poor audio, constant notification sounds, and live verbal environments harder to process, especially when concentration or sleep has already been affected.\n\nHealth And Neurodivergence Context / Physical Health And Work Location Context: James also reports insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. Tinnitus can create constant internal sound such as ringing or buzzing, making noisy or audio-heavy environments more difficult. Remote work is generally preferred because it reduces avoidable physical load, commuting strain, sensory load, and unnecessary movement.\n\nHealth And Neurodivergence Context / Remote And Hybrid Preference: Diabetes, neuropathy, Charcot foot, frozen shoulders, gastroparesis, tinnitus, and colon cancer survivorship can make rigid onsite logistics and rigid schedules harder. Remote or hybrid work gives James more control over the sensory environment.\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": true
+  },
+  {
+    "question": "What sensory accommodations help with workplace noise?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "healthContext",
+    "intent": "healthContext",
+    "refused": false,
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-autism-level-1",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-self-disclosed-diagnoses",
+      "health-and-neurodivergence-health-and-neurodivergence-context-strengths-connected-to-audhd"
+    ],
+    "fallback": "Health and Accessibility Overview: The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. This is not medical advice, a disability determination, or a request for every accommodation in every role. It is a practical fit document: the goal is to discuss job design, onsite load, communication load, and reasonable accommodations early. Use this context only when the question is about health, disability, accommodations, remote or hybrid fit, onsite constraints, work style, strengths, weaknesses, or role design.\n\nAutism Level 1: Reduce sensory load through remote/hybrid work, quiet work areas, camera/audio flexibility, and fewer interruption-heavy meetings. James reports Autism Level 1 with severe social-cue difficulty and sensory-aversion anxiety. In work terms, indirect expectations, noisy environments, crowded spaces, and ambiguous social signaling can consume disproportionate bandwidth. JAN autism accommodation ideas: https://askjan.org/disabilities/Autism-Spectrum.cfm\n\nTinnitus: JAN autism accommodation list includes noise-control tools: https://askjan.org/disabilities/Autism-Spectrum.cfm Provide quiet workspace, remote/hybrid options, or permission to use noise control when possible. NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus\n\nHealth And Neurodivergence Context / Self-Disclosed Diagnoses: Sensory input can be more draining in noisy, chaotic, crowded, fluorescent, or interruption-heavy environments. Autism spectrum disorder commonly affects social communication, social interaction, restricted or repetitive patterns, routines, transitions, and sensory processing. James reports recent AuDHD Level 1 diagnoses, meaning autism spectrum disorder and ADHD.\n\nHealth And Neurodivergence Context / Strengths Connected To AuDHD: Do not claim that AuDHD automatically causes these strengths. Say that James's diagnoses are consistent with, and help explain, the observed pattern. AuDHD context is consistent with James's systems-first reasoning. AuDHD context is consistent with James's pattern detection.",
+    "pass": true
+  },
+  {
+    "question": "How does James communicate when asking clarifying questions?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "communication",
+    "intent": "communication",
+    "refused": false,
+    "refs": [
+      "communication-rules-style-rules-use-plain-language",
+      "communication-rules-style-rules-tie-claims-to-behavior"
+    ],
+    "fallback": "Style Rules / Use plain language: \"James learns quickly when he can build while learning.\" \"James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.\"\n\nStyle Rules / Tie claims to behavior: When making a claim, connect it to something observable.",
+    "pass": true
+  },
+  {
+    "question": "How does James handle conflicting procedures and clarifying questions?",
+    "options": {
+      "modeId": "profile",
+      "preferredIntent": "identity"
+    },
+    "terms": [],
+    "expected": "tradeoffs",
+    "intent": "tradeoffs",
+    "refused": false,
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  },
+  {
+    "question": "Can James set his own hours?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p1-how-i-work",
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "How I Work: James asks clarifying questions and works best when he can pick his hours to meet a deadline.\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": false
+  },
+  {
+    "question": "What are his GPT-6.3 skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "GPT-6.3 Astra"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "p2-selected-projects"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).\n\nSelected Projects: The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine.",
+    "pass": false
+  },
+  {
+    "question": "How did FFT results compare with native audio?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What are his Kubernetes skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary",
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Health And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.\n\nTechnical Skills: Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).",
+    "pass": false
+  },
+  {
+    "question": "Compare James and Alex on FFT and native audio.",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": true
+  },
+  {
+    "question": "James vs Alex on FFT and native audio",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-project-astra",
+      "p2-selected-projects"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.\n\nSelected Projects: The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine.",
+    "pass": false
+  },
+  {
+    "question": "Who did better on FFT and native audio, James or Alex?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-project-astra",
+      "p2-selected-projects"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.\n\nSelected Projects: The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine.",
+    "pass": false
+  },
+  {
+    "question": "Did James use FFT for stock prices?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "decline",
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-project-astra",
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.\n\nTechnical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run.",
+    "pass": false
+  },
+  {
+    "question": "What software engineering skills does he have?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "evidence-and-projects-evidence-strength-by-claim-type-not-automatically-supported-claims"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification.\n\nEvidence Strength by Claim Type / Not automatically supported claims: deep professional software engineering breadth beyond demonstrated scope The correct interpretation is serious practical capability and repeated build or analysis behavior, not omnipotence in a blazer.",
+    "pass": false
+  },
+  {
+    "question": "What are his React app development skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "React.js"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "resume-cogfit-jobs"
+    ],
+    "fallback": "Technical Skills: Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run.\n\nCogFit Jobs: CogFit Jobs is a job-fit prototype built with React.js, TypeScript, Firebase and Gemini, with server-side AI, authentication, App Check and usage limits. A separate Svelte experiment reduced compressed entry bundle size by 30.33%.",
+    "pass": false
+  },
+  {
+    "question": "How do spectrograms and native audio compare?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "Can you compare the spectrograms with native audio?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What are his API skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "REST/JSON APIs"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary",
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Health And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.\n\nTechnical Skills: Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).",
+    "pass": false
+  },
+  {
+    "question": "What are his Model Context Protocol skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "Model Context Protocol"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Technical Skills: Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM.\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": false
+  },
+  {
+    "question": "What are his Firebase Functions skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "Firebase"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Technical Skills: Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": false
+  },
+  {
+    "question": "What are his human review skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "human review"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "evidence-and-projects-safe-summary"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).\n\nSafe Summary: James's evidence base is strongest in repeated self-directed building, workflow and interaction design, bounded AI experiences, structured analysis, troubleshooting depth, and turning rough ideas into usable artifacts. The portfolio is most useful as evidence of how he makes requirements, evidence, tradeoffs, and human review visible in working prototypes.",
+    "pass": false
+  },
+  {
+    "question": "How did spectrograms compare against native audio?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "Compare FFT versus spectrograms on close pitches.",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "Can I get a comparison between native audio and FFT?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What are his skills?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification.",
+    "pass": true
+  },
+  {
+    "question": "Which Svelte skills are on his resume?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "Svelte"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p2-selected-projects",
+      "p2-additional-product-evidence"
+    ],
+    "fallback": "Selected Projects: The seven projects on the resume are Verified Cruise Control, GPT-6.3 Astra Audio Evaluations, Conquestlands, Delivery Composer, Living Resume / Recruiter Assistant, CogFit Jobs and Material Synergy Engine.\n\nLiving Resume / Recruiter Assistant: Living Resume is a portfolio assistant built with Vite, JavaScript, Firebase Functions and Claude. It shows evidence, limits Claude to approved material on the server and provides a local fallback.",
+    "pass": false
+  },
+  {
+    "question": "What are his technical skills in GitHub Actions?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "GitHub Actions"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms",
+      "evidence-and-projects-reading-rule"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP).\n\nReading Rule: technical experiments Do not treat every item here as equal in maturity, scale, or external validation. public writing",
+    "pass": false
+  },
+  {
+    "question": "How did spectrograms compare to native audio?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": true,
+    "refs": [],
+    "fallback": "",
+    "pass": false
+  },
+  {
+    "question": "What were the FFT results in white noise?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-project-astra",
+      "p1-exp-ai-product-engineer"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.\n\nAI Product Engineer (Independent) | 2025-Present: Builds and deploys AI tools in Python, TypeScript, React.js and Firebase, using rules to check evidence and flag uncertain results for human review. Designs repeatable evaluations, compares approaches on the same inputs and publishes results, failed runs and limitations on GitHub. Uses Codex and Claude to write and review changes, checks findings against code and runs automated tests and browser checks before approving a merge.",
+    "pass": false
+  },
+  {
+    "question": "What does the resume say about Material Synergy Engine?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "19 materials"
+    ],
+    "intent": "projects",
+    "refused": false,
+    "refs": [
+      "p2-project-material-synergy-engine"
+    ],
+    "fallback": "Material Synergy Engine: Material Synergy Engine uses TypeScript, Phaser and Vite. James separated simulation logic from rendering so seeded tests can reproduce heat transfer, phase changes and combustion. The Particle Lab demo includes 19 materials.",
+    "pass": true
+  },
+  {
+    "question": "Was the claims assistant pilot 98% accurate?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "What was the accuracy of James's claims AI pilot?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "individual claims-processing accuracy",
+      "not the pilot",
+      "no measured pilot accuracy is documented"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "How much time did the claims assistant save?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "projected",
+      "40,000",
+      "actual savings were not measured"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "What was James's individual claims-processing accuracy?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "98%",
+      "individual claims-processing accuracy"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "Claims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": true
+  },
+  {
+    "question": "What technical skills are on James's resume?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification.",
+    "pass": true
+  },
+  {
+    "question": "List his resume skills",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "model evaluation",
+      "Python",
+      "React.js",
+      "Godot",
+      "PostgreSQL",
+      "Cloud Run",
+      "Playwright"
+    ],
+    "intent": "skills",
+    "refused": false,
+    "refs": [
+      "p1-tools-and-platforms"
+    ],
+    "fallback": "Technical Skills: AI and evaluation: RAG, prompt engineering, multimodal model evaluation, human review, Copilot Studio, Claude, Gemini, GPT-6.3 Astra and Meta Muse/SAM. Agent workflows: Codex, agent skills, plugins and familiarity with Model Context Protocol (MCP). Languages and frameworks: TypeScript, JavaScript, Python, React.js, Svelte (experimental), Vite, FastAPI, Django, Framer Motion, HTML/CSS. Game development and art: Godot, GDScript, Phaser, Blender and Krita. Data and platform: PostgreSQL, pgvector, SQLite databases, REST/JSON APIs, Firebase Hosting/Functions/Auth/App Check, Cloudflare Workers and Cloud Run. Quality and delivery: Git, GitHub Actions, CI/CD, Vitest, Playwright, pytest, ESLint, secret scanning and deployment verification.",
+    "pass": true
+  },
+  {
+    "question": "Would James be a good fit for a role that requires clarifying questions?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "roleFit",
+    "intent": "roleFit",
+    "refused": false,
+    "refs": [
+      "evidence-and-projects-evidence-strength-by-claim-type-moderately-supported-claims",
+      "evidence-and-projects-major-project-and-evidence-areas-4-custom-gpts-and-ai-oriented-workflow-tools",
+      "role-fit-model-james-lane-role-fit-model-fit-categories-weak-fit-likely-mismatch",
+      "role-fit-model-james-lane-role-fit-model-7-ramp-feasibility"
+    ],
+    "fallback": "Evidence Strength by Claim Type / Moderately supported claims: may outperform conventional expectations in nontraditional analyst or AI-enablement roles\n\nMajor Project and Evidence Areas / 4. Custom GPTs and AI-oriented workflow tools: job fit and cognitive fit logic\n\nJames Lane - Role Fit Model / Fit Categories / Weak Fit / Likely Mismatch: any honest fit case would require pretending away real constraints the role depends on conditions that contradict James's known profile core evidence is absent and ramp would be unrealistic\n\nJames Lane - Role Fit Model / 7. Ramp Feasibility: role requires years of already-developed public work or formal domain depth Could James realistically ramp into this role quickly if given the chance? Does the role allow learning by building?",
+    "pass": true
+  },
+  {
+    "question": "How does James handle clarifying questions during meetings?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "roleFit",
+    "intent": "roleFit",
+    "refused": false,
+    "refs": [
+      "role-fit-model-james-lane-role-fit-model-2-communication-fit",
+      "environment-fit-model-james-lane-environment-fit-model-high-fit-environment-traits-2-written-structured-communication",
+      "p2-exp-capital-blue-cross",
+      "cognitive-profile-james-lane-cognitive-profile-communication-style"
+    ],
+    "fallback": "James Lane - Role Fit Model / 2. Communication Fit: Is direct, plain communication acceptable? asynchronous or structured communication is normal questions are treated as calibration, not defiance\n\nJames Lane - Environment Fit Model / High-Fit Environment Traits / 2. Written, structured communication: written updates documentation asynchronous discussion\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.\n\nJames Lane - Cognitive Profile / Communication Style: one clear question at a time when clarification is needed",
+    "pass": true
+  },
+  {
+    "question": "How does James prefer to schedule his working hours?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "work-design-hours"
+    ],
+    "fallback": "Working hours and schedule preferences: James asks clarifying questions and works best when he can pick his hours to meet a deadline. He values predictable expectations and breaks, which need not mean fixed daily hours.",
+    "pass": true
+  },
+  {
+    "question": "Does James need a predictable schedule?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "pick his hours",
+      "deadline",
+      "predictable",
+      "breaks"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "work-design-hours"
+    ],
+    "fallback": "Working hours and schedule preferences: James asks clarifying questions and works best when he can pick his hours to meet a deadline. He values predictable expectations and breaks, which need not mean fixed daily hours.",
+    "pass": true
+  },
+  {
+    "question": "What were the white-noise trial results?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p1-exp-ai-product-engineer",
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "AI Product Engineer (Independent) | 2025-Present: Builds and deploys AI tools in Python, TypeScript, React.js and Firebase, using rules to check evidence and flag uncertain results for human review. Designs repeatable evaluations, compares approaches on the same inputs and publishes results, failed runs and limitations on GitHub.\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": false
+  },
+  {
+    "question": "How did the model perform on close pitches?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-project-astra",
+      "p1-exp-ai-product-engineer"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.\n\nAI Product Engineer (Independent) | 2025-Present: Keeps credentials on the server, validates incoming requests and sets model spending limits. Designs repeatable evaluations, compares approaches on the same inputs and publishes results, failed runs and limitations on GitHub.",
+    "pass": false
+  },
+  {
+    "question": "What did native audio score in white noise?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p2-project-astra",
+      "p1-exp-ai-product-engineer"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations: James compared three ways to rank pitches with GPT-6.3 Astra. On close pitches, native audio scored 2/24, spectrograms 21/24 and FFT analysis 24/24. In white noise, native audio scored 24/30 and both spectrograms and FFT scored 30/30. He published replayable clips and individual predictions.\n\nAI Product Engineer (Independent) | 2025-Present: Builds and deploys AI tools in Python, TypeScript, React.js and Firebase, using rules to check evidence and flag uncertain results for human review. Uses Codex and Claude to write and review changes, checks findings against code and runs automated tests and browser checks before approving a merge.",
+    "pass": false
+  },
+  {
+    "question": "What were the pitch-ranking results?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "2/24",
+      "21/24",
+      "24/24",
+      "24/30",
+      "30/30"
+    ],
+    "intent": "experience",
+    "refused": false,
+    "refs": [
+      "p1-exp-ai-product-engineer",
+      "p2-exp-capital-blue-cross"
+    ],
+    "fallback": "AI Product Engineer (Independent) | 2025-Present: Builds and deploys AI tools in Python, TypeScript, React.js and Firebase, using rules to check evidence and flag uncertain results for human review. Designs repeatable evaluations, compares approaches on the same inputs and publishes results, failed runs and limitations on GitHub.\n\nClaims Examiner I - Capital Blue Cross | Nov 2025 - May 2026: In claims processing at Capital Blue Cross, 98% was James's individual claims-processing accuracy, not the pilot's performance. No measured pilot accuracy is documented. At Capital Blue Cross, James proposed a PHI-safe AI assistant pilot for claims workflows, with linked procedures and human review. A VP and both enterprise AI committees backed the proposal; the pilot was approved. The proposal projected 40,000 labor hours a year in savings; actual savings were not measured. He began building in Copilot Studio and designed a six-week A/B evaluation covering throughput, accuracy, clarifications and audit findings.",
+    "pass": false
+  },
+  {
+    "question": "Where is the audio evaluation repository?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [
+      "github.com/Angry-TacoZ/ai-audio-capability-lab"
+    ],
+    "intent": "projects",
+    "refused": false,
+    "refs": [
+      "github-project-astra"
+    ],
+    "fallback": "GPT-6.3 Astra Audio Evaluations repository: GPT-6.3 Astra Audio Evaluations: https://github.com/Angry-TacoZ/ai-audio-capability-lab",
+    "pass": true
+  },
+  {
+    "question": "Does white noise help James with tinnitus?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "healthContext",
+    "intent": "healthContext",
+    "refused": false,
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-physical-health-and-work-location-context",
+      "health-and-neurodivergence-health-and-neurodivergence-context-remote-and-hybrid-preference",
+      "health-and-neurodivergence-health-and-neurodivergence-context-employer-facing-safe-summary"
+    ],
+    "fallback": "Health and Accessibility Overview: NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. CDC autism signs and symptoms: https://www.cdc.gov/autism/signs-symptoms/index.html\n\nTinnitus: James reports: Tinnitus. James reports tinnitus. Tinnitus is the perception of sound without an external source, often described as ringing, buzzing, roaring, humming, or similar sounds. Tinnitus can make noisy spaces, poor audio, constant notification sounds, and live verbal environments harder to process, especially when concentration or sleep has already been affected.\n\nHealth And Neurodivergence Context / Physical Health And Work Location Context: James also reports insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. Tinnitus can create constant internal sound such as ringing or buzzing, making noisy or audio-heavy environments more difficult. Remote work is generally preferred because it reduces avoidable physical load, commuting strain, sensory load, and unnecessary movement.\n\nHealth And Neurodivergence Context / Remote And Hybrid Preference: Diabetes, neuropathy, Charcot foot, frozen shoulders, gastroparesis, tinnitus, and colon cancer survivorship can make rigid onsite logistics and rigid schedules harder. Remote or hybrid work gives James more control over the sensory environment.\n\nHealth And Neurodivergence Context / Employer-Facing Safe Summary: James has self-disclosed AuDHD Level 1 diagnoses, insulin-dependent Type 2 diabetes, advanced peripheral neuropathy, Charcot foot, a collapsed diaphragm, gastroparesis, tinnitus, frozen shoulders on both sides, and colon cancer in remission. These do not define his capability, but they are relevant to role fit. They help explain why he is strongest in structured, clear, lower-sensory, written, remote or hybrid environments, and why roles with unclear expectations or socially coded, noisy, phone-heavy, rigid-schedule, or physically demanding onsite roles carry more friction. The same profile that creates friction in the wrong environment can support strong systems thinking, pattern recognition, source-checking, and tool-building in the right one.",
+    "pass": true
+  },
+  {
+    "question": "What sensory accommodations help with workplace noise?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "healthContext",
+    "intent": "healthContext",
+    "refused": false,
+    "refs": [
+      "health-accommodations-overview",
+      "health-accommodations-autism-level-1",
+      "health-accommodations-tinnitus",
+      "health-and-neurodivergence-health-and-neurodivergence-context-self-disclosed-diagnoses",
+      "health-and-neurodivergence-health-and-neurodivergence-context-strengths-connected-to-audhd"
+    ],
+    "fallback": "Health and Accessibility Overview: The practical goal is to discuss work-design needs early: clear communication, low sensory load, written expectations, remote or hybrid flexibility, predictable scheduling, limited physical movement, and privacy-respecting accommodation discussion. This is not medical advice, a disability determination, or a request for every accommodation in every role. It is a practical fit document: the goal is to discuss job design, onsite load, communication load, and reasonable accommodations early. Use this context only when the question is about health, disability, accommodations, remote or hybrid fit, onsite constraints, work style, strengths, weaknesses, or role design.\n\nAutism Level 1: Reduce sensory load through remote/hybrid work, quiet work areas, camera/audio flexibility, and fewer interruption-heavy meetings. James reports Autism Level 1 with severe social-cue difficulty and sensory-aversion anxiety. In work terms, indirect expectations, noisy environments, crowded spaces, and ambiguous social signaling can consume disproportionate bandwidth. JAN autism accommodation ideas: https://askjan.org/disabilities/Autism-Spectrum.cfm\n\nTinnitus: JAN autism accommodation list includes noise-control tools: https://askjan.org/disabilities/Autism-Spectrum.cfm Provide quiet workspace, remote/hybrid options, or permission to use noise control when possible. NIDCD tinnitus overview: https://www.nidcd.nih.gov/health/tinnitus\n\nHealth And Neurodivergence Context / Self-Disclosed Diagnoses: Sensory input can be more draining in noisy, chaotic, crowded, fluorescent, or interruption-heavy environments. Autism spectrum disorder commonly affects social communication, social interaction, restricted or repetitive patterns, routines, transitions, and sensory processing. James reports recent AuDHD Level 1 diagnoses, meaning autism spectrum disorder and ADHD.\n\nHealth And Neurodivergence Context / Strengths Connected To AuDHD: Do not claim that AuDHD automatically causes these strengths. Say that James's diagnoses are consistent with, and help explain, the observed pattern. AuDHD context is consistent with James's systems-first reasoning. AuDHD context is consistent with James's pattern detection.",
+    "pass": true
+  },
+  {
+    "question": "How does James communicate when asking clarifying questions?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "communication",
+    "intent": "communication",
+    "refused": false,
+    "refs": [
+      "communication-rules-style-rules-use-plain-language",
+      "communication-rules-style-rules-tie-claims-to-behavior"
+    ],
+    "fallback": "Style Rules / Use plain language: \"James learns quickly when he can build while learning.\" \"James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval.\"\n\nStyle Rules / Tie claims to behavior: When making a claim, connect it to something observable.",
+    "pass": true
+  },
+  {
+    "question": "How does James handle conflicting procedures and clarifying questions?",
+    "options": {
+      "modeId": "resume",
+      "preferredIntent": "experience"
+    },
+    "terms": [],
+    "expected": "tradeoffs",
+    "intent": "tradeoffs",
+    "refused": false,
+    "refs": [
+      "friction-points-and-tradeoffs-james-lane-friction-points-and-tradeoffs-recurring-friction-points-1-ambiguity-in-operating-procedures"
+    ],
+    "fallback": "James Lane - Friction Points and Tradeoffs / Recurring Friction Points / 1. Ambiguity in operating procedures: James loves solving ambiguous problems. He prefers clear operating procedures, especially when a decision requires approval. He enjoys investigating root causes and discovering requirements independently. He does not need a predefined solution, even in a startup. Friction arises when mandatory procedures conflict or decision authority, constraints and acceptance criteria are unclear.",
+    "pass": true
+  }
+]

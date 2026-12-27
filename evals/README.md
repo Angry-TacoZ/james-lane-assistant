@@ -1,3 +1,18 @@
+## Evidence routing (#30)
+
+44 fixed prompts in Profile and Resume, one deterministic run each on Node 24.13.1:
+[baseline 841bbc3](results/review-first-routing.json) 36/88;
+[candidate 1ee9422](results/review-final-routing.json) 88/88. 52 changed from fail to pass, none regressed.
+The checks in [resume-review.mjs](../scripts/resume-review.mjs) require specified terms in both local answers
+and formatted fallbacks, plus case-specific routing, evidence or refusal checks. Some cases check intent only.
+These examples guided development. They do not measure accuracy on unseen questions or live Claude answers.
+No paid requests. No model or network latency measurement.
+
+In separate checkouts of those commits run `npm ci` in each. Copy the candidate's
+`scripts/resume-review.mjs` unchanged into the baseline scripts directory.
+Run `npx vite-node scripts/resume-review.mjs --capture-review first-routing` on the baseline
+and replace `first-routing` with `final-routing` on the candidate. Compare the JSON rows by question and mode.
+
 ## December V5 resume
 
 Baseline 0513d53 [results](results/resume-v5-baseline.json): 0/11. Candidate aa950de [results](results/resume-v5-candidate.json): 11/11. This measures coverage of the **new** resume, not general accuracy. For example, the old list correctly reflected the old PDF but omitted two new projects. White-noise questions previously returned unrelated health context.

@@ -1,3 +1,4 @@
+import { audioScope, audioTopic, skillScope } from "./evidenceScope.js";
 import {
   assistantName,
   refusalMessage,
@@ -252,7 +253,7 @@ const PROJECT_ENTITIES = [
   { id: "svelte-experiment", questionPattern: /\bsvelte experiment\b/, sectionId: "p2-project-cogfit-jobs" },
   { id: "verified-cruise-control", questionPattern: /\bverified cruise control\b/, sectionId: "p2-project-verified-cruise-control" },
   { id: "conquestlands", questionPattern: /\b(conquest ?lands|godot game)\b/, sectionId: "p2-project-conquestlands" },
-  { id: "astra", questionPattern: /\b(astra|ai audio capability lab|audio evaluations?)\b/, sectionId: "p2-project-astra" },
+  { id: "astra", questionPattern: audioTopic, sectionId: "p2-project-astra" },
   { id: "material-synergy-engine", questionPattern: /\bmaterial synergy engine\b/, sectionId: "p2-project-material-synergy-engine" },
   {
     id: "blue-ambient-shopping-agent",
@@ -540,14 +541,9 @@ function projectListSource(question) {
   return null;
 }
 
-function resumeSkills(question) {
-  return /\bskills\b/.test(question) &&
-    !question.replace(/\b(what|which|are|the|list|show|me|his|james|lane|s|technical|skills|on|resume|cv|does|he|have|current|all|of)\b/g, "").trim();
-}
-
 function resumeTopic(question) {
   if (/\b(0|zero)[ -]to[ -](1|one)\b/.test(question)) return "p1-summary";
-  if (/\b(working hours|work hours|schedule|scheduling|flexible hours|pick (his|my) hours)\b/.test(question)) return "work-design-hours";
+  if (/\b(working hours|work hours|schedule|scheduling|own hours|flexible hours|pick (his|my) hours)\b/.test(question)) return "work-design-hours";
   if (/\b(clarifying questions|work style)\b/.test(question)) return "p1-how-i-work";
   if (/\b(capital blue cross|cbc)\b/.test(question) || (/\bclaims\b/.test(question) && /\b(accuracy|accurate|pilot|savings|save|saved)\b/.test(question))) return "p2-exp-capital-blue-cross";
   return null;
@@ -628,7 +624,8 @@ function getIntent(question, preferredIntent = null) {
     return "roleFit";
   }
 
-  if (resumeSkills(normalized)) return "skills";
+  if (/\bclarifying questions\b/.test(normalized) && MEETING_PATTERN.test(normalized)) return "communication";
+  if (skillScope(normalized)) return "skills";
   if (resumeTopic(normalized) === "work-design-hours") return "experience";
   if (resumeTopic(normalized) === "p1-summary") return "experience";
 
@@ -1128,6 +1125,12 @@ function pickSections(scoredSections, intent, question = "") {
     const normalizedQuestion = normalizeText(question);
     const matchedProjectEntity = getMatchedProjectEntity(normalizedQuestion);
     const matchedWritingEntity = getMatchedWritingEntity(normalizedQuestion);
+
+    if (["roleFit", "communication"].includes(intent) && /\bclarifying questions\b/.test(normalizedQuestion)) {
+      const relevant = limitedSections.filter(({ section }) =>
+        /communication style|communication fit/i.test(section.title) || section.id === "p1-how-i-work");
+      if (relevant.length) return relevant;
+    }
 
     if (intent === "tradeoffs" && isProcedureQuestion(normalizedQuestion)) {
       const procedure = limitedSections.find(entry => entry.section.id.endsWith("-ambiguity-in-operating-procedures"));
@@ -1724,8 +1727,10 @@ function buildAnswerLines(scoredSections, question, intent) {
             ? positiveItems.slice(0, fallbackCount).map((item) => item.text)
             : entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
 
-      if (entry.section.id === "p1-tools-and-platforms" && intent === "skills" && resumeSkills(normalizedQuestion)) {
-        items = entry.section.items;
+      if (entry.section.id === "p1-tools-and-platforms" && intent === "skills" && skillScope(normalizedQuestion)) {
+        const scope = skillScope(normalizedQuestion);
+        items = scope.kind === "general" ? entry.section.items
+          : entry.section.items.filter(item => scope.categories?.includes(item.split(":")[0]));
       }
 
       if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")
@@ -1735,6 +1740,11 @@ function buildAnswerLines(scoredSections, question, intent) {
 
       if (entry.section.id === "writing-catalog" || entry.section.id === "writing-boundary") {
         items = entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
+      }
+
+      if (/\bclarifying questions\b/.test(normalizedQuestion) && ["roleFit", "communication"].includes(intent)) {
+        const clarification = entry.section.items.filter(item => /clarifying questions|one clear question|questions are treated/i.test(item));
+        if (clarification.length) items = clarification;
       }
 
       if (intent === "roleFit" && BA_CAPABILITY_PATTERN.test(normalizedQuestion) && entry.section.id === "p1-tools-and-platforms") {
@@ -1790,8 +1800,13 @@ function buildAnswerLines(scoredSections, question, intent) {
     .filter((entry) => entry.items.length > 0);
 }
 
-function isOutOfScope(scoredSections, question) {
-  if (UNSUPPORTED_PATTERN.test(question)) {
+function isOutOfScope(scoredSections, question, intent) {
+  const normalized = normalizeText(question);
+  const audio = audioScope(normalized);
+  if ((intent === "projects" && audio === "unknown")
+      || (intent === "skills" && skillScope(normalized)?.kind === "unknown")) return true;
+  const screened = audio === "comparison" ? question.replace(/\b(compare|comparison)\b/i, "") : question;
+  if (UNSUPPORTED_PATTERN.test(screened)) {
     return true;
   }
 
@@ -1819,7 +1834,7 @@ export function findMatches(question, history = [], options = {}) {
   const { normalizedQuestion, matchedProjectEntity } = queryContext;
   let focus;
   if (intent === "experience") focus = resumeTopic(normalizedQuestion);
-  if (intent === "skills" && resumeSkills(normalizedQuestion)) focus = "p1-tools-and-platforms";
+  if (intent === "skills" && skillScope(normalizedQuestion)) focus = "p1-tools-and-platforms";
   if (intent === "projects" && !matchedProjectEntity) focus = projectListSource(normalizedQuestion);
   const matches = sourceCorpus
     .filter(section => focus ? section.id === focus : !["portfolio-chronology", "work-design-hours"].includes(section.id))
@@ -1860,7 +1875,7 @@ function formatMatchItems(items) {
 export function askAssistant(question, history = [], options = {}) {
   const { intent, effectiveQuestion, matches: scoredSections } = findMatches(question, history, options);
 
-  if (isOutOfScope(scoredSections, question)) {
+  if (isOutOfScope(scoredSections, question, intent)) {
     return {
       assistantName,
       answer: refusalMessage,
