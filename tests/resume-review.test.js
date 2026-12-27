@@ -15,6 +15,12 @@ describe("V5 review", () => {
     expect(ask("How did spectrograms compare to native audio in the white noise experiment?").answer).toContain("24/30");
     expect(ask("Compare James and another candidate on FFT and native audio").refused).toBe(true);
     expect(ask("Compare salary for FFT and native audio").refused).toBe(true);
+    expect(ask("Compare two candidates using FFT and native audio").refused).toBe(true);
+    expect(ask("Compare James and Alex on FFT and native audio.").refused).toBe(true);
+    expect(ask("What are his cloud skills?").matches[0].items).toHaveLength(1);
+    expect(ask("What are his cloud skills?").answer).toContain("Cloud Run");
+    expect(ask("Compare FFT against native audio and compare James to another candidate").refused).toBe(true);
+    expect(ask("Compare @method@ with @method@ for James").refused).toBe(true);
     expect(ask("What software development skills are on his resume?").answer).toContain("Python");
     for (const skill of ["App Check", "secret scanning"]) {
       const { matches } = ask("What are his " + skill + " skills?");
@@ -82,6 +88,9 @@ describe("V5 review", () => {
   it("keeps historical details out of PDF evidence", () => {
     const pdf = sourceCorpus.filter(s => s.group === "resume-pdf");
     expect(pdf.find(s => s.id === "p2-project-material-synergy-engine")?.items.join(" ")).toContain("19 materials");
+    const delivery = pdf.find(s => s.id === "p1-project-delivery-composer").items.join(" ");
+    expect(delivery).toContain("rerun the evaluation");
+    expect(delivery).not.toContain("linked re-evaluation");
     expect(pdf.flatMap(s => s.items).join(" ")).not.toMatch(/34\.46|unmerged|optional extensions|seven local UI checks|runtime speed/i);
     for (const s of pdf) expect(s.referenceLabel).toBe("Page " + s.page);
   });

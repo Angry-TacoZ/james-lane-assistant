@@ -285,7 +285,7 @@ const resumeSourceCorpus = [
     aliases: ["delivery composer", "consulting staffing", "delivery team", "candidate comparison", "human approval", "staffing workflow"],
     items: [
       "Delivery Composer uses React.js, FastAPI, Firebase Hosting and Cloud Run.",
-      "The synthetic-data staffing demo converts briefs into requirements, eligibility gates, attributable scoring, reviewer overrides and linked re-evaluation.",
+      "The synthetic-data staffing demo converts briefs into eligibility rules and explains each score. Reviewers can override decisions and rerun the evaluation.",
       "Hosted scoring is deterministic."
     ]
   },

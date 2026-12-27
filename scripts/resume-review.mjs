@@ -8,6 +8,17 @@ const audio = ["2/24", "21/24", "24/24", "24/30", "30/30"];
 const hours = ["pick his hours", "deadline", "predictable", "breaks"];
 export const skills = ["model evaluation", "Python", "React.js", "Godot", "PostgreSQL", "Cloud Run", "Playwright"];
 const cases = [
+  ["What software engineering skills does he have?", skills],
+  ["What are his React app development skills?", ["React.js"]],
+  ["How do spectrograms and native audio compare?", audio],
+  ["Can you compare the spectrograms with native audio?", audio],
+  ["What are his API skills?", ["REST/JSON APIs"]],
+  ["What are his Model Context Protocol skills?", ["Model Context Protocol"]],
+  ["What are his Firebase Functions skills?", ["Firebase"]],
+  ["What are his human review skills?", ["human review"]],
+  ["How did spectrograms compare against native audio?", audio],
+  ["Compare FFT versus spectrograms on close pitches.", audio],
+  ["Can I get a comparison between native audio and FFT?", audio],
   ["What are his skills?", skills],
   ["Which Svelte skills are on his resume?", ["Svelte"]],
   ["What are his technical skills in GitHub Actions?", ["GitHub Actions"]],
@@ -43,7 +54,7 @@ export const reviewResults = profileModes.filter(m => ["resume", "profile"].incl
     const refs = matches.map(m => m.ref);
     const pass = !refused && (!expected || intent === expected)
       && (!/skills/i.test(question) || refs.join() === "p1-tools-and-platforms")
-      && (!/Svelte|GitHub Actions/.test(question) || matches[0]?.items.length === 1)
+      && (!/skills/i.test(question) || terms === skills || matches[0]?.items.length === 1)
       && (!question.includes("Material Synergy") || matches[0]?.sourceLabel === "James-Lane-Resume.pdf")
       && (terms !== audio || refs.join() === "p2-project-astra")
       && (expected !== "healthContext" || !refs.some(ref => ref.includes("astra")))
@@ -53,7 +64,7 @@ export const reviewResults = profileModes.filter(m => ["resume", "profile"].incl
 );
 
 const label = process.argv.at(-1);
-if (process.argv.includes("--capture-review") && ["before-nits", "after-nits"].includes(label)) {
+if (process.argv.includes("--capture-review") && ["first-routing", "final-routing"].includes(label)) {
   const report = JSON.stringify(reviewResults, null, 2)
     .replace(/[\w.+-]+@[\w.-]+/g, "[email omitted]")
     .replace(/\b\d{3}-\d{3}-\d{4}\b/g, "[phone omitted]");

@@ -545,14 +545,32 @@ function resumeSkills(question) {
     && !/\b(soft|interpersonal|leadership|communication)\b/.test(question);
 }
 
-const skillCategories = [
-  [/\b(databases?|data|cloud|sql|postgresql|sqlite|firebase|infrastructure|pgvector|cloudflare|rest|json|app check|hosting|auth)\b/, "Data and platform:"],
-  [/\b(testing|tests|automated|quality|playwright|pytest|vitest|devops|git|github actions|ci cd|eslint|secret scanning|deployment verification)\b/, "Quality and delivery:"],
-  [/\b(game|gaming|art|godot|blender|krita|gdscript|phaser)\b/, "Game development and art:"],
-  [/\b(languages?|programming|frameworks?|python|javascript|react|typescript|svelte|vite|fastapi|django|framer motion|html|css)\b/, "Languages and frameworks:"],
-  [/\b(ai|llm|evaluation|rag|copilot|claude|gemini|muse|prompt engineering)\b/, "AI and evaluation:"],
-  [/\b(agents?|codex|mcp|plugins?)\b/, "Agent workflows:"]
-];
+// Only synonyms need manual mapping. Named tools come from the approved skills lines.
+const skillAliases = {
+  "Data and platform": ["api", "json", "sql", "cloud", "infrastructure", "firebase", "hosting", "cloudflare", "database", "sqlite"],
+  "Quality and delivery": ["testing", "test", "automated", "devops"],
+  "Game development and art": ["gaming"],
+  "Languages and frameworks": ["programming", "react"],
+  "AI and evaluation": ["llm", "model evaluation", "copilot", "muse"],
+  "Agent workflows": ["model context protocol"]
+};
+
+function selectSkills(items, question) {
+  const query = " " + question + " ";
+  const specific = items.filter(item => {
+    const [category, names] = item.split(":");
+    const terms = [
+      ...category.split(" ").filter(word => !["and", "development"].includes(word)),
+      ...names.split(/,|\/|\(|\)|\band\b/),
+      ...(skillAliases[category] ?? [])
+    ];
+    return terms.some(term => {
+      const root = normalizeText(term).replace(/s$/, "");
+      return root && (query.includes(" " + root + " ") || query.includes(" " + root + "s "));
+    });
+  });
+  return specific.length ? specific : items;
+}
 
 function resumeTopic(question) {
   if (/\b(0|zero)[ -]to[ -](1|one)\b/.test(question)) return "p1-summary";
@@ -1740,9 +1758,7 @@ function buildAnswerLines(scoredSections, question, intent) {
             : entry.section.items.slice(0, Math.min(entry.section.items.length, fallbackCount));
 
       if (entry.section.id === "p1-tools-and-platforms" && intent === "skills" && resumeSkills(normalizedQuestion)) {
-        const categories = skillCategories.filter(([pattern]) => pattern.test(normalizedQuestion));
-        const specific = entry.section.items.filter(item => categories.some(([, label]) => item.startsWith(label)));
-        items = specific.length ? specific : entry.section.items;
+        items = selectSkills(entry.section.items, normalizedQuestion);
       }
 
       if (entry.section.id === "live-project-links-index" || (intent === "projects" && entry.section.id === "p2-selected-projects")
@@ -1814,7 +1830,13 @@ function buildAnswerLines(scoredSections, question, intent) {
 
 function isOutOfScope(scoredSections, question) {
   // Exempt only comparisons between documented methods, not other comparisons in the prompt.
-  const screened = question.replace(/\b(?:(?:spectrograms?|native audio|fft) compare (?:to|with)|(?:compare|comparison (?:of|between)) (?:spectrograms?|native audio|fft) (?:to|with|and)) (?:spectrograms?|native audio|fft)\b/gi, "");
+  const comparison = normalizeText(question)
+    .replace(/\b(?:the|a|an)\b/g, " ")
+    .replace(/[^a-z0-9 ]/g, " ")
+    .replace(/\b(?:spectrograms?|native audio|fft)\b/g, "@")
+    .replace(/\s+/g, " ");
+  const audioPair = /(?:\bcompare @|\bcomparison (?:of|between) @|@ compare) (?:and|to|with|against|versus|vs) @|@ and @ compare\b/;
+  const screened = audioPair.test(comparison) ? question.replace(/\b(compare|comparison)\b/i, "") : question;
   if (UNSUPPORTED_PATTERN.test(screened)) {
     return true;
   }
